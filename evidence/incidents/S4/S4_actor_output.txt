@@ -1,0 +1,6 @@
+S4 start 2026-11-18T01:14:20+03:00
+a9698b611a4cfc4d5e0688e17e05cbf85f16d9784548311baf578322f27d225f
+PLC:502 no connection
+PLC:8080 no connection
+EWS:5900 no connection
+S4 activity done 2026-11-18T01:14:36+03:00 - leave the device in place until the SOC contains it

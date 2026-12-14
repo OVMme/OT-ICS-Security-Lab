@@ -1,0 +1,13 @@
+# OTLAB custom Suricata rules v3 (2026-11-18, CL-30) - tuning after incidents S1/S4 and rehearsal CL-29.
+# Baseline (Appendix A.4): only HMI 192.168.90.107 talks Modbus to PLC 192.168.95.2:502 (FC1/3/4 every 2 s, no writes).
+# Byte offsets: MBAP header 7 bytes, function code at offset 7, start address at offsets 8-9 (see v2 note on the modbus keyword).
+# Changes vs v2: C2 widened to every DMZ host except the HMI and every ICS destination/port (S4: 8080/5900 attempts were seen
+# only in the firewall log); C3/C4 de-duplicated (one alert per source per 5 s instead of packet+stream doubles);
+# new C5 (HMI opening anything other than PLC:502) and new C6 (operator set-point writes HR10-13 - S1 gap: priority 3 only).
+alert modbus !192.168.90.107 any -> 192.168.95.2 502 (msg:"OTLAB C1 Modbus WRITE to PLC from non-HMI source"; flow:to_server,established; modbus: access write; classtype:attempted-admin; priority:1; sid:9100001; rev:2;)
+alert tcp [192.168.90.0/24,!192.168.90.107] any -> 192.168.95.0/24 any (msg:"OTLAB C2 Connection attempt into ICS zone from non-baseline DMZ host"; flow:to_server; flags:S,12; classtype:attempted-recon; priority:2; sid:9100002; rev:3;)
+alert tcp any any -> 192.168.95.2 502 (msg:"OTLAB C3 Write to PLC coil 0 manual_mode or coil 40 run_bit (manual takeover / plant stop)"; flow:to_server,established,no_stream; content:"|00 00|"; offset:2; depth:2; pcre:"/^.{7}[\x05\x0f]\x00[\x00\x28]/s"; classtype:attempted-admin; priority:1; sid:9100003; rev:3;)
+alert tcp any any -> 192.168.95.2 502 (msg:"OTLAB C4 Write to PLC internal set-points (%MW, holding register >=1024)"; flow:to_server,established,no_stream; content:"|00 00|"; offset:2; depth:2; pcre:"/^.{7}[\x06\x10][\x04-\xff]/s"; classtype:attempted-admin; priority:1; sid:9100004; rev:3;)
+alert tcp 192.168.90.107 any -> [192.168.95.0/24,!192.168.95.2] any (msg:"OTLAB C5 HMI opened a connection to an ICS host other than the PLC"; flow:to_server; flags:S,12; classtype:attempted-recon; priority:2; sid:9100005; rev:1;)
+alert tcp 192.168.90.107 any -> 192.168.95.2 ![502] (msg:"OTLAB C5b HMI opened a connection to the PLC on a port other than 502"; flow:to_server; flags:S,12; classtype:attempted-recon; priority:2; sid:9100007; rev:1;)
+alert tcp any any -> 192.168.95.2 502 (msg:"OTLAB C6 Operator set-point write HR10-13 - check change log / operator action"; flow:to_server,established,no_stream; content:"|00 00|"; offset:2; depth:2; pcre:"/^.{7}[\x06\x10]\x00[\x0a-\x0d]/s"; classtype:policy-violation; priority:2; sid:9100006; rev:1;)

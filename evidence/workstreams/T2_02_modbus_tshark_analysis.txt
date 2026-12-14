@@ -1,0 +1,91 @@
+== START 2026-11-18T00:11:38+03:00 160_t2_analysis ==
+================================================================================
+TCP Conversations
+Filter:<No Filter>
+                                                           |       <-      | |       ->      | |     Total     |    Relative    |   Duration   |
+                                                           | Frames  Bytes | | Frames  Bytes | | Frames  Bytes |      Start     |              |
+192.168.90.107:43138       <-> 192.168.95.2:502               450 39 kB         896 64 kB        1346 104 kB        0.000000000       298.0849
+================================================================================
+|     2: modbus.func_code==4                                                     |
+|     3: modbus.func_code==6                                                     |
+|     4: modbus.func_code==16                                                    |
+|--------------------------------------------------------------------------------|
+|            |1               |2               |3               |4               |
+| Interval   | Frames | Bytes | Frames | Bytes | Frames | Bytes | Frames | Bytes |
+|--------------------------------------------------------------------------------|
+|   0 <>  30 |     30 |  2415 |     30 |  2685 |      0 |     0 |      0 |     0 |
+|  30 <>  60 |     30 |  2415 |     30 |  2685 |      0 |     0 |      0 |     0 |
+|  60 <>  90 |     30 |  2415 |     30 |  2685 |      0 |     0 |      0 |     0 |
+|  90 <> 120 |     30 |  2415 |     30 |  2685 |      0 |     0 |      0 |     0 |
+| 120 <> 150 |     30 |  2415 |     30 |  2685 |      0 |     0 |      0 |     0 |
+| 150 <> 180 |     30 |  2415 |     30 |  2685 |      0 |     0 |      0 |     0 |
+| 180 <> 210 |     30 |  2415 |     30 |  2685 |      0 |     0 |      0 |     0 |
+| 210 <> 240 |     30 |  2415 |     30 |  2685 |      0 |     0 |      0 |     0 |
+| 240 <> 270 |     30 |  2415 |     30 |  2685 |      0 |     0 |      0 |     0 |
+| 270 <> Dur |     30 |  2415 |     30 |  2685 |      0 |     0 |      0 |     0 |
+==================================================================================
+stats written
+== ICS-side capture: what the router sees on the ICS segment ==
+
+===================================================================
+Protocol Hierarchy Statistics
+Filter: 
+
+eth                                      frames:1337 bytes:103589
+  ip                                     frames:1337 bytes:103589
+    tcp                                  frames:1337 bytes:103589
+      mbtcp                              frames:894 bytes:74351
+        modbus                           frames:894 bytes:74351
+===================================================================
+================================================================================
+IPv4 Conversations
+Filter:<No Filter>
+                                               |       <-      | |       ->      | |     Total     |    Relative    |   Duration   |
+                                               | Frames  Bytes | | Frames  Bytes | | Frames  Bytes |      Start     |              |
+192.168.90.107       <-> 192.168.95.2             447 39 kB         890 64 kB        1337 103 kB        0.000000000       296.0819
+================================================================================
+== PLC<->field device Modbus visible at router? ==
+0
+== one decoded request/response pair (cleartext evidence) ==
+Modbus/TCP
+    Transaction Identifier: 2178
+    Protocol Identifier: 0
+    Length: 6
+    Unit Identifier: 1
+Modbus
+    .000 0001 = Function Code: Read Coils (1)
+    Reference Number: 0
+    Bit Count: 41
+
+Frame 2: 81 bytes on wire (648 bits), 81 bytes captured (648 bits)
+    Encapsulation type: Ethernet (1)
+    Arrival Time: Nov 18, 2026 00:06:30.379296000 +03
+    UTC Arrival Time: Nov 17, 2026 21:06:30.379296000 UTC
+    Epoch Arrival Time: 1794949590.379296000
+    [Time shift for this packet: 0.000000000 seconds]
+    [Time delta from previous captured frame: 0.000000000 seconds]
+    [Time delta from previous displayed frame: 0.000000000 seconds]
+    [Time since reference or first frame: 0.000000000 seconds]
+    Frame Number: 2
+    Frame Length: 81 bytes (648 bits)
+    Capture Length: 81 bytes (648 bits)
+    [Frame is marked: False]
+    [Frame is ignored: False]
+    [Protocols in frame: eth:ethertype:ip:tcp:mbtcp:modbus]
+Ethernet II, Src: d2:6c:8f:5b:2e:e5 (d2:6c:8f:5b:2e:e5), Dst: 52:2d:c9:e4:f4:cf (52:2d:c9:e4:f4:cf)
+    Destination: 52:2d:c9:e4:f4:cf (52:2d:c9:e4:f4:cf)
+        Address: 52:2d:c9:e4:f4:cf (52:2d:c9:e4:f4:cf)
+        .... ..1. .... .... .... .... = LG bit: Locally administered address (this is NOT the factory default)
+        .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
+    Source: d2:6c:8f:5b:2e:e5 (d2:6c:8f:5b:2e:e5)
+        Address: d2:6c:8f:5b:2e:e5 (d2:6c:8f:5b:2e:e5)
+        .... ..1. .... .... .... .... = LG bit: Locally administered address (this is NOT the factory default)
+        .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
+    Type: IPv4 (0x0800)
+Internet Protocol Version 4, Src: 192.168.95.2, Dst: 192.168.90.107
+    0100 .... = Version: 4
+    .... 0101 = Header Length: 20 bytes (5)
+    Differentiated Services Field: 0x00 (DSCP: CS0, ECN: Not-ECT)
+        0000 00.. = Differentiated Services Codepoint: Default (0)
+sed: couldn't flush stdout: Broken pipe
+== EXIT=0 END 2026-11-18T00:11:39+03:00 ==

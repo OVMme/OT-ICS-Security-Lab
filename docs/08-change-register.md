@@ -1,0 +1,77 @@
+# Appendix B – Change Register
+
+Every configuration change, exercise run and recovery action in the lab has an entry. The register records what changed, why, the verified outcome and how to roll it back. The machine-readable version is [`change-register.csv`](change-register.csv).
+
+**Conventions**
+- Dates and times are local (UTC+3).
+- Change IDs (`CL-nn`) are referenced throughout the documentation, configuration comments and evidence.
+- Credentials were never recorded. Changes that involved a credential note only *which account* and *when*.
+- Snapshots are VirtualBox snapshots of the lab VM.
+
+**Summary**
+- 46 entries.
+- 43 completed.
+- 2 not implemented: CL-23 (session-key rotation) and CL-31 (continuous monitor).
+- 1 procedure prepared: CL-39.
+- CL-01 to CL-38 cover the assessment (17–18 Nov 2026). CL-39 to CL-46 cover later demonstration and maintenance work (December 2026).
+
+| ID | Date | Change | System | Rationale | Outcome / verification | Rollback |
+|---|---|---|---|---|---|---|
+| CL-01 | 2026-11-17 | Create Ubuntu 24.04.5 VM GRFICS-Lab in VirtualBox (4 vCPU, 8 GB RAM, 60 GB disk, NAT) | Lab host | Host platform for GRFICSv3 | Done. Installer ISO SHA-256 verified; OS boots. The unattended installer's optional build-tools step failed (not needed) | Delete the VM |
+| CL-02 | 2026-11-17 | Add a VirtualBox shared folder (mounted at /media/sf_otlab), install virtualbox-guest-utils, and install a temporary root automation service (lab runner) that executes scripts placed in the shared folder | Lab host | Scripted lab operation; evidence written directly to the project folder | Done. apt sources repaired first (installer had left only the CD-ROM source). Risk tracked as temporary control T2 | Removed in CL-28 |
+| CL-03 | 2026-11-17 | Configure apt sources and timezone, install Docker, deploy the official GRFICSv3 compose file (NIC name adapted to enp0s3) and start simulation, plc, hmi, ews, router. Optional attacker-tooling containers not started | Plant | Build the reference plant | Done. All five containers healthy; all web UIs answer HTTP 200 | Revert to snapshot baseline |
+| CL-04 | 2026-11-17 | Clean shutdown and VM snapshot baseline | Lab host | Rollback point before any security change | Done. After a boot only the router container restarts automatically; the others are started with docker compose up -d | n/a |
+| CL-05 | 2026-11-17 | Install nmap 7.80, tcpdump and netcat on the EWS container; Wireshark/TShark on the analyst VM | EWS, analyst VM | Tooling for discovery and the Modbus baseline | Done on the second attempt; the first failed because the VM had no IPv4 address after reboot (fixed by reconnecting the NIC, added to the runbook) | apt remove |
+| CL-06 | 2026-11-18 | Live VM snapshot pre-task3 | Lab host | Rollback point before firewall changes | Done, no plant downtime | n/a |
+| CL-07 | 2026-11-18 | Add firewall rules R1 (HMI 192.168.90.107 -> PLC 192.168.95.2 tcp/502) and R2 (EWS 192.168.95.5 -> HMI tcp/8080), all interfaces, by exact host address | Router firewall | Least-privilege conduits from the Modbus baseline; must exist before allow-all is removed | Done. Rules at the top of FORWARD; reachability unchanged while allow-all still present; plant healthy | Restore config_pre_CL07 snapshot |
+| CL-08 | 2026-11-18 | Delete the shipped TEMP allow-all rule (default deny) | Router firewall | V1 flat network | Done. HMI->PLC:502 open; HMI->PLC:8080, HMI->EWS:5900 and HMI->field I/O:502 now time out with FW DROP log entries; EWS->HMI:8080 open; plant healthy at +0 s and +30 s | Restore config_pre_CL08 snapshot |
+| CL-09 | 2026-11-18 | Add R3: logged DROP for all traffic from 192.168.95.0/24, placed above the product's built-in ICS-outbound ACCEPT | Router firewall | V9 implicit ICS->anywhere allow | Done. EWS->HMI:8081 changed from REFUSED (forwarded) to TIMEOUT; R2 still open; intra-ICS traffic unchanged; plant healthy | Restore config_pre_CL09 snapshot |
+| CL-10 | 2026-11-18 | Replace default credentials on five accounts: PLC web, firewall UI, HMI, EWS OS user engineer, analyst VM user | PLC, router, HMI, EWS, VM | V4/V5 default credentials | Done; all five verified CHANGED by keyed fingerprint (final check 14:19:54) without reading any password. New passwords entered by authorized team members and never recorded | VM snapshot pre-cl10; per-account reset procedure |
+| CL-11 | 2026-11-18 | PLC least functionality: confirm Modbus 502 kept; DNP3, EtherNet/IP, S7 and persistent storage disabled | PLC | Attack-surface reduction while keeping the HMI dependency | Done (verification only, no change needed); settings and programs pages captured | n/a |
+| CL-12 | 2026-11-18 | Load custom Suricata rules C1-C4 (SIDs 9100001-9100004, v2) into local.rules and reload with USR2 | Router IDS | Baseline-based detection; built-in rules produce false positives or can never fire | Done. Reload complete, 412 signatures; Suricata never stopped. Pre-existing: about 30 built-in rules fail to load | Remove local.rules and reload |
+| CL-13 | 2026-11-18 | Live rule test with no-op Modbus writes from the HMI address (each value read first and written back unchanged) | PLC (test traffic) | Prove C3/C4 fire and C1/C2 stay silent on HMI-sourced writes; measure latency | Done on the second run (first run aborted every write because of a parser defect; the fail-safe worked). C3 2 ms, C4 1 ms; values unchanged | n/a (no-op) |
+| CL-14 | 2026-11-18 | Live VM snapshot pre-plc-restore | Lab host | Rollback point before stopping the PLC runtime | Done | n/a |
+| CL-15 | 2026-11-18 | Restore the PLC program from backup 326339.st (stop runtime, compile, restart) and time recovery | PLC | Prove the backup is usable; measure recovery time | Done. Recovery time 38.3 s to five consecutive in-band readings; pressure dip -2.6 % | Snapshot pre-plc-restore |
+| CL-16 | 2026-11-18 | Temporary GDM automatic login for the analyst VM user | Lab host | Desktop session for GUI evidence capture without entering credentials | Done; tracked as temporary control T1 | Reverted in CL-27 |
+| CL-17 | 2026-11-18 | Scenario S4: temporary DMZ device vendor-laptop 192.168.90.66 attempts PLC/EWS connections, then removed | Exercise | Unauthorized-device scenario | Done. 0/3 attempts connected; C2 at +3.5 s, 12 firewall drops, ARP new_station at +10 s; removed after 82 s | S4_vendor_laptop_remove.sh |
+| CL-18 | 2026-11-18 | Scenario S1: unplanned no-op Modbus writes from the HMI address (HR10 operator set-point, coil 0 manual_mode) outside any change window | Exercise | Unplanned-command scenario | Done. C3 (priority 1) on coil 0; HR10 raised only built-in 9000001 (priority 3); values unchanged | n/a (no-op) |
+| CL-19 | 2026-11-18 | Scenario S3: unapproved PLC program change (comment-only edit, identical logic), then timed restore from backup | Exercise / PLC | Unapproved-change scenario | Done. Detected by the program-hash check 33 s after upload; restored in 58.1 s; IDS did not see it | Restore backup 326339.st |
+| CL-20 | 2026-11-18 | Live VM snapshot pre-cl10 | Lab host | Rollback point before credential rotation, S2 and the blind re-tests | Done, no downtime | n/a |
+| CL-21 | 2026-11-18 | SOC tooling: per-observer state/log files for soc_watch.py, HMI login detection, observer console soc_monitor_loop.sh with rolling DMZ capture | SOC tooling (analyst side) | Blind re-test needs an independent observer console; S2 needs HMI login records | Done; tool code only, no plant or firewall change | Previous tool version retained |
+| CL-22 | 2026-11-18 | Scenario S2: one login attempt per target with the old default password (PLC web, firewall UI) | Exercise | Default-credential scenario | Done (controlled, not blind). 2/2 rejected and flagged within 8 s | n/a |
+| CL-23 | 2026-11-18 | Rotate the firewall-UI session-signing key without recreating the router (key file on the config volume plus a one-line UI code change) | Router UI | V4: the signing key is the public placeholder from the compose file | NOT IMPLEMENTED. Only an unused key file was created; the code change did not run. V4 remains open; full fix planned for a maintenance window | Documented rollback command |
+| CL-24 | 2026-11-18 | Require a VNC password on the EWS remote desktop (x11vnc -rfbauth via supervisord) | EWS | V3 remote desktop without authentication | Done 15:07. RFB handshake offers only VNC-password authentication; lost if the EWS container is recreated | Restore supervisord.conf backup |
+| CL-25 | 2026-11-18 | Blind re-test of S1: no-op writes HR10, coil 0, HR1026 from the HMI address at hidden times | Exercise | Initial S1 run was not blind | Done. C6 (p2), C3 (p1) and C4 (p1), each 2 ms after its write; process in band | n/a (no-op) |
+| CL-26 | 2026-11-18 | Blind re-test of S4: vendor-laptop at a hidden time, three connection targets | Exercise | Initial S4 run was not blind | Done. 0/12 attempts connected; 12 C2 alerts, 12 drops; first alert 4.0 s after join. Not contained by the observer; removed under the 30-minute fallback rule after 37 min 53 s | S4_vendor_laptop_remove.sh |
+| CL-27 | 2026-11-18 | Revert CL-16 (GDM automatic login) | Lab host | Remove temporary control T1 | Done 16:23; takes effect at next GDM restart | Copy kept for undo |
+| CL-28 | 2026-11-18 | Remove the CL-02 automation service (shared folder kept for evidence storage) | Lab host | Remove temporary control T2 | Done 16:24; unit disabled, removed, systemd reloaded; no runner process | Unit copy kept for undo |
+| CL-29 | 2026-11-18 | Automated tool rehearsal (not a team test) of the blind re-test tooling: observer console, rolling capture, S1 and S4 kits, evidence preservation, containment | Exercise tooling | Validate the actor and observer tools before the team test | Done. Detections confirmed; three tool defects found and fixed (capture never started, wrong observer default label, 19 s check interval) | n/a |
+| CL-30 | 2026-11-18 | IDS tuning v3: C2 widened to any non-HMI DMZ host and any ICS port; C3/C4/C6 de-duplicated with flow:no_stream; new C5/C5b and C6 (operator set-point writes, priority 2) | Router IDS | Gaps from S1, S4 and the rehearsal | Done. Offline: 0 false positives on baseline and PLC-restart traffic, all synthetic cases detected once. Live: C6 <1 ms, C3 <1 ms, C4 6 ms. 415 signatures loaded | Reload ot_custom_v2.rules |
+| CL-31 | 2026-11-18 | Continuous read-only SOC check every 60 s (systemd timer, root-owned copy of soc_watch.py) | Analyst VM | Automate integrity and event review | NOT INSTALLED; design documented | n/a |
+| CL-32 | 2026-11-18 | VM recovery after host network drop and shared-folder error: re-apply shared folder mount, restart the lab runner, renew DHCP | Lab host | Shared folder returned protocol errors; VM NIC stuck in DHCP | Done. Plant unaffected; program hash matched | n/a |
+| CL-33 | 2026-11-18 | Unblock the OpenPLC web UI by aborting one stuck web-server-to-runtime control socket (ss -K); no restart | PLC | V18 web UI deadlock | Done 13:33. Lock released, queued requests completed; plant unaffected | n/a |
+| CL-34 | 2026-11-18 | Plant recovery after host sleep: restart the physics process, then stop/start the six field-device Modbus servers | Simulation | V20 plant saturated (3,200 kPa / 100 %) after a ~9 h host sleep | Done. Back in band at 14:09:18, 23.2 s after the second step | n/a |
+| CL-35 | 2026-11-18 | soc_watch.py: process band check (read-only FC4 IR108-109 from the HMI) and failed-login burst alert (>= 3 in 5 min) | SOC tooling | V20 (watcher blind to process values) and V15 (no lockout) | Done 15:03; tested with forced out-of-band and seeded failures before deployment | Previous tool version retained |
+| CL-36 | 2026-11-18 | Final read-only verification of plant and controls | All | Confirm final state before the final snapshot | Done 18:14. Containers healthy, no test devices, process in band, program hash matches, firewall chain and IDS as designed | n/a |
+| CL-37 | 2026-11-18 | Credential verification: one login with each new password, results read from service logs | PLC, router, HMI, EWS | Prove the rotated credentials work | Done; all five verified by 19:28 (EWS engineer, PLC, firewall UI, EWS VNC, HMI) | n/a |
+| CL-38 | 2026-11-18 | Final live VM snapshot | Lab host | Final rollback point | Done 18:19 | n/a |
+| CL-39 | 2026-12-12 | Live demonstration procedure for S4 (demo/demo_S4.sh): read-only pre-flight, temporary vendor-laptop, detections, removal, verification | Exercise | Repeatable demonstration of the S4 controls | Prepared; same actions as the approved S4 scenario. No firewall, IDS, PLC or HMI change | S4_vendor_laptop_remove.sh |
+| CL-40 | 2026-12-12 | Plant recovery after the VM resumed from a 24-day saved state: restart physics process, replace stale field-device servers, restart the PLC container | Simulation, PLC | Pre-flight found the process unreadable and the PLC runtime stopped | Done. Pre-flight READY: process in band, program hash matches | n/a |
+| CL-41 | 2026-12-12 | Automated demonstration run of demo_S4.sh | Exercise | End-to-end check of the demonstration | Done. 12/12 attempts blocked; first C2 alert 5.1 s after join. Limitation: plant values were frozen during this run (stale device servers) | Device removed by the script |
+| CL-42 | 2026-12-12 | Automated demonstration run of demo_S4.sh on the live plant | Exercise | Repeat CL-41 with live plant values | Done. 12/12 blocked; first C2 alert 3.6 s after join; process in band | Device removed by the script |
+| CL-43 | 2026-12-12 | Guided demonstration run of demo_S4.sh | Exercise | End-to-end walkthrough | Done. 12/12 blocked; first C2 alert 3.7 s after join; device MAC not in inventory | Device removed by the script |
+| CL-44 | 2026-12-12 | Owner recovery of the HMI admin credential: stored hash replaced from a hidden prompt; new value never displayed or recorded | HMI | Credential set in CL-10 was not retained by its owner; no recovery or guessing of the old value | Done; stored value verified against the new hash | VM snapshot |
+| CL-45 | 2026-12-12 | Owner recovery of the analyst VM user credential via Ubuntu recovery mode | Lab host | Credential set in CL-10 was not retained by its owner | Done. Related finding: kernel 7.0.0-44 shows a black screen in this VM | VM snapshot |
+| CL-46 | 2026-12-13 | Set the GRUB default to the working kernel 7.0.0-31 (7.0.0-44 stays installed) | Lab host | Kernel 7.0.0-44 does not display the desktop in this VM | Done; confirmed by a reboot on 7.0.0-31 | Restore /etc/default/grub backup |
+
+## Temporary controls (opened and closed during the assessment)
+
+| ID | Temporary control | Opened | Closed | Risk while active |
+|---|---|---|---|---|
+| T1 | GDM automatic desktop login for the analyst VM user | CL-16 | CL-27 | Console access without a password |
+| T2 | Root automation service executing scripts from the shared folder | CL-02 | CL-28 | Anyone able to write to the shared folder could run commands as root on the VM |
+
+## Change-control observations
+- Every change was written in the register.
+- Approvals were not always obtained from all designated approvers before execution. Some were recorded retrospectively. The assessment reports this as a gap against OTCC 1-5 (see [Appendix C](06-otcc-gap-assessment.md)).
+- Firewall changes were validated in production, with a snapshot and configuration backup as rollback. There was no separate test environment (OTCC 1-5-3-2).

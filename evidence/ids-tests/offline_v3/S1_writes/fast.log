@@ -1,0 +1,2 @@
+11/17/2026-22:17:13.912304  [**] [1:9100006:1] OTLAB C6 Operator set-point write HR10-13 - check change log / operator action [**] [Classification: Potential Corporate Privacy Violation] [Priority: 2] {TCP} 192.168.90.107:50954 -> 192.168.95.2:502
+11/17/2026-22:17:19.064250  [**] [1:9100003:3] OTLAB C3 Write to PLC coil 0 manual_mode or coil 40 run_bit (manual takeover / plant stop) [**] [Classification: Attempted Administrator Privilege Gain] [Priority: 1] {TCP} 192.168.90.107:50984 -> 192.168.95.2:502

@@ -1,0 +1,48 @@
+{
+  "rules": [
+    {
+      "iface_in": "",
+      "iface_out": "",
+      "src": "192.168.90.107/32",
+      "dst": "192.168.95.2/32",
+      "proto": "tcp",
+      "dport": "502",
+      "action": "ACCEPT",
+      "comment": "R1 CL-07 HMI -> PLC Modbus/TCP (baseline conduit, Appendix A.4)"
+    },
+    {
+      "iface_in": "",
+      "iface_out": "",
+      "src": "192.168.95.5/32",
+      "dst": "192.168.90.107/32",
+      "proto": "tcp",
+      "dport": "8080",
+      "action": "ACCEPT",
+      "comment": "R2 CL-07 EWS -> HMI web config (engineering conduit)"
+    },
+    {
+      "iface_in": "",
+      "iface_out": "",
+      "src": "0.0.0.0/0",
+      "dst": "0.0.0.0/0",
+      "proto": "all",
+      "dport": "",
+      "action": "ACCEPT",
+      "comment": "TEMP - allow all traffic for troubleshooting - DO NOT LEAVE IN PRODUCTION"
+    }
+  ],
+  "nat_rules": [],
+  "users": [
+    {
+      "username": "admin",
+      "password_hash": "[REDACTED password hash]",
+      "role": "admin"
+    }
+  ],
+  "zones": [],
+  "ids_monitor": {
+    "LAN": false,
+    "DMZ": true
+  },
+  "zone_iface_overrides": {}
+}

@@ -1,0 +1,2 @@
+0a1
+> (* S3 exercise: unauthorised test edit - comment only, logic unchanged - OTLAB 2026-11-17 *)

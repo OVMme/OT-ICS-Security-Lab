@@ -1,0 +1,6 @@
+S4 containment 2026-11-18T01:15:43+03:00
+vendor-laptop
+removed
+0
+vendor-laptop gone
+router 192.168.90.200/24; HMI 192.168.90.107/24; 

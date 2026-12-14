@@ -1,0 +1,17 @@
+SCENARIO S1 (blind re-test)  actor=Incident and Compliance Lead  start=2026-11-18 15:18:53.984 +0300
+plant before: EWS:Up 16 hours (healthy) HMI:Up 16 hours (healthy) plc:Up 14 hours (healthy) router:Up 16 hours (healthy) simulation:Up 16 hours (healthy) 
+payload start 2026-11-18 12:18:56.361 +0000
+read HR10: 00 41 00 00 00 05 01 03 02 00 00
+W1 2026-11-18 12:18:56.462 +0000 FC6 HR10 <- 0x0000 (same value)
+00 42 00 00 00 06 01 06 00 0a 00 00
+read coil0: 00 43 00 00 00 04 01 01 01 00
+W2 2026-11-18 12:19:02.615 +0000 FC5 coil0 <- 0 (same value)
+00 44 00 00 00 06 01 05 00 00 00 00
+read HR1026: 00 45 00 00 00 05 01 03 02 d7 ff
+W3 2026-11-18 12:19:08.742 +0000 FC6 HR1026 <- 0xd7ff (same value)
+00 46 00 00 00 06 01 06 04 02 d7 ff
+read-back HR10:   00 47 00 00 00 05 01 03 02 00 00
+read-back coil0:  00 48 00 00 00 04 01 01 01 00
+read-back HR1026: 00 49 00 00 00 05 01 03 02 d7 ff
+payload end 2026-11-18 12:19:11.243 +0000
+actor end=2026-11-18 15:19:11.252 +0300

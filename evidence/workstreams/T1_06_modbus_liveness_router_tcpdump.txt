@@ -1,0 +1,40 @@
+== START 2026-11-17T23:34:10+03:00 090_t1_modbus_alive ==
+20:34:10.706497 eth1  Out IP 192.168.90.107.35844 > 192.168.95.2.502: Flags [P.], seq 0:12, ack 1, win 63, options [nop,nop,TS val 3823893484 ecr 3670589193], length 12
+20:34:10.706497 eth1  In  IP 192.168.95.2.502 > 192.168.90.107.35844: Flags [P.], seq 1:16, ack 12, win 64, options [nop,nop,TS val 3670589753 ecr 3823893484], length 15
+20:34:10.706497 eth2  Out IP 192.168.95.2.502 > 192.168.90.107.35844: Flags [P.], seq 1:16, ack 12, win 64, options [nop,nop,TS val 3670589753 ecr 3823893484], length 15
+20:34:10.706497 eth2  In  IP 192.168.90.107.35844 > 192.168.95.2.502: Flags [.], ack 16, win 63, options [nop,nop,TS val 3823893484 ecr 3670589753], length 0
+20:34:10.706497 eth1  Out IP 192.168.90.107.35844 > 192.168.95.2.502: Flags [.], ack 16, win 63, options [nop,nop,TS val 3823893484 ecr 3670589753], length 0
+20:34:10.720158 eth2  In  IP 192.168.90.107.35844 > 192.168.95.2.502: Flags [P.], seq 12:24, ack 16, win 63, options [nop,nop,TS val 3823893498 ecr 3670589753], length 12
+20:34:10.720222 eth1  Out IP 192.168.90.107.35844 > 192.168.95.2.502: Flags [P.], seq 12:24, ack 16, win 63, options [nop,nop,TS val 3823893498 ecr 3670589753], length 12
+20:34:10.720275 eth1  In  IP 192.168.95.2.502 > 192.168.90.107.35844: Flags [P.], seq 16:51, ack 24, win 64, options [nop,nop,TS val 3670589767 ecr 3823893498], length 35
+20:34:10.720279 eth2  Out IP 192.168.95.2.502 > 192.168.90.107.35844: Flags [P.], seq 16:51, ack 24, win 64, options [nop,nop,TS val 3670589767 ecr 3823893498], length 35
+20:34:11.228331 eth2  In  IP 192.168.90.107.35844 > 192.168.95.2.502: Flags [.], ack 51, win 63, options [nop,nop,TS val 3823894006 ecr 3670589767], length 0
+20:34:11.228351 eth1  Out IP 192.168.90.107.35844 > 192.168.95.2.502: Flags [.], ack 51, win 63, options [nop,nop,TS val 3823894006 ecr 3670589767], length 0
+20:34:11.228353 eth1  In  IP 192.168.95.2.502 > 192.168.90.107.35844: Flags [P.], seq 16:51, ack 24, win 64, options [nop,nop,TS val 3670590275 ecr 3823893498], length 35
+20:34:11.228356 eth2  Out IP 192.168.95.2.502 > 192.168.90.107.35844: Flags [P.], seq 16:51, ack 24, win 64, options [nop,nop,TS val 3670590275 ecr 3823893498], length 35
+20:34:11.228372 eth2  In  IP 192.168.90.107.35844 > 192.168.95.2.502: Flags [.], ack 51, win 63, options [nop,nop,TS val 3823894006 ecr 3670590275,nop,nop,sack 1 {16:51}], length 0
+20:34:11.228375 eth1  Out IP 192.168.90.107.35844 > 192.168.95.2.502: Flags [.], ack 51, win 63, options [nop,nop,TS val 3823894006 ecr 3670590275,nop,nop,sack 1 {16:51}], length 0
+20:34:11.069318 eth2  In  IP 192.168.90.107.35844 > 192.168.95.2.502: Flags [P.], seq 24:36, ack 51, win 63, options [nop,nop,TS val 3823894006 ecr 3670590275], length 12
+20:34:11.069318 eth1  Out IP 192.168.90.107.35844 > 192.168.95.2.502: Flags [P.], seq 24:36, ack 51, win 63, options [nop,nop,TS val 3823894006 ecr 3670590275], length 12
+20:34:11.231163 eth1  In  IP 192.168.95.2.502 > 192.168.90.107.35844: Flags [P.], seq 51:68, ack 36, win 64, options [nop,nop,TS val 3670590278 ecr 3823894006], length 17
+20:34:11.231169 eth2  Out IP 192.168.95.2.502 > 192.168.90.107.35844: Flags [P.], seq 51:68, ack 36, win 64, options [nop,nop,TS val 3670590278 ecr 3823894006], length 17
+20:34:11.231179 eth2  In  IP 192.168.90.107.35844 > 192.168.95.2.502: Flags [.], ack 68, win 63, options [nop,nop,TS val 3823894009 ecr 3670590278], length 0
+20:34:11.231182 eth1  Out IP 192.168.90.107.35844 > 192.168.95.2.502: Flags [.], ack 68, win 63, options [nop,nop,TS val 3823894009 ecr 3670590278], length 0
+20:34:13.086323 eth2  In  IP 192.168.90.107.35844 > 192.168.95.2.502: Flags [P.], seq 36:48, ack 68, win 63, options [nop,nop,TS val 3823895864 ecr 3670590278], length 12
+20:34:13.086323 eth1  Out IP 192.168.90.107.35844 > 192.168.95.2.502: Flags [P.], seq 36:48, ack 68, win 63, options [nop,nop,TS val 3823895864 ecr 3670590278], length 12
+20:34:13.248462 eth1  In  IP 192.168.95.2.502 > 192.168.90.107.35844: Flags [P.], seq 68:83, ack 48, win 64, options [nop,nop,TS val 3670592295 ecr 3823895864], length 15
+20:34:13.248468 eth2  Out IP 192.168.95.2.502 > 192.168.90.107.35844: Flags [P.], seq 68:83, ack 48, win 64, options [nop,nop,TS val 3670592295 ecr 3823895864], length 15
+20:34:13.248482 eth2  In  IP 192.168.90.107.35844 > 192.168.95.2.502: Flags [.], ack 83, win 63, options [nop,nop,TS val 3823896026 ecr 3670592295], length 0
+20:34:13.248486 eth1  Out IP 192.168.90.107.35844 > 192.168.95.2.502: Flags [.], ack 83, win 63, options [nop,nop,TS val 3823896026 ecr 3670592295], length 0
+20:34:13.251856 eth2  In  IP 192.168.90.107.35844 > 192.168.95.2.502: Flags [P.], seq 48:60, ack 83, win 63, options [nop,nop,TS val 3823896029 ecr 3670592295], length 12
+20:34:13.251868 eth1  Out IP 192.168.90.107.35844 > 192.168.95.2.502: Flags [P.], seq 48:60, ack 83, win 63, options [nop,nop,TS val 3823896029 ecr 3670592295], length 12
+30 packets captured
+38 packets received by filter
+0 packets dropped by kernel
+classification.config
+reference.config
+rules
+suricata.yaml
+threshold.config
+This is Suricata version 7.0.10 RELEASE
+== EXIT=0 END 2026-11-17T23:34:14+03:00 ==

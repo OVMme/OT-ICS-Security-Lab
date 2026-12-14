@@ -1,0 +1,7 @@
+21:50:03.734 9000001 GRFICS: Modbus Write Command Detected 192.168.90.107 -> 192.168.95.2
+21:50:07.790 9100003 OTLAB C3 Write to PLC coil 0 manual_mode or coil 40 run_bit (manual takeo 192.168.90.107 -> 192.168.95.2
+21:50:07.871 9000001 GRFICS: Modbus Write Command Detected 192.168.90.107 -> 192.168.95.2
+21:50:07.878 9100003 OTLAB C3 Write to PLC coil 0 manual_mode or coil 40 run_bit (manual takeo 192.168.90.107 -> 192.168.95.2
+21:50:11.900 9100004 OTLAB C4 Write to PLC internal set-points (%MW, holding register >=1024) 192.168.90.107 -> 192.168.95.2
+21:50:12.911 9000001 GRFICS: Modbus Write Command Detected 192.168.90.107 -> 192.168.95.2
+21:50:12.925 9100004 OTLAB C4 Write to PLC internal set-points (%MW, holding register >=1024) 192.168.90.107 -> 192.168.95.2

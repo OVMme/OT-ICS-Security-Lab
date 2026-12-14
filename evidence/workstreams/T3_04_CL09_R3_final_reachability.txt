@@ -1,0 +1,51 @@
+== START 2026-11-18T00:35:46+03:00 330_t3_step3_cl09 ==
+2026-11-18T00:35:46+03:00
+backup -> config_pre_CL09
+rules now: 3
+flask: stopped
+flask: started
+flask                            RUNNING   pid 5668, uptime 0:00:06
+suricata                         RUNNING   pid 29, uptime 0:54:06
+dnsmasq                          RUNNING   pid 27, uptime 0:54:06
+-- iptables FORWARD --
+-P FORWARD DROP
+-A FORWARD -m conntrack --ctstate RELATED,ESTABLISHED -j ACCEPT
+-A FORWARD -m conntrack --ctstate INVALID -j DROP
+-A FORWARD -s 192.168.90.107/32 -d 192.168.95.2/32 -p tcp -m tcp --dport 502 -j ACCEPT
+-A FORWARD -s 192.168.95.5/32 -d 192.168.90.107/32 -p tcp -m tcp --dport 8080 -j ACCEPT
+-A FORWARD -s 192.168.95.0/24 -j LOGDROP
+-A FORWARD -s 192.168.95.0/24 -j ACCEPT
+-A FORWARD -j LOGDROP
+-- config rules --
+1 ACCEPT tcp 192.168.90.107/32 -> 192.168.95.2/32 502 | R1 CL-07 HMI -> PLC Modbus/TCP (baseline conduit, Appendix A.4)
+2 ACCEPT tcp 192.168.95.5/32 -> 192.168.90.107/32 8080 | R2 CL-07 EWS -> HMI web config (engineering conduit)
+3 DROP all 192.168.95.0/24 -> 0.0.0.0/0  | R3 CL-09 Default deny for ICS-originated traffic (overrides built-in ICS->any accept, V9)
+PLANT: PLC->HMI Modbus responses in 12s=18 ; healthy containers=5/5
+CL-09 plant check 1: PLANT_OK
+-- reachability after CL-09 (FINAL) --
+HMI   -> 192.168.95.2   :502   OPEN
+HMI   -> 192.168.95.2   :8080  TIMEOUT
+HMI   -> 192.168.95.5   :5900  TIMEOUT
+HMI   -> 192.168.95.10  :502   TIMEOUT
+EWS   -> 192.168.90.107 :8080  OPEN
+EWS   -> 192.168.90.107 :8081  TIMEOUT
+EWS   -> 192.168.95.2   :8080  OPEN
+EWS   -> 192.168.95.2   :502   OPEN
+-- firewall drop log (new entries) --
+2026-11-17T21:36:06 FW DROP: 192.168.90.107 -> 192.168.95.2 dport 8080
+2026-11-17T21:36:07 FW DROP: 192.168.90.107 -> 192.168.95.2 dport 8080
+2026-11-17T21:36:08 FW DROP: 192.168.90.107 -> 192.168.95.2 dport 8080
+2026-11-17T21:36:09 FW DROP: 192.168.90.107 -> 192.168.95.2 dport 8080
+2026-11-17T21:36:10 FW DROP: 192.168.90.107 -> 192.168.95.5 dport 5900
+2026-11-17T21:36:11 FW DROP: 192.168.90.107 -> 192.168.95.5 dport 5900
+2026-11-17T21:36:12 FW DROP: 192.168.90.107 -> 192.168.95.5 dport 5900
+2026-11-17T21:36:13 FW DROP: 192.168.90.107 -> 192.168.95.5 dport 5900
+2026-11-17T21:36:14 FW DROP: 192.168.90.107 -> 192.168.95.10 dport 502
+2026-11-17T21:36:15 FW DROP: 192.168.90.107 -> 192.168.95.10 dport 502
+2026-11-17T21:36:16 FW DROP: 192.168.90.107 -> 192.168.95.10 dport 502
+2026-11-17T21:36:17 FW DROP: 192.168.90.107 -> 192.168.95.10 dport 502
+PLANT: PLC->HMI Modbus responses in 12s=15 ; healthy containers=5/5
+CL-09 RESULT (30 s later): PLANT_OK
+backup -> config_after_task3_firewall
+2026-11-18T00:36:59+03:00
+== EXIT=0 END 2026-11-18T00:36:59+03:00 ==

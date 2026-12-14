@@ -1,0 +1,3 @@
+pressure,level before: 55244 28759
+pressure,level after: 55198 28854
+PLANT: PLC->HMI Modbus responses in 12s=18 ; healthy containers=5/5

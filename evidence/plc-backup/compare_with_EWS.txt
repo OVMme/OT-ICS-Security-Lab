@@ -1,0 +1,1 @@
+RESULT: running 326339.st == first 288 lines of EWS chemical.st (EWS copy only adds the OpenPLC (*DBG*) debug block) -> same control logic

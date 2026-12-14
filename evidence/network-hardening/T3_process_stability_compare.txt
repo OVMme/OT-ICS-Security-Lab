@@ -1,0 +1,2 @@
+T2_modbus_dmz_side: n=150 pressure(raw) min=55125 max=55386 mean=55255 | level(raw) min=28756 max=28924 mean=28843
+T3_modbus_after_firewall: n=149 pressure(raw) min=55125 max=55342 mean=55258 | level(raw) min=28757 max=28920 mean=28838

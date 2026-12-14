@@ -1,0 +1,21 @@
+S2 evidence collected 2026-11-18 14:46:22 +0300
+== SOC watcher (own state file, last 2 h of login events) ==
+===== SOC check 2026-11-18 14:46:22+0300 (initialised - history skipped) =====
+PLANT HMI<-PLC responses/5s=9 healthy=5/5 | PLC program integrity: MATCHES backup
+PLC  program=326339.st sha256=6f740158220d900c.. MATCHES backup; Programs table (count,last_upload)=(3, 1794953977)
+== PLC web: POST /login (302 = success, 200 = rejected) ==
+172.18.0.1 - - [18/Nov/2026 09:54:52] "[32mPOST /login HTTP/1.1[0m" 302 -
+172.18.0.1 - - [18/Nov/2026 09:56:33] "[32mPOST /login HTTP/1.1[0m" 302 -
+172.18.0.1 - - [18/Nov/2026 10:05:02] "[32mPOST /login HTTP/1.1[0m" 302 -
+172.18.0.1 - - [18/Nov/2026 10:28:39] "[32mPOST /login HTTP/1.1[0m" 302 -
+172.18.0.1 - - [18/Nov/2026 10:29:02] "[32mPOST /login HTTP/1.1[0m" 302 -
+172.18.0.1 - - [18/Nov/2026 10:29:07] "[32mPOST /login HTTP/1.1[0m" 302 -
+172.18.0.1 - - [18/Nov/2026 10:29:26] "[32mPOST /login HTTP/1.1[0m" 302 -
+172.18.0.1 - - [18/Nov/2026 11:43:49] "[32mPOST /login HTTP/1.1[0m" 302 -
+172.18.0.1 - - [18/Nov/2026 11:44:24] "POST /login HTTP/1.1" 200 -
+== Firewall UI: POST /login ==
+172.18.0.1 - - [18/Nov/2026 10:41:23] "POST /login?next=%2F HTTP/1.1" 302 -
+172.18.0.1 - - [18/Nov/2026 11:44:51] "POST /login?next=%2F HTTP/1.1" 200 -
+== HMI Scada-LTS: POST /login.htm ==
+172.18.0.1 - - [18/Nov/2026:10:50:06 +0000] "POST /login.htm HTTP/1.1" 302 -
+== Lockout check: OpenPLC/firewall UI have no attempt counter (code review); VM has no pam_faillock ==

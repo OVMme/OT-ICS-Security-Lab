@@ -1,0 +1,8 @@
+SCENARIO S4 (blind re-test)  actor=Incident and Compliance Lead  start=2026-11-18 15:41:30.833 +0300
+S4 start 2026-11-18T15:41:30+03:00
+e2ab404791de77e6029529ddf542228bd8aeeff9c44a758a3ce0bd4170f10136
+PLC:502 no connection
+PLC:8080 no connection
+EWS:5900 no connection
+S4 activity done 2026-11-18T15:41:47+03:00 - leave the device in place until the SOC contains it
+actor end=2026-11-18 15:41:47.265 +0300

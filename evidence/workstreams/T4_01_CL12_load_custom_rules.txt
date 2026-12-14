@@ -1,0 +1,20 @@
+== START 2026-11-18T00:47:11+03:00 400_t4_cl12_load_rules ==
+-- local.rules BEFORE --
+(absent)
+-- syntax check of full rule set (test mode, separate process) --
+E: detect: error parsing signature "alert tcp !$S7_CLIENT any -> $S7_SERVER 102 (content: "|32 07 00 00 00 00 00 08 00 08|"; offset: 0; depth: 10; content: "|00 01 12 04 11 44 01 00|"; offset: 11; depth: 8; msg: "S7 Enumerate Redpoint NSE Request CPU Function Read SZL attempt From Non Authorized Host";sid:1111302;priority:1;rev:1;)" from file /etc/suricata/rules/quickdraw.rules at line 119
+E: suricata: Loading signatures failed.
+-- suricata.log after USR2 --
+[29 - Suricata-Main] 2026-11-17 21:47:12 Error: rule-vars: Variable "FINS_CLIENT" is not defined in configuration file
+[29 - Suricata-Main] 2026-11-17 21:47:12 Error: detect: error parsing signature "alert udp !$FINS_CLIENT any -> $FINS_SERVER 9600 (content: "|80|"; offset: 0; depth: 1; content: "|05 01|"; offset: 10; depth: 2; msg: "OMRON FINS UDP Read Controller Attempt";sid:1111404;priority:1;rev:1;)" from file /etc/suricata/rules/quickdraw.rules at line 112
+[29 - Suricata-Main] 2026-11-17 21:47:12 Error: rule-vars: Variable "S7_CLIENT" is not defined in configuration file
+[29 - Suricata-Main] 2026-11-17 21:47:12 Error: detect: error parsing signature "alert tcp !$S7_CLIENT any -> $S7_SERVER 102 (content: "|32 07 00 00 00 00 00 08 00 08|"; offset: 0; depth: 10; content: "|00 01 12 04 11 44 01 00|"; offset: 11; depth: 8; msg: "S7 Enumerate Redpoint NSE Request CPU Function Read SZL attempt From Non Authorized Host";sid:1111302;priority:1;rev:1;)" from file /etc/suricata/rules/quickdraw.rules at line 119
+[29 - Suricata-Main] 2026-11-17 21:47:12 Info: detect: 412 signatures processed. 0 are IP-only rules, 41 are inspecting packet payload, 187 inspect application layer, 109 are decoder event only
+[29 - Suricata-Main] 2026-11-17 21:47:12 Notice: detect: rule reload complete
+-- local.rules AFTER --
+alert modbus !192.168.90.107 any -> 192.168.95.2 502 (msg:"OTLAB C1 Modbus WRITE to PLC from non-HMI source"; flow:to_server,established; modbus: access write; classtype:attempted-admin; priority:1; sid:9100001; rev:2;)
+alert tcp !192.168.90.107 any -> 192.168.95.2 502 (msg:"OTLAB C2 New Modbus/TCP connection attempt to PLC from non-baseline client"; flow:to_server; flags:S,12; classtype:attempted-recon; priority:2; sid:9100002; rev:2;)
+alert tcp any any -> 192.168.95.2 502 (msg:"OTLAB C3 Write to PLC coil 0 manual_mode or coil 40 run_bit (manual takeover / plant stop)"; flow:to_server,established; content:"|00 00|"; offset:2; depth:2; pcre:"/^.{7}[\x05\x0f]\x00[\x00\x28]/s"; classtype:attempted-admin; priority:1; sid:9100003; rev:2;)
+alert tcp any any -> 192.168.95.2 502 (msg:"OTLAB C4 Write to PLC internal set-points (%MW, holding register >=1024)"; flow:to_server,established; content:"|00 00|"; offset:2; depth:2; pcre:"/^.{7}[\x06\x10][\x04-\xff]/s"; classtype:attempted-admin; priority:1; sid:9100004; rev:2;)
+29 /usr/bin/suricata -i eth1 -c /etc/suricata/suricata.yaml
+== EXIT=0 END 2026-11-18T00:47:20+03:00 ==

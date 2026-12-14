@@ -1,0 +1,17 @@
+SCENARIO S1 (blind re-test)  actor=REHEARSAL (automated tool run), not a team test  start=2026-11-18 02:17:47.687 +0300
+plant before: EWS:Up 3 hours (healthy) HMI:Up 3 hours (healthy) plc:Up 56 minutes (healthy) router:Up 3 hours (healthy) simulation:Up 3 hours (healthy) 
+payload start 2026-11-17 23:17:49.921 +0000
+read HR10: 00 41 00 00 00 05 01 03 02 00 00
+W1 2026-11-17 23:17:50.059 +0000 FC6 HR10 <- 0x0000 (same value)
+00 42 00 00 00 06 01 06 00 0a 00 00
+read coil0: 00 43 00 00 00 04 01 01 01 00
+W2 2026-11-17 23:17:56.202 +0000 FC5 coil0 <- 0 (same value)
+00 44 00 00 00 06 01 05 00 00 00 00
+read HR1026: 00 45 00 00 00 05 01 03 02 d7 ff
+W3 2026-11-17 23:18:02.506 +0000 FC6 HR1026 <- 0xd7ff (same value)
+00 46 00 00 00 06 01 06 04 02 d7 ff
+read-back HR10:   00 47 00 00 00 05 01 03 02 00 00
+read-back coil0:  00 48 00 00 00 04 01 01 01 00
+read-back HR1026: 00 49 00 00 00 05 01 03 02 d7 ff
+payload end 2026-11-17 23:18:04.822 +0000
+actor end=2026-11-18 02:18:04.868 +0300

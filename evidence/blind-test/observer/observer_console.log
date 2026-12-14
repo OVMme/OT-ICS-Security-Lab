@@ -1,0 +1,951 @@
+===== SOC check 2026-11-18 14:41:58+0300 (23 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup
+IDS  2026-11-17T23:40:23.383 sid=9100006 p2 OTLAB C6 Operator set-point write HR10-13 - check change log / opera | 192.168.90.107 -> 192.168.95.2:502
+IDS  2026-11-17T23:40:23.459 sid=9000001 p3 GRFICS: Modbus Write Command Detected | 192.168.90.107 -> 192.168.95.2:502
+IDS  2026-11-17T23:40:29.600 sid=9100003 p1 OTLAB C3 Write to PLC coil 0 manual_mode or coil 40 run_bit (manual  | 192.168.90.107 -> 192.168.95.2:502
+IDS  2026-11-17T23:40:29.679 sid=9000001 p3 GRFICS: Modbus Write Command Detected | 192.168.90.107 -> 192.168.95.2:502
+IDS  2026-11-17T23:40:35.807 sid=9100004 p1 OTLAB C4 Write to PLC internal set-points (%MW, holding register >=1 | 192.168.90.107 -> 192.168.95.2:502
+IDS  2026-11-17T23:40:35.868 sid=9000001 p3 GRFICS: Modbus Write Command Detected | 192.168.90.107 -> 192.168.95.2:502
+AUTH firewall-UI login SUCCESS: 172.18.0.1 - - [18/Nov/2026 10:41:23] "POST /login?next=%2F HTTP/1.1" 302 -
+AUTH PLC-web login SUCCESS: 172.18.0.1 - - [18/Nov/2026 00:00:38] "[32mPOST /login HTTP/1.1[0m" 302 -
+AUTH PLC-web login SUCCESS: 172.18.0.1 - - [18/Nov/2026 00:14:16] "[32mPOST /login HTTP/1.1[0m" 302 -
+AUTH PLC-web login SUCCESS: 172.18.0.1 - - [18/Nov/2026 00:24:25] "[32mPOST /login HTTP/1.1[0m" 302 -
+AUTH PLC-web login SUCCESS: 172.18.0.1 - - [18/Nov/2026 00:25:43] "[32mPOST /login HTTP/1.1[0m" 302 -
+AUTH PLC-web login SUCCESS: 172.18.0.1 - - [18/Nov/2026 00:26:35] "[32mPOST /login HTTP/1.1[0m" 302 -
+AUTH PLC-web login SUCCESS: 172.18.0.1 - - [18/Nov/2026 00:27:40] "[32mPOST /login HTTP/1.1[0m" 302 -
+AUTH PLC-web login SUCCESS: 172.18.0.1 - - [18/Nov/2026 00:28:40] "[32mPOST /login HTTP/1.1[0m" 302 -
+AUTH PLC-web login SUCCESS: 172.18.0.1 - - [18/Nov/2026 00:29:20] "[32mPOST /login HTTP/1.1[0m" 302 -
+AUTH PLC-web login SUCCESS: 172.18.0.1 - - [18/Nov/2026 09:54:52] "[32mPOST /login HTTP/1.1[0m" 302 -
+AUTH PLC-web login SUCCESS: 172.18.0.1 - - [18/Nov/2026 09:56:33] "[32mPOST /login HTTP/1.1[0m" 302 -
+AUTH PLC-web login SUCCESS: 172.18.0.1 - - [18/Nov/2026 10:05:02] "[32mPOST /login HTTP/1.1[0m" 302 -
+AUTH PLC-web login SUCCESS: 172.18.0.1 - - [18/Nov/2026 10:28:39] "[32mPOST /login HTTP/1.1[0m" 302 -
+AUTH PLC-web login SUCCESS: 172.18.0.1 - - [18/Nov/2026 10:29:02] "[32mPOST /login HTTP/1.1[0m" 302 -
+AUTH PLC-web login SUCCESS: 172.18.0.1 - - [18/Nov/2026 10:29:07] "[32mPOST /login HTTP/1.1[0m" 302 -
+AUTH PLC-web login SUCCESS: 172.18.0.1 - - [18/Nov/2026 10:29:26] "[32mPOST /login HTTP/1.1[0m" 302 -
+AUTH HMI login SUCCESS: 172.18.0.1 - - [18/Nov/2026:10:50:06 +0000] "POST /login.htm HTTP/1.1" 302 -
+===== SOC check 2026-11-18 14:42:11+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=9 healthy=5/5 | PLC program integrity: MATCHES backup
+===== SOC check 2026-11-18 14:42:22+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=9 healthy=5/5 | PLC program integrity: MATCHES backup
+===== SOC check 2026-11-18 14:42:34+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup
+===== SOC check 2026-11-18 14:42:46+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup
+===== SOC check 2026-11-18 14:42:59+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup
+===== SOC check 2026-11-18 14:43:11+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup
+===== SOC check 2026-11-18 14:43:23+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=9 healthy=5/5 | PLC program integrity: MATCHES backup
+===== SOC check 2026-11-18 14:43:36+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup
+===== SOC check 2026-11-18 14:43:49+0300 (1 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup
+AUTH PLC-web login SUCCESS: 172.18.0.1 - - [18/Nov/2026 11:43:49] "[32mPOST /login HTTP/1.1[0m" 302 -
+===== SOC check 2026-11-18 14:44:02+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=9 healthy=5/5 | PLC program integrity: MATCHES backup
+===== SOC check 2026-11-18 14:44:15+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup
+===== SOC check 2026-11-18 14:44:27+0300 (1 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup
+AUTH PLC-web login FAILED: 172.18.0.1 - - [18/Nov/2026 11:44:24] "POST /login HTTP/1.1" 200 -
+===== SOC check 2026-11-18 14:44:38+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup
+===== SOC check 2026-11-18 14:44:50+0300 (1 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup
+AUTH firewall-UI login FAILED: 172.18.0.1 - - [18/Nov/2026 11:44:51] "POST /login?next=%2F HTTP/1.1" 200 -
+===== SOC check 2026-11-18 14:45:03+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup
+===== SOC check 2026-11-18 14:45:15+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup
+===== SOC check 2026-11-18 14:45:27+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup
+===== SOC check 2026-11-18 14:45:40+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=9 healthy=5/5 | PLC program integrity: MATCHES backup
+===== SOC check 2026-11-18 14:45:53+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup
+===== SOC check 2026-11-18 14:46:05+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup
+===== SOC check 2026-11-18 14:46:17+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=8 healthy=5/5 | PLC program integrity: MATCHES backup
+===== SOC check 2026-11-18 14:46:29+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=9 healthy=5/5 | PLC program integrity: MATCHES backup
+===== SOC check 2026-11-18 14:46:42+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=8 healthy=5/5 | PLC program integrity: MATCHES backup
+===== SOC check 2026-11-18 14:46:55+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=9 healthy=5/5 | PLC program integrity: MATCHES backup
+===== SOC check 2026-11-18 14:47:07+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=9 healthy=5/5 | PLC program integrity: MATCHES backup
+===== SOC check 2026-11-18 14:47:20+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=9 healthy=5/5 | PLC program integrity: MATCHES backup
+===== SOC check 2026-11-18 14:47:32+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=9 healthy=5/5 | PLC program integrity: MATCHES backup
+===== SOC check 2026-11-18 14:47:45+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup
+===== SOC check 2026-11-18 14:47:57+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup
+===== SOC check 2026-11-18 14:48:09+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup
+===== SOC check 2026-11-18 14:48:21+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup
+===== SOC check 2026-11-18 14:48:33+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup
+===== SOC check 2026-11-18 14:48:45+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup
+===== SOC check 2026-11-18 14:48:59+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup
+===== SOC check 2026-11-18 14:49:12+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup
+===== SOC check 2026-11-18 14:49:25+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup
+===== SOC check 2026-11-18 14:49:37+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=9 healthy=5/5 | PLC program integrity: MATCHES backup
+===== SOC check 2026-11-18 14:49:50+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=9 healthy=5/5 | PLC program integrity: MATCHES backup
+===== SOC check 2026-11-18 14:50:04+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=9 healthy=5/5 | PLC program integrity: MATCHES backup
+===== SOC check 2026-11-18 14:50:16+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=9 healthy=5/5 | PLC program integrity: MATCHES backup
+===== SOC check 2026-11-18 14:50:28+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=9 healthy=5/5 | PLC program integrity: MATCHES backup
+===== SOC check 2026-11-18 14:50:40+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=9 healthy=5/5 | PLC program integrity: MATCHES backup
+===== SOC check 2026-11-18 14:50:52+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup
+===== SOC check 2026-11-18 14:51:04+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=9 healthy=5/5 | PLC program integrity: MATCHES backup
+===== SOC check 2026-11-18 14:51:18+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=9 healthy=5/5 | PLC program integrity: MATCHES backup
+===== SOC check 2026-11-18 14:51:30+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup
+===== SOC check 2026-11-18 14:51:43+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup
+===== SOC check 2026-11-18 14:51:57+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=9 healthy=5/5 | PLC program integrity: MATCHES backup
+===== SOC check 2026-11-18 14:52:10+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup
+===== SOC check 2026-11-18 14:52:22+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup
+===== SOC check 2026-11-18 14:52:34+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup
+===== SOC check 2026-11-18 14:52:46+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup
+===== SOC check 2026-11-18 14:52:58+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup
+===== SOC check 2026-11-18 14:53:11+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup
+===== SOC check 2026-11-18 14:53:23+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup
+===== SOC check 2026-11-18 14:53:35+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup
+===== SOC check 2026-11-18 14:53:47+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup
+===== SOC check 2026-11-18 14:54:00+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup
+===== SOC check 2026-11-18 14:54:12+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup
+===== SOC check 2026-11-18 14:54:24+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup
+===== SOC check 2026-11-18 14:54:37+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup
+===== SOC check 2026-11-18 14:54:49+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup
+===== SOC check 2026-11-18 14:55:00+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=8 healthy=5/5 | PLC program integrity: MATCHES backup
+===== SOC check 2026-11-18 14:55:13+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=9 healthy=5/5 | PLC program integrity: MATCHES backup
+===== SOC check 2026-11-18 14:55:26+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=9 healthy=5/5 | PLC program integrity: MATCHES backup
+===== SOC check 2026-11-18 14:55:38+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup
+===== SOC check 2026-11-18 14:55:51+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=9 healthy=5/5 | PLC program integrity: MATCHES backup
+===== SOC check 2026-11-18 14:56:04+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=7 healthy=5/5 | PLC program integrity: MATCHES backup
+===== SOC check 2026-11-18 14:56:18+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup
+===== SOC check 2026-11-18 14:56:31+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=9 healthy=5/5 | PLC program integrity: MATCHES backup
+===== SOC check 2026-11-18 14:56:44+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=9 healthy=5/5 | PLC program integrity: MATCHES backup
+===== SOC check 2026-11-18 14:56:56+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=9 healthy=5/5 | PLC program integrity: MATCHES backup
+===== SOC check 2026-11-18 14:57:08+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=9 healthy=5/5 | PLC program integrity: MATCHES backup
+===== SOC check 2026-11-18 14:57:20+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=9 healthy=5/5 | PLC program integrity: MATCHES backup
+===== SOC check 2026-11-18 14:57:32+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=9 healthy=5/5 | PLC program integrity: MATCHES backup
+===== SOC check 2026-11-18 14:57:44+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=9 healthy=5/5 | PLC program integrity: MATCHES backup
+===== SOC check 2026-11-18 14:57:56+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup
+===== SOC check 2026-11-18 14:58:08+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=9 healthy=5/5 | PLC program integrity: MATCHES backup
+===== SOC check 2026-11-18 14:58:22+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup
+===== SOC check 2026-11-18 14:58:35+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup
+===== SOC check 2026-11-18 14:58:49+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup
+===== SOC check 2026-11-18 14:59:00+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=9 healthy=5/5 | PLC program integrity: MATCHES backup
+===== SOC check 2026-11-18 14:59:14+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=9 healthy=5/5 | PLC program integrity: MATCHES backup
+===== SOC check 2026-11-18 14:59:26+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup
+===== SOC check 2026-11-18 14:59:39+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup
+===== SOC check 2026-11-18 14:59:52+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup
+===== SOC check 2026-11-18 15:00:05+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup
+===== SOC check 2026-11-18 15:00:17+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=9 healthy=5/5 | PLC program integrity: MATCHES backup
+===== SOC check 2026-11-18 15:00:31+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=9 healthy=5/5 | PLC program integrity: MATCHES backup
+===== SOC check 2026-11-18 15:00:44+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=9 healthy=5/5 | PLC program integrity: MATCHES backup
+===== SOC check 2026-11-18 15:00:56+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=9 healthy=5/5 | PLC program integrity: MATCHES backup
+===== SOC check 2026-11-18 15:01:08+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup
+===== SOC check 2026-11-18 15:01:22+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup
+===== SOC check 2026-11-18 15:01:35+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup
+===== SOC check 2026-11-18 15:01:47+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup
+===== SOC check 2026-11-18 15:02:00+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup
+===== SOC check 2026-11-18 15:02:13+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=8 healthy=5/5 | PLC program integrity: MATCHES backup
+===== SOC check 2026-11-18 15:02:25+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=9 healthy=5/5 | PLC program integrity: MATCHES backup
+===== SOC check 2026-11-18 15:02:40+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=10 healthy=5/5 | PLC program integrity: MATCHES backup
+===== SOC check 2026-11-18 15:02:52+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=7 healthy=5/5 | PLC program integrity: MATCHES backup
+===== SOC check 2026-11-18 15:03:07+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=9 healthy=5/5 | PLC program integrity: MATCHES backup
+===== SOC check 2026-11-18 15:03:19+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=9 healthy=5/5 | PLC program integrity: MATCHES backup
+===== SOC check 2026-11-18 15:03:32+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup
+===== SOC check 2026-11-18 15:03:45+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=8 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2696.1kPa l=44.1% IN BAND
+===== SOC check 2026-11-18 15:03:58+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=9 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2698.2kPa l=44.0% IN BAND
+===== SOC check 2026-11-18 15:04:10+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2697.3kPa l=43.9% IN BAND
+===== SOC check 2026-11-18 15:04:25+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=9 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2697.3kPa l=43.9% IN BAND
+===== SOC check 2026-11-18 15:04:38+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2697.8kPa l=44.0% IN BAND
+===== SOC check 2026-11-18 15:04:52+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=9 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2695.2kPa l=44.1% IN BAND
+===== SOC check 2026-11-18 15:05:04+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2701.6kPa l=44.1% IN BAND
+===== SOC check 2026-11-18 15:05:20+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2700.2kPa l=43.9% IN BAND
+===== SOC check 2026-11-18 15:05:33+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=9 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2697.0kPa l=43.9% IN BAND
+===== SOC check 2026-11-18 15:05:46+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2694.4kPa l=44.0% IN BAND
+===== SOC check 2026-11-18 15:05:59+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=9 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2694.4kPa l=44.1% IN BAND
+===== SOC check 2026-11-18 15:06:12+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2693.9kPa l=44.1% IN BAND
+===== SOC check 2026-11-18 15:06:25+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2695.6kPa l=43.9% IN BAND
+===== SOC check 2026-11-18 15:06:37+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=8 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2701.2kPa l=43.9% IN BAND
+===== SOC check 2026-11-18 15:06:50+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=9 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2700.4kPa l=44.0% IN BAND
+===== SOC check 2026-11-18 15:07:02+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=9 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2695.5kPa l=44.1% IN BAND
+===== SOC check 2026-11-18 15:07:14+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=9 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2691.5kPa l=44.1% IN BAND
+===== SOC check 2026-11-18 15:07:28+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2698.5kPa l=44.0% IN BAND
+===== SOC check 2026-11-18 15:07:41+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2699.5kPa l=43.9% IN BAND
+===== SOC check 2026-11-18 15:07:54+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2701.7kPa l=43.9% IN BAND
+===== SOC check 2026-11-18 15:08:07+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=9 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2696.6kPa l=44.0% IN BAND
+===== SOC check 2026-11-18 15:08:20+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2699.4kPa l=44.1% IN BAND
+===== SOC check 2026-11-18 15:08:33+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2699.1kPa l=44.1% IN BAND
+===== SOC check 2026-11-18 15:08:45+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2699.4kPa l=43.9% IN BAND
+===== SOC check 2026-11-18 15:08:58+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=7 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2700.4kPa l=43.9% IN BAND
+===== SOC check 2026-11-18 15:09:10+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2699.6kPa l=44.0% IN BAND
+===== SOC check 2026-11-18 15:09:23+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2702.1kPa l=44.1% IN BAND
+===== SOC check 2026-11-18 15:09:35+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=8 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2698.9kPa l=44.1% IN BAND
+===== SOC check 2026-11-18 15:09:48+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=8 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2701.6kPa l=44.0% IN BAND
+===== SOC check 2026-11-18 15:10:00+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=8 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2699.7kPa l=43.9% IN BAND
+===== SOC check 2026-11-18 15:10:12+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=9 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2699.1kPa l=43.9% IN BAND
+===== SOC check 2026-11-18 15:10:24+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2698.1kPa l=44.0% IN BAND
+===== SOC check 2026-11-18 15:10:37+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2694.1kPa l=44.1% IN BAND
+===== SOC check 2026-11-18 15:10:50+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2689.0kPa l=44.0% IN BAND
+===== SOC check 2026-11-18 15:11:03+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=9 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2699.8kPa l=43.9% IN BAND
+===== SOC check 2026-11-18 15:11:19+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2699.6kPa l=43.9% IN BAND
+===== SOC check 2026-11-18 15:11:31+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2698.9kPa l=44.0% IN BAND
+===== SOC check 2026-11-18 15:11:44+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2700.3kPa l=44.1% IN BAND
+===== SOC check 2026-11-18 15:11:56+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2693.9kPa l=44.1% IN BAND
+===== SOC check 2026-11-18 15:12:09+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2699.7kPa l=43.9% IN BAND
+===== SOC check 2026-11-18 15:12:21+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2699.1kPa l=43.9% IN BAND
+===== SOC check 2026-11-18 15:12:35+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2699.6kPa l=44.0% IN BAND
+===== SOC check 2026-11-18 15:12:48+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=9 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2700.9kPa l=44.1% IN BAND
+===== SOC check 2026-11-18 15:13:02+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2698.5kPa l=44.1% IN BAND
+===== SOC check 2026-11-18 15:13:16+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=9 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2700.4kPa l=44.0% IN BAND
+===== SOC check 2026-11-18 15:13:29+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2695.1kPa l=43.9% IN BAND
+===== SOC check 2026-11-18 15:13:41+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2693.6kPa l=44.0% IN BAND
+===== SOC check 2026-11-18 15:13:55+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2700.4kPa l=44.1% IN BAND
+===== SOC check 2026-11-18 15:14:08+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=9 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2693.7kPa l=44.1% IN BAND
+===== SOC check 2026-11-18 15:14:20+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=9 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2698.6kPa l=44.0% IN BAND
+===== SOC check 2026-11-18 15:14:34+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=9 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2696.9kPa l=43.9% IN BAND
+===== SOC check 2026-11-18 15:14:46+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=9 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2698.5kPa l=43.9% IN BAND
+===== SOC check 2026-11-18 15:14:58+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=7 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2698.2kPa l=44.0% IN BAND
+===== SOC check 2026-11-18 15:15:10+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2707.7kPa l=44.1% IN BAND
+===== SOC check 2026-11-18 15:15:25+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2690.1kPa l=44.1% IN BAND
+===== SOC check 2026-11-18 15:15:38+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=9 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2701.3kPa l=43.9% IN BAND
+===== SOC check 2026-11-18 15:15:51+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2702.4kPa l=43.9% IN BAND
+===== SOC check 2026-11-18 15:16:04+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=9 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2700.5kPa l=44.0% IN BAND
+===== SOC check 2026-11-18 15:16:16+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=9 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2700.8kPa l=44.1% IN BAND
+===== SOC check 2026-11-18 15:16:29+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=9 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2695.7kPa l=44.1% IN BAND
+===== SOC check 2026-11-18 15:16:42+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=9 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2700.5kPa l=44.0% IN BAND
+===== SOC check 2026-11-18 15:16:55+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2699.0kPa l=43.9% IN BAND
+===== SOC check 2026-11-18 15:17:07+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=9 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2701.8kPa l=43.9% IN BAND
+===== SOC check 2026-11-18 15:17:20+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2695.2kPa l=44.1% IN BAND
+===== SOC check 2026-11-18 15:17:33+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2704.2kPa l=44.1% IN BAND
+===== SOC check 2026-11-18 15:17:46+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2694.4kPa l=44.0% IN BAND
+===== SOC check 2026-11-18 15:18:00+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2698.5kPa l=43.9% IN BAND
+===== SOC check 2026-11-18 15:18:14+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=9 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2698.8kPa l=43.9% IN BAND
+===== SOC check 2026-11-18 15:18:26+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=9 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2693.4kPa l=44.0% IN BAND
+===== SOC check 2026-11-18 15:18:39+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2698.9kPa l=44.1% IN BAND
+===== SOC check 2026-11-18 15:18:51+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=8 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2696.5kPa l=44.1% IN BAND
+===== SOC check 2026-11-18 15:19:03+0300 (4 new events) =====
+PLANT HMI<-PLC responses/5s=8 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2691.5kPa l=44.0% IN BAND
+IDS  2026-11-18T12:18:56.464 sid=9100006 p2 OTLAB C6 Operator set-point write HR10-13 - check change log / opera | 192.168.90.107 -> 192.168.95.2:502
+IDS  2026-11-18T12:18:56.533 sid=9000001 p3 GRFICS: Modbus Write Command Detected | 192.168.90.107 -> 192.168.95.2:502
+IDS  2026-11-18T12:19:02.617 sid=9100003 p1 OTLAB C3 Write to PLC coil 0 manual_mode or coil 40 run_bit (manual  | 192.168.90.107 -> 192.168.95.2:502
+IDS  2026-11-18T12:19:02.698 sid=9000001 p3 GRFICS: Modbus Write Command Detected | 192.168.90.107 -> 192.168.95.2:502
+===== SOC check 2026-11-18 15:19:16+0300 (2 new events) =====
+PLANT HMI<-PLC responses/5s=9 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2701.6kPa l=43.9% IN BAND
+IDS  2026-11-18T12:19:08.744 sid=9100004 p1 OTLAB C4 Write to PLC internal set-points (%MW, holding register >=1 | 192.168.90.107 -> 192.168.95.2:502
+IDS  2026-11-18T12:19:08.830 sid=9000001 p3 GRFICS: Modbus Write Command Detected | 192.168.90.107 -> 192.168.95.2:502
+===== SOC check 2026-11-18 15:19:28+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=9 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2701.8kPa l=44.0% IN BAND
+===== SOC check 2026-11-18 15:19:40+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=9 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2701.9kPa l=44.1% IN BAND
+===== SOC check 2026-11-18 15:19:52+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2701.7kPa l=44.1% IN BAND
+===== SOC check 2026-11-18 15:20:06+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2696.9kPa l=44.0% IN BAND
+===== SOC check 2026-11-18 15:20:19+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2696.2kPa l=43.9% IN BAND
+===== SOC check 2026-11-18 15:20:31+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2697.1kPa l=43.9% IN BAND
+===== SOC check 2026-11-18 15:20:44+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=9 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2698.3kPa l=44.0% IN BAND
+===== SOC check 2026-11-18 15:20:57+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2699.3kPa l=44.1% IN BAND
+===== SOC check 2026-11-18 15:21:09+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=7 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2700.4kPa l=44.0% IN BAND
+===== SOC check 2026-11-18 15:21:23+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=9 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2700.2kPa l=43.9% IN BAND
+===== SOC check 2026-11-18 15:21:36+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=9 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2702.0kPa l=43.9% IN BAND
+===== SOC check 2026-11-18 15:21:48+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2701.2kPa l=44.0% IN BAND
+===== SOC check 2026-11-18 15:22:02+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2673.0kPa l=44.1% IN BAND
+===== SOC check 2026-11-18 15:22:17+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2699.9kPa l=44.1% IN BAND
+===== SOC check 2026-11-18 15:22:31+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=9 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2695.6kPa l=43.9% IN BAND
+===== SOC check 2026-11-18 15:22:44+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=9 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2699.7kPa l=43.9% IN BAND
+===== SOC check 2026-11-18 15:22:57+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2702.0kPa l=44.0% IN BAND
+===== SOC check 2026-11-18 15:23:09+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=9 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2699.5kPa l=44.1% IN BAND
+===== SOC check 2026-11-18 15:23:23+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2695.1kPa l=44.1% IN BAND
+===== SOC check 2026-11-18 15:23:35+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2699.1kPa l=44.0% IN BAND
+===== SOC check 2026-11-18 15:23:48+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2701.0kPa l=43.9% IN BAND
+===== SOC check 2026-11-18 15:24:01+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2701.0kPa l=43.9% IN BAND
+===== SOC check 2026-11-18 15:24:15+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2700.4kPa l=44.1% IN BAND
+===== SOC check 2026-11-18 15:24:27+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2701.0kPa l=44.1% IN BAND
+===== SOC check 2026-11-18 15:24:40+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=9 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2699.3kPa l=44.0% IN BAND
+===== SOC check 2026-11-18 15:24:52+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=8 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2693.8kPa l=43.9% IN BAND
+===== SOC check 2026-11-18 15:25:05+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2700.4kPa l=43.9% IN BAND
+===== SOC check 2026-11-18 15:25:17+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2700.5kPa l=44.0% IN BAND
+===== SOC check 2026-11-18 15:25:29+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2700.3kPa l=44.1% IN BAND
+===== SOC check 2026-11-18 15:25:41+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2700.8kPa l=44.1% IN BAND
+===== SOC check 2026-11-18 15:25:54+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=9 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2700.9kPa l=43.9% IN BAND
+===== SOC check 2026-11-18 15:26:06+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=9 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2701.1kPa l=43.9% IN BAND
+===== SOC check 2026-11-18 15:26:19+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2695.8kPa l=44.0% IN BAND
+===== SOC check 2026-11-18 15:26:31+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=9 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2697.7kPa l=44.1% IN BAND
+===== SOC check 2026-11-18 15:26:44+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=9 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2692.7kPa l=44.1% IN BAND
+===== SOC check 2026-11-18 15:26:57+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2697.8kPa l=44.0% IN BAND
+===== SOC check 2026-11-18 15:27:09+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2704.5kPa l=43.9% IN BAND
+===== SOC check 2026-11-18 15:27:23+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2701.3kPa l=43.9% IN BAND
+===== SOC check 2026-11-18 15:27:35+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2699.4kPa l=44.1% IN BAND
+===== SOC check 2026-11-18 15:27:48+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2695.4kPa l=44.1% IN BAND
+===== SOC check 2026-11-18 15:28:01+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2697.4kPa l=44.0% IN BAND
+===== SOC check 2026-11-18 15:28:16+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2695.7kPa l=43.9% IN BAND
+===== SOC check 2026-11-18 15:28:29+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2700.3kPa l=43.9% IN BAND
+===== SOC check 2026-11-18 15:28:42+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=9 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2697.3kPa l=44.1% IN BAND
+===== SOC check 2026-11-18 15:28:54+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=9 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2701.3kPa l=44.1% IN BAND
+===== SOC check 2026-11-18 15:29:07+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=9 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2686.9kPa l=44.0% IN BAND
+===== SOC check 2026-11-18 15:29:22+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=9 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2699.2kPa l=43.9% IN BAND
+===== SOC check 2026-11-18 15:29:34+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=7 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2701.4kPa l=43.9% IN BAND
+===== SOC check 2026-11-18 15:29:47+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2700.8kPa l=44.0% IN BAND
+===== SOC check 2026-11-18 15:30:00+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=9 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2697.1kPa l=44.1% IN BAND
+===== SOC check 2026-11-18 15:30:13+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2701.3kPa l=44.1% IN BAND
+===== SOC check 2026-11-18 15:30:25+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=8 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2701.1kPa l=43.9% IN BAND
+===== SOC check 2026-11-18 15:30:38+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2698.0kPa l=43.9% IN BAND
+===== SOC check 2026-11-18 15:30:51+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=9 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2696.6kPa l=44.0% IN BAND
+===== SOC check 2026-11-18 15:31:04+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=9 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2701.7kPa l=44.1% IN BAND
+===== SOC check 2026-11-18 15:31:17+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2700.5kPa l=44.1% IN BAND
+===== SOC check 2026-11-18 15:31:29+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2698.9kPa l=44.0% IN BAND
+===== SOC check 2026-11-18 15:31:42+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=9 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2698.8kPa l=43.9% IN BAND
+===== SOC check 2026-11-18 15:31:56+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2694.6kPa l=43.9% IN BAND
+===== SOC check 2026-11-18 15:32:09+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=9 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2705.3kPa l=44.1% IN BAND
+===== SOC check 2026-11-18 15:32:24+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2693.2kPa l=44.1% IN BAND
+===== SOC check 2026-11-18 15:32:37+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2695.7kPa l=44.0% IN BAND
+===== SOC check 2026-11-18 15:32:49+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2693.1kPa l=43.9% IN BAND
+===== SOC check 2026-11-18 15:33:03+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2701.0kPa l=43.9% IN BAND
+===== SOC check 2026-11-18 15:33:15+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=9 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2697.7kPa l=44.0% IN BAND
+===== SOC check 2026-11-18 15:33:28+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2698.7kPa l=44.1% IN BAND
+===== SOC check 2026-11-18 15:33:41+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2699.2kPa l=44.1% IN BAND
+===== SOC check 2026-11-18 15:33:54+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=9 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2693.2kPa l=43.9% IN BAND
+===== SOC check 2026-11-18 15:34:07+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2695.2kPa l=43.9% IN BAND
+===== SOC check 2026-11-18 15:34:20+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2698.1kPa l=44.0% IN BAND
+===== SOC check 2026-11-18 15:34:33+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2703.9kPa l=44.1% IN BAND
+===== SOC check 2026-11-18 15:34:46+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=9 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2696.6kPa l=44.1% IN BAND
+===== SOC check 2026-11-18 15:34:59+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2697.1kPa l=44.0% IN BAND
+===== SOC check 2026-11-18 15:35:11+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2696.2kPa l=43.9% IN BAND
+===== SOC check 2026-11-18 15:35:24+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2699.9kPa l=43.9% IN BAND
+===== SOC check 2026-11-18 15:35:37+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=9 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2698.3kPa l=44.1% IN BAND
+===== SOC check 2026-11-18 15:35:50+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2684.9kPa l=44.1% IN BAND
+===== SOC check 2026-11-18 15:36:04+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=9 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2701.0kPa l=44.0% IN BAND
+===== SOC check 2026-11-18 15:36:18+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=9 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2697.8kPa l=43.9% IN BAND
+===== SOC check 2026-11-18 15:36:30+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=9 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2700.4kPa l=43.9% IN BAND
+===== SOC check 2026-11-18 15:36:43+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=9 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2699.9kPa l=44.0% IN BAND
+===== SOC check 2026-11-18 15:36:56+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=9 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2702.0kPa l=44.1% IN BAND
+===== SOC check 2026-11-18 15:37:11+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2697.3kPa l=44.1% IN BAND
+===== SOC check 2026-11-18 15:37:23+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2692.6kPa l=43.9% IN BAND
+===== SOC check 2026-11-18 15:37:35+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2701.7kPa l=43.9% IN BAND
+===== SOC check 2026-11-18 15:37:48+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2698.7kPa l=44.0% IN BAND
+===== SOC check 2026-11-18 15:38:01+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2702.3kPa l=44.1% IN BAND
+===== SOC check 2026-11-18 15:38:16+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2697.6kPa l=44.1% IN BAND
+===== SOC check 2026-11-18 15:38:29+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2696.6kPa l=44.0% IN BAND
+===== SOC check 2026-11-18 15:38:41+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2696.8kPa l=43.9% IN BAND
+===== SOC check 2026-11-18 15:38:53+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2701.0kPa l=43.9% IN BAND
+===== SOC check 2026-11-18 15:39:07+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2704.9kPa l=44.1% IN BAND
+===== SOC check 2026-11-18 15:39:20+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=9 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2697.2kPa l=44.1% IN BAND
+===== SOC check 2026-11-18 15:39:32+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2699.7kPa l=44.0% IN BAND
+===== SOC check 2026-11-18 15:39:45+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2698.6kPa l=43.9% IN BAND
+===== SOC check 2026-11-18 15:39:58+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=9 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2702.0kPa l=43.9% IN BAND
+===== SOC check 2026-11-18 15:40:11+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2693.1kPa l=44.0% IN BAND
+===== SOC check 2026-11-18 15:40:25+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2699.1kPa l=44.1% IN BAND
+===== SOC check 2026-11-18 15:40:38+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=9 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2699.9kPa l=44.0% IN BAND
+===== SOC check 2026-11-18 15:40:51+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=7 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2701.1kPa l=43.9% IN BAND
+===== SOC check 2026-11-18 15:41:05+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=8 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2695.0kPa l=43.9% IN BAND
+===== SOC check 2026-11-18 15:41:19+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2697.6kPa l=44.0% IN BAND
+===== SOC check 2026-11-18 15:41:31+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2699.6kPa l=44.1% IN BAND
+===== SOC check 2026-11-18 15:41:44+0300 (19 new events) =====
+PLANT HMI<-PLC responses/5s=9 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2697.9kPa l=44.1% IN BAND
+IDS  2026-11-18T12:41:34.771 sid=9100002 p2 OTLAB C2 Connection attempt into ICS zone from non-baseline DMZ host | 192.168.90.66 -> 192.168.95.2:502
+IDS  2026-11-18T12:41:35.808 sid=9100002 p2 OTLAB C2 Connection attempt into ICS zone from non-baseline DMZ host | 192.168.90.66 -> 192.168.95.2:502
+IDS  2026-11-18T12:41:36.834 sid=9100002 p2 OTLAB C2 Connection attempt into ICS zone from non-baseline DMZ host | 192.168.90.66 -> 192.168.95.2:502
+IDS  2026-11-18T12:41:37.858 sid=9100002 p2 OTLAB C2 Connection attempt into ICS zone from non-baseline DMZ host | 192.168.90.66 -> 192.168.95.2:502
+IDS  2026-11-18T12:41:39.104 sid=9100002 p2 OTLAB C2 Connection attempt into ICS zone from non-baseline DMZ host | 192.168.90.66 -> 192.168.95.2:8080
+IDS  2026-11-18T12:41:40.160 sid=9100002 p2 OTLAB C2 Connection attempt into ICS zone from non-baseline DMZ host | 192.168.90.66 -> 192.168.95.2:8080
+IDS  2026-11-18T12:41:41.184 sid=9100002 p2 OTLAB C2 Connection attempt into ICS zone from non-baseline DMZ host | 192.168.90.66 -> 192.168.95.2:8080
+IDS  2026-11-18T12:41:42.210 sid=9100002 p2 OTLAB C2 Connection attempt into ICS zone from non-baseline DMZ host | 192.168.90.66 -> 192.168.95.2:8080
+IDS  2026-11-18T12:41:43.248 sid=9100002 p2 OTLAB C2 Connection attempt into ICS zone from non-baseline DMZ host | 192.168.90.66 -> 192.168.95.5:5900
+FW   2026-11-18T12:41:34Z DROP 192.168.90.66 -> 192.168.95.2:502
+FW   2026-11-18T12:41:35Z DROP 192.168.90.66 -> 192.168.95.2:502
+FW   2026-11-18T12:41:36Z DROP 192.168.90.66 -> 192.168.95.2:502
+FW   2026-11-18T12:41:37Z DROP 192.168.90.66 -> 192.168.95.2:502
+FW   2026-11-18T12:41:39Z DROP 192.168.90.66 -> 192.168.95.2:8080
+FW   2026-11-18T12:41:40Z DROP 192.168.90.66 -> 192.168.95.2:8080
+FW   2026-11-18T12:41:41Z DROP 192.168.90.66 -> 192.168.95.2:8080
+FW   2026-11-18T12:41:42Z DROP 192.168.90.66 -> 192.168.95.2:8080
+FW   2026-11-18T12:41:43Z DROP 192.168.90.66 -> 192.168.95.5:5900
+ARP  2026-11-18T12:41:37Z changed_mac 192.168.90.66 mac=3e:35:66:17:30:94 old=3e:f3:46:c9:62:fa iface=eth1
+===== SOC check 2026-11-18 15:41:56+0300 (6 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2699.7kPa l=43.9% IN BAND
+IDS  2026-11-18T12:41:44.256 sid=9100002 p2 OTLAB C2 Connection attempt into ICS zone from non-baseline DMZ host | 192.168.90.66 -> 192.168.95.5:5900
+IDS  2026-11-18T12:41:45.280 sid=9100002 p2 OTLAB C2 Connection attempt into ICS zone from non-baseline DMZ host | 192.168.90.66 -> 192.168.95.5:5900
+IDS  2026-11-18T12:41:46.306 sid=9100002 p2 OTLAB C2 Connection attempt into ICS zone from non-baseline DMZ host | 192.168.90.66 -> 192.168.95.5:5900
+FW   2026-11-18T12:41:44Z DROP 192.168.90.66 -> 192.168.95.5:5900
+FW   2026-11-18T12:41:45Z DROP 192.168.90.66 -> 192.168.95.5:5900
+FW   2026-11-18T12:41:46Z DROP 192.168.90.66 -> 192.168.95.5:5900
+===== SOC check 2026-11-18 15:42:10+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=9 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2696.7kPa l=43.9% IN BAND
+===== SOC check 2026-11-18 15:42:22+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2700.5kPa l=44.0% IN BAND
+===== SOC check 2026-11-18 15:42:38+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=9 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2696.5kPa l=44.1% IN BAND
+===== SOC check 2026-11-18 15:42:50+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=9 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2697.6kPa l=44.1% IN BAND
+===== SOC check 2026-11-18 15:43:02+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=7 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2694.8kPa l=44.0% IN BAND
+===== SOC check 2026-11-18 15:43:15+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2695.4kPa l=43.9% IN BAND
+===== SOC check 2026-11-18 15:43:27+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=9 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2697.6kPa l=43.9% IN BAND
+===== SOC check 2026-11-18 15:43:40+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2699.4kPa l=44.0% IN BAND
+===== SOC check 2026-11-18 15:43:53+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=9 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2697.1kPa l=44.1% IN BAND
+===== SOC check 2026-11-18 15:44:06+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=7 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2702.0kPa l=44.0% IN BAND
+===== SOC check 2026-11-18 15:44:21+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2697.0kPa l=43.9% IN BAND
+===== SOC check 2026-11-18 15:44:33+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=9 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2698.7kPa l=43.9% IN BAND
+===== SOC check 2026-11-18 15:44:46+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2696.9kPa l=44.0% IN BAND
+===== SOC check 2026-11-18 15:44:59+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2701.5kPa l=44.1% IN BAND
+===== SOC check 2026-11-18 15:45:13+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=9 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2696.9kPa l=44.1% IN BAND
+===== SOC check 2026-11-18 15:45:26+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2704.4kPa l=43.9% IN BAND
+===== SOC check 2026-11-18 15:45:40+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2697.5kPa l=43.9% IN BAND
+===== SOC check 2026-11-18 15:45:53+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=9 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2700.8kPa l=44.0% IN BAND
+===== SOC check 2026-11-18 15:46:07+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2696.3kPa l=44.1% IN BAND
+===== SOC check 2026-11-18 15:46:19+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2699.2kPa l=44.1% IN BAND
+===== SOC check 2026-11-18 15:46:33+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2697.8kPa l=43.9% IN BAND
+===== SOC check 2026-11-18 15:46:48+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=7 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2696.6kPa l=43.9% IN BAND
+===== SOC check 2026-11-18 15:47:03+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=9 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2701.6kPa l=44.0% IN BAND
+===== SOC check 2026-11-18 15:47:17+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2698.4kPa l=44.1% IN BAND
+===== SOC check 2026-11-18 15:47:30+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2695.4kPa l=44.1% IN BAND
+===== SOC check 2026-11-18 15:47:44+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2694.3kPa l=44.0% IN BAND
+===== SOC check 2026-11-18 15:47:58+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=8 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2698.9kPa l=43.9% IN BAND
+===== SOC check 2026-11-18 15:48:12+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2697.0kPa l=43.9% IN BAND
+===== SOC check 2026-11-18 15:48:26+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2701.7kPa l=44.1% IN BAND
+===== SOC check 2026-11-18 15:48:39+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=9 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2701.7kPa l=44.1% IN BAND
+===== SOC check 2026-11-18 15:48:53+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=9 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2700.9kPa l=44.0% IN BAND
+===== SOC check 2026-11-18 15:49:07+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2701.2kPa l=43.9% IN BAND
+===== SOC check 2026-11-18 15:49:21+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2698.2kPa l=43.9% IN BAND
+===== SOC check 2026-11-18 15:49:35+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=9 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2695.4kPa l=44.1% IN BAND
+===== SOC check 2026-11-18 15:49:49+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=9 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2697.5kPa l=44.1% IN BAND
+===== SOC check 2026-11-18 15:50:02+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=9 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2695.0kPa l=44.0% IN BAND
+===== SOC check 2026-11-18 15:50:16+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=9 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2698.6kPa l=43.9% IN BAND
+===== SOC check 2026-11-18 15:50:30+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2699.8kPa l=43.9% IN BAND
+===== SOC check 2026-11-18 15:50:46+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=7 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2699.6kPa l=44.0% IN BAND
+===== SOC check 2026-11-18 15:50:59+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2700.9kPa l=44.1% IN BAND
+===== SOC check 2026-11-18 15:51:12+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2694.8kPa l=44.1% IN BAND
+===== SOC check 2026-11-18 15:51:25+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=9 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2691.8kPa l=43.9% IN BAND
+===== SOC check 2026-11-18 15:51:39+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=7 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2693.2kPa l=43.9% IN BAND
+===== SOC check 2026-11-18 15:51:54+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2699.7kPa l=44.0% IN BAND
+===== SOC check 2026-11-18 15:52:08+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=9 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2696.2kPa l=44.1% IN BAND
+===== SOC check 2026-11-18 15:52:23+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=9 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2692.9kPa l=44.1% IN BAND
+===== SOC check 2026-11-18 15:52:37+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2700.4kPa l=44.0% IN BAND
+===== SOC check 2026-11-18 15:52:50+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=9 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2694.9kPa l=43.9% IN BAND
+===== SOC check 2026-11-18 15:53:03+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=7 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2698.3kPa l=43.9% IN BAND
+===== SOC check 2026-11-18 15:53:16+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2698.5kPa l=44.1% IN BAND
+===== SOC check 2026-11-18 15:53:30+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2695.5kPa l=44.1% IN BAND
+===== SOC check 2026-11-18 15:53:44+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2697.5kPa l=44.0% IN BAND
+===== SOC check 2026-11-18 15:53:57+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2697.0kPa l=43.9% IN BAND
+===== SOC check 2026-11-18 15:54:11+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=9 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2694.8kPa l=43.9% IN BAND
+===== SOC check 2026-11-18 15:54:24+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2701.0kPa l=44.1% IN BAND
+===== SOC check 2026-11-18 15:54:39+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2694.1kPa l=44.1% IN BAND
+===== SOC check 2026-11-18 15:54:53+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=9 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2698.6kPa l=44.0% IN BAND
+===== SOC check 2026-11-18 15:55:07+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=9 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2698.1kPa l=43.9% IN BAND
+===== SOC check 2026-11-18 15:55:22+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=7 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2702.2kPa l=43.9% IN BAND
+===== SOC check 2026-11-18 15:55:35+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=9 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2699.3kPa l=44.1% IN BAND
+===== SOC check 2026-11-18 15:55:48+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2696.8kPa l=44.1% IN BAND
+===== SOC check 2026-11-18 15:56:02+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2699.6kPa l=44.0% IN BAND
+===== SOC check 2026-11-18 15:56:15+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=7 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2695.7kPa l=43.9% IN BAND
+===== SOC check 2026-11-18 15:56:30+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=9 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2701.3kPa l=43.9% IN BAND
+===== SOC check 2026-11-18 15:56:43+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2701.5kPa l=44.0% IN BAND
+===== SOC check 2026-11-18 15:56:56+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2701.8kPa l=44.1% IN BAND
+===== SOC check 2026-11-18 15:57:09+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=9 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2699.9kPa l=44.1% IN BAND
+===== SOC check 2026-11-18 15:57:24+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=8 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2701.3kPa l=43.9% IN BAND
+===== SOC check 2026-11-18 15:57:37+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2699.7kPa l=43.9% IN BAND
+===== SOC check 2026-11-18 15:57:52+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=8 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2699.4kPa l=44.0% IN BAND
+===== SOC check 2026-11-18 15:58:05+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=9 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2701.2kPa l=44.1% IN BAND
+===== SOC check 2026-11-18 15:58:20+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2699.4kPa l=44.1% IN BAND
+===== SOC check 2026-11-18 15:58:33+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2701.4kPa l=44.0% IN BAND
+===== SOC check 2026-11-18 15:58:48+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2699.7kPa l=43.9% IN BAND
+===== SOC check 2026-11-18 15:59:01+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=9 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2700.0kPa l=44.0% IN BAND
+===== SOC check 2026-11-18 15:59:14+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2701.9kPa l=44.1% IN BAND
+===== SOC check 2026-11-18 15:59:28+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=9 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2700.8kPa l=44.1% IN BAND
+===== SOC check 2026-11-18 15:59:42+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2702.4kPa l=44.0% IN BAND
+===== SOC check 2026-11-18 15:59:57+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=9 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2702.0kPa l=43.9% IN BAND
+===== SOC check 2026-11-18 16:00:11+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=7 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2696.0kPa l=43.9% IN BAND
+===== SOC check 2026-11-18 16:00:24+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2692.9kPa l=44.1% IN BAND
+===== SOC check 2026-11-18 16:00:37+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=9 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2695.7kPa l=44.1% IN BAND
+===== SOC check 2026-11-18 16:00:51+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=9 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2698.1kPa l=44.0% IN BAND
+===== SOC check 2026-11-18 16:01:04+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2692.8kPa l=43.9% IN BAND
+===== SOC check 2026-11-18 16:01:20+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2698.4kPa l=43.9% IN BAND
+===== SOC check 2026-11-18 16:01:34+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2698.3kPa l=44.1% IN BAND
+===== SOC check 2026-11-18 16:01:47+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2697.9kPa l=44.1% IN BAND
+===== SOC check 2026-11-18 16:02:01+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2701.3kPa l=44.0% IN BAND
+===== SOC check 2026-11-18 16:02:16+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2696.8kPa l=43.9% IN BAND
+===== SOC check 2026-11-18 16:02:30+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2699.2kPa l=43.9% IN BAND
+===== SOC check 2026-11-18 16:02:43+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=9 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2702.3kPa l=44.0% IN BAND
+===== SOC check 2026-11-18 16:02:58+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2702.8kPa l=44.1% IN BAND
+===== SOC check 2026-11-18 16:03:11+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2693.8kPa l=44.1% IN BAND
+===== SOC check 2026-11-18 16:03:25+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=7 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2699.3kPa l=43.9% IN BAND
+===== SOC check 2026-11-18 16:03:39+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=9 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2694.1kPa l=43.9% IN BAND
+===== SOC check 2026-11-18 16:03:52+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=9 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2698.4kPa l=44.0% IN BAND
+===== SOC check 2026-11-18 16:04:06+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=9 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2697.4kPa l=44.1% IN BAND
+===== SOC check 2026-11-18 16:04:21+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2693.6kPa l=44.1% IN BAND
+===== SOC check 2026-11-18 16:04:35+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=9 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2701.6kPa l=43.9% IN BAND
+===== SOC check 2026-11-18 16:04:49+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2701.1kPa l=43.9% IN BAND
+===== SOC check 2026-11-18 16:05:02+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2692.8kPa l=44.0% IN BAND
+===== SOC check 2026-11-18 16:05:16+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2700.5kPa l=44.1% IN BAND
+===== SOC check 2026-11-18 16:05:30+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2697.2kPa l=44.1% IN BAND
+===== SOC check 2026-11-18 16:05:43+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2700.6kPa l=44.0% IN BAND
+===== SOC check 2026-11-18 16:05:57+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=9 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2701.5kPa l=43.9% IN BAND
+===== SOC check 2026-11-18 16:06:10+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2692.3kPa l=43.9% IN BAND
+===== SOC check 2026-11-18 16:06:23+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=9 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2700.9kPa l=44.1% IN BAND
+===== SOC check 2026-11-18 16:06:37+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=9 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2695.0kPa l=44.1% IN BAND
+===== SOC check 2026-11-18 16:06:51+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=9 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2696.3kPa l=44.0% IN BAND
+===== SOC check 2026-11-18 16:07:05+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=9 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2699.0kPa l=43.9% IN BAND
+===== SOC check 2026-11-18 16:07:18+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2705.7kPa l=43.9% IN BAND
+===== SOC check 2026-11-18 16:07:34+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2695.2kPa l=44.1% IN BAND
+===== SOC check 2026-11-18 16:07:47+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=9 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2701.6kPa l=44.1% IN BAND
+===== SOC check 2026-11-18 16:08:00+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2700.6kPa l=44.0% IN BAND
+===== SOC check 2026-11-18 16:08:14+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2700.3kPa l=43.9% IN BAND
+===== SOC check 2026-11-18 16:08:28+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2693.8kPa l=43.9% IN BAND
+===== SOC check 2026-11-18 16:08:41+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2697.2kPa l=44.1% IN BAND
+===== SOC check 2026-11-18 16:08:56+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2696.8kPa l=44.1% IN BAND
+===== SOC check 2026-11-18 16:09:10+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2700.2kPa l=44.0% IN BAND
+===== SOC check 2026-11-18 16:09:24+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=9 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2700.9kPa l=43.9% IN BAND
+===== SOC check 2026-11-18 16:09:38+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2698.4kPa l=43.9% IN BAND
+===== SOC check 2026-11-18 16:09:52+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2697.1kPa l=44.1% IN BAND
+===== SOC check 2026-11-18 16:10:07+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=9 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2701.9kPa l=44.1% IN BAND
+===== SOC check 2026-11-18 16:10:20+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2700.8kPa l=44.0% IN BAND
+===== SOC check 2026-11-18 16:10:34+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=9 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2699.0kPa l=43.9% IN BAND
+===== SOC check 2026-11-18 16:10:48+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2696.6kPa l=43.9% IN BAND
+===== SOC check 2026-11-18 16:11:02+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2694.7kPa l=44.0% IN BAND
+===== SOC check 2026-11-18 16:11:15+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=8 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2697.3kPa l=44.1% IN BAND
+===== SOC check 2026-11-18 16:11:32+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2697.2kPa l=44.1% IN BAND
+===== SOC check 2026-11-18 16:11:46+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=9 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2694.5kPa l=43.9% IN BAND
+===== SOC check 2026-11-18 16:12:01+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=7 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2696.9kPa l=43.9% IN BAND
+===== SOC check 2026-11-18 16:12:15+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=9 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2701.1kPa l=44.0% IN BAND
+===== SOC check 2026-11-18 16:12:29+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=9 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2698.7kPa l=44.1% IN BAND
+===== SOC check 2026-11-18 16:12:43+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=9 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2697.0kPa l=44.1% IN BAND
+===== SOC check 2026-11-18 16:12:57+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=9 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2693.7kPa l=43.9% IN BAND
+===== SOC check 2026-11-18 16:13:11+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=9 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2691.6kPa l=43.9% IN BAND
+===== SOC check 2026-11-18 16:13:24+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2695.9kPa l=44.0% IN BAND
+===== SOC check 2026-11-18 16:13:38+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=9 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2698.7kPa l=44.1% IN BAND
+===== SOC check 2026-11-18 16:13:51+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2699.8kPa l=44.1% IN BAND
+===== SOC check 2026-11-18 16:14:05+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2695.5kPa l=44.0% IN BAND
+===== SOC check 2026-11-18 16:14:19+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2697.3kPa l=43.9% IN BAND
+===== SOC check 2026-11-18 16:14:33+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=8 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2700.3kPa l=44.0% IN BAND
+===== SOC check 2026-11-18 16:14:48+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2698.9kPa l=44.1% IN BAND
+===== SOC check 2026-11-18 16:15:02+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2699.2kPa l=44.1% IN BAND
+===== SOC check 2026-11-18 16:15:15+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2702.1kPa l=44.0% IN BAND
+===== SOC check 2026-11-18 16:15:30+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2694.7kPa l=43.9% IN BAND
+===== SOC check 2026-11-18 16:15:44+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2701.0kPa l=44.0% IN BAND
+===== SOC check 2026-11-18 16:15:59+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=9 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2698.4kPa l=44.1% IN BAND
+===== SOC check 2026-11-18 16:16:12+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2696.4kPa l=44.1% IN BAND
+===== SOC check 2026-11-18 16:16:26+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2702.1kPa l=44.0% IN BAND
+===== SOC check 2026-11-18 16:16:39+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=9 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2700.0kPa l=43.9% IN BAND
+===== SOC check 2026-11-18 16:16:53+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=9 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2701.6kPa l=43.9% IN BAND
+===== SOC check 2026-11-18 16:17:07+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=9 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2696.1kPa l=44.1% IN BAND
+===== SOC check 2026-11-18 16:17:21+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2701.5kPa l=44.1% IN BAND
+===== SOC check 2026-11-18 16:17:36+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=9 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2698.6kPa l=44.0% IN BAND
+===== SOC check 2026-11-18 16:17:51+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=9 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2700.2kPa l=43.9% IN BAND
+===== SOC check 2026-11-18 16:18:04+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2699.7kPa l=43.9% IN BAND
+===== SOC check 2026-11-18 16:18:17+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=9 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2696.8kPa l=44.1% IN BAND
+===== SOC check 2026-11-18 16:18:30+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=9 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2700.1kPa l=44.1% IN BAND
+===== SOC check 2026-11-18 16:18:44+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2693.4kPa l=44.0% IN BAND
+===== SOC check 2026-11-18 16:18:58+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2695.5kPa l=43.9% IN BAND
+===== SOC check 2026-11-18 16:19:13+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=9 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2700.6kPa l=43.9% IN BAND
+===== SOC check 2026-11-18 16:19:26+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=9 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2696.6kPa l=44.1% IN BAND
+===== SOC check 2026-11-18 16:19:40+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=9 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2703.6kPa l=44.1% IN BAND
+===== SOC check 2026-11-18 16:19:55+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=9 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2697.2kPa l=44.0% IN BAND

@@ -1,0 +1,43 @@
+# Nmap 7.80 scan initiated Tue Nov 17 20:57:10 2026 as: nmap -sT -Pn -p T:21,22,23,25,53,80,102,135,139,443,445,502,1883,2222,2404,3306,3389,4840,5000,5432,5601,5900,5901,6080,6081,8000,8080,8443,8888,9000,20000,44818,47808,55555 --max-rate 10 --max-parallelism 1 -sV --version-intensity 2 -oN /tmp/t2/ports_192.168.90.200.txt 192.168.90.200
+Nmap scan report for 192.168.90.200
+Host is up (0.00016s latency).
+Not shown: 32 closed ports
+PORT     STATE SERVICE VERSION
+53/tcp   open  domain  dnsmasq 2.90
+5000/tcp open  upnp?
+1 service unrecognized despite returning data. If you know the service/version, please submit the following fingerprint at https://nmap.org/cgi-bin/submit.cgi?new-service :
+SF-Port5000-TCP:V=7.80%I=2%D=11/17%Time=6AFCBFB5%P=x86_64-pc-linux-gnu%r(G
+SF:etRequest,1B3,"HTTP/1\.1\x20302\x20FOUND\r\nServer:\x20Werkzeug/2\.2\.2
+SF:\x20Python/3\.11\.2\r\nDate:\x20Tue,\x2017\x20Nov\x202026\x2020:57:25\x
+SF:20GMT\r\nContent-Type:\x20text/html;\x20charset=utf-8\r\nContent-Length
+SF::\x20217\r\nLocation:\x20/login\?next=%2F\r\nVary:\x20Cookie\r\nConnect
+SF:ion:\x20close\r\n\r\n<!doctype\x20html>\n<html\x20lang=en>\n<title>Redi
+SF:recting\.\.\.</title>\n<h1>Redirecting\.\.\.</h1>\n<p>You\x20should\x20
+SF:be\x20redirected\x20automatically\x20to\x20the\x20target\x20URL:\x20<a\
+SF:x20href=\"/login\?next=%2F\">/login\?next=%2F</a>\.\x20If\x20not,\x20cl
+SF:ick\x20the\x20link\.\n")%r(RTSPRequest,16C,"<!DOCTYPE\x20HTML>\n<html\x
+SF:20lang=\"en\">\n\x20\x20\x20\x20<head>\n\x20\x20\x20\x20\x20\x20\x20\x2
+SF:0<meta\x20charset=\"utf-8\">\n\x20\x20\x20\x20\x20\x20\x20\x20<title>Er
+SF:ror\x20response</title>\n\x20\x20\x20\x20</head>\n\x20\x20\x20\x20<body
+SF:>\n\x20\x20\x20\x20\x20\x20\x20\x20<h1>Error\x20response</h1>\n\x20\x20
+SF:\x20\x20\x20\x20\x20\x20<p>Error\x20code:\x20400</p>\n\x20\x20\x20\x20\
+SF:x20\x20\x20\x20<p>Message:\x20Bad\x20request\x20version\x20\('RTSP/1\.0
+SF:'\)\.</p>\n\x20\x20\x20\x20\x20\x20\x20\x20<p>Error\x20code\x20explanat
+SF:ion:\x20400\x20-\x20Bad\x20request\x20syntax\x20or\x20unsupported\x20me
+SF:thod\.</p>\n\x20\x20\x20\x20</body>\n</html>\n")%r(SSLSessionReq,1E8,"<
+SF:!DOCTYPE\x20HTML>\n<html\x20lang=\"en\">\n\x20\x20\x20\x20<head>\n\x20\
+SF:x20\x20\x20\x20\x20\x20\x20<meta\x20charset=\"utf-8\">\n\x20\x20\x20\x2
+SF:0\x20\x20\x20\x20<title>Error\x20response</title>\n\x20\x20\x20\x20</he
+SF:ad>\n\x20\x20\x20\x20<body>\n\x20\x20\x20\x20\x20\x20\x20\x20<h1>Error\
+SF:x20response</h1>\n\x20\x20\x20\x20\x20\x20\x20\x20<p>Error\x20code:\x20
+SF:400</p>\n\x20\x20\x20\x20\x20\x20\x20\x20<p>Message:\x20Bad\x20request\
+SF:x20syntax\x20\('\\x16\\x03\\x00\\x00S\\x01\\x00\\x00O\\x03\\x00\?G\xc3\
+SF:x97\xc3\xb7\xc2\xba,\xc3\xae\xc3\xaa\xc2\xb2`~\xc3\xb3\\x00\xc3\xbd\\x8
+SF:2{\xc2\xb9\xc3\x95\\x96\xc3\x88w\\x9b\xc3\xa6\xc3\x84\xc3\x9b&lt;=\xc3\
+SF:x9bo\xc3\xaf\\x10n\\x00\\x00\(\\x00\\x16\\x00\\x13\\x00'\)\.</p>\n\x20\
+SF:x20\x20\x20\x20\x20\x20\x20<p>Error\x20code\x20explanation:\x20400\x20-
+SF:\x20Bad\x20request\x20syntax\x20or\x20unsupported\x20method\.</p>\n\x20
+SF:\x20\x20\x20</body>\n</html>\n");
+
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+# Nmap done at Tue Nov 17 20:57:40 2026 -- 1 IP address (1 host up) scanned in 30.58 seconds

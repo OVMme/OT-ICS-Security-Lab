@@ -1,0 +1,75 @@
+== START 2026-11-18T00:13:55+03:00 170_t2_vulncheck ==
+== firewall FORWARD chain (live) ==
+-P FORWARD DROP
+-A FORWARD -m conntrack --ctstate RELATED,ESTABLISHED -j ACCEPT
+-A FORWARD -m conntrack --ctstate INVALID -j DROP
+-A FORWARD -j ACCEPT
+-A FORWARD -s 192.168.95.0/24 -j ACCEPT
+-A FORWARD -j LOGDROP
+== router UI listening + secret key is the public placeholder? ==
+LISTEN 0      128          0.0.0.0:5000       0.0.0.0:*    users:(("python3",pid=28,fd=5),("python3",pid=28,fd=3))
+LISTEN 0      32           0.0.0.0:53         0.0.0.0:*    users:(("dnsmasq",pid=27,fd=5))                        
+LISTEN 0      32              [::]:53            [::]:*    users:(("dnsmasq",pid=27,fd=7))                        
+FWUI_SECRET_KEY == public placeholder from docker-compose.yml
+== router UI users file (hash algorithm only, no hashes printed) ==
+[('admin', 'pbkdf2:sha256:260000')] 1 rules
+{'iface_in': '', 'iface_out': '', 'src': '0.0.0.0/0', 'dst': '0.0.0.0/0', 'proto': 'all', 'dport': '', 'action': 'ACCEPT', 'comment': 'TEMP - allow all traffic for troubleshooting - DO NOT LEAVE IN PRODUCTION'}
+== PLC runtime settings (OpenPLC DB, read-only) ==
+/workdir/webserver/openplc.db
+Modbus_port|502
+Dnp3_port|disabled
+Start_run_mode|true
+Slave_polling|100
+Slave_timeout|1000
+Enip_port|disabled
+Pstorage_polling|disabled
+snap7|false
+users: ['openplc']
+programs: [('Chemical Plant', '690525.st', 1758907672), ('Chemical Reactor', '326339.st', 1768493681)]
+Active Internet connections (only servers)
+Proto Recv-Q Send-Q Local Address           Foreign Address         State       PID/Program name    
+tcp        0      0 0.0.0.0:502             0.0.0.0:*               LISTEN      14/./core/openplc   
+tcp        0      0 127.0.0.1:43628         0.0.0.0:*               LISTEN      14/./core/openplc   
+tcp        0      0 0.0.0.0:8080            0.0.0.0:*               LISTEN      13/python3          
+tcp        0      0 127.0.0.11:38337        0.0.0.0:*               LISTEN      -                   
+== EWS: VNC auth + PLC project files ==
+x11vnc -display :1 -forever -shared -rfbport 5900 -repeat -noxdamage -o /var/log/x11vnc.log
+bash /opt/noVNC/utils/novnc_proxy --vnc localhost:5900 --listen 6080
+python3 -m websockify --web /opt/noVNC 6080 localhost:5900
+total 36
+drwxr-xr-x 1 engineer engineer  4096 Nov 11 23:16 .
+drwxr-x--- 1 engineer engineer  4096 Nov 17 20:41 ..
+-rwxr-xr-x 1 engineer engineer   223 Nov 11 23:16 OpenPLC.desktop
+drwxr-xr-x 1 engineer engineer  4096 Nov 11 22:55 chemical
+-rw-r--r-- 1 engineer engineer 17714 Nov 11 22:55 chemical.st
+/opt/OpenPLC_Editor/editor/examples/Blink/blink.st
+/opt/OpenPLC_Editor/editor/examples/Blink_P1AM/blink.st
+/opt/OpenPLC_Editor/editor/arduino/iotest.st
+/home/engineer/Desktop/chemical/build/generated_plc.st
+/home/engineer/Desktop/chemical/build/plc.st
+/home/engineer/Desktop/chemical.st
+943ba245c3a1833f7d27b7234c807475f7d273c4a74443fff1beb288b98ad9af  /home/engineer/Desktop/chemical.st
+engineer:x:1000:1000::/home/engineer:/bin/bash
+uid=1000(engineer) gid=1000(engineer) groups=1000(engineer),27(sudo)
+
+User engineer may run the following commands on EWS:
+    (ALL : ALL) ALL
+== HMI listening sockets ==
+State  Recv-Q Send-Q      Local Address:Port  Peer Address:PortProcess
+LISTEN 0      80              127.0.0.1:3306       0.0.0.0:*          
+LISTEN 0      4096           127.0.0.11:44397      0.0.0.0:*          
+LISTEN 0      1      [::ffff:127.0.0.1]:8005             *:*          
+LISTEN 0      100                     *:8080             *:*          
+== simulation listening sockets ==
+State  Recv-Q Send-Q Local Address:Port  Peer Address:PortProcess
+LISTEN 0      100    192.168.95.15:502        0.0.0.0:*          
+LISTEN 0      10           0.0.0.0:55555      0.0.0.0:*          
+LISTEN 0      100    192.168.95.12:502        0.0.0.0:*          
+LISTEN 0      100    192.168.95.13:502        0.0.0.0:*          
+LISTEN 0      100    192.168.95.14:502        0.0.0.0:*          
+LISTEN 0      4096      127.0.0.11:37769      0.0.0.0:*          
+LISTEN 0      511          0.0.0.0:80         0.0.0.0:*          
+LISTEN 0      100    192.168.95.10:502        0.0.0.0:*          
+LISTEN 0      100    192.168.95.11:502        0.0.0.0:*          
+LISTEN 0      511             [::]:80            [::]:*          
+== EXIT=0 END 2026-11-18T00:14:07+03:00 ==

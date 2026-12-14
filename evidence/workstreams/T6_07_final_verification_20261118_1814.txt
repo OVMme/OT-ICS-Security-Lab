@@ -1,0 +1,73 @@
+FINAL LAB VERIFICATION 2026-11-18 18:13:52 +0300  user=student groups=docker sudo vboxsf student
+== 1 containers ==
+EWS Up 19 hours (healthy)
+HMI Up 19 hours (healthy)
+plc Up 17 hours (healthy)
+router Up 19 hours (healthy)
+simulation Up 19 hours (healthy)
+== 2 unauthorised test devices ==
+none (no vendor-laptop, kali or caldera container)
+== 3 DMZ / ICS network members ==
+-- grfics_a-grfics-admin
+router 172.18.0.2/16
+plc 172.18.0.6/16
+HMI 172.18.0.5/16
+simulation 172.18.0.3/16
+EWS 172.18.0.4/16
+
+-- grfics_b-ics-net
+router 192.168.95.200/24
+plc 192.168.95.2/24
+simulation 192.168.95.45/24
+EWS 192.168.95.5/24
+
+-- grfics_c-dmz-net
+router 192.168.90.200/24
+HMI 192.168.90.107/24
+
+== 4 process values (read-only FC4 IR108-109 from the HMI, 5 readings) ==
+  p=2696.9 kPa l=44.1 % IN BAND
+  p=2700.3 kPa l=44.1 % IN BAND
+  p=2695.8 kPa l=44.1 % IN BAND
+  p=2700.8 kPa l=44.1 % IN BAND
+  p=2697.6 kPa l=44.1 % IN BAND
+== 5 PLC program vs backup ==
+active=326339.st
+6f740158220d900cdc6168274822f7816357625bcbaaa69e482c5f6d55cd90f5  /workdir/webserver/st_files/326339.st
+   backup 326339.st sha256 = 6f740158220d900cdc6168274822f7816357625bcbaaa69e482c5f6d55cd90f5
+   local backup file: 6f740158220d900cdc6168274822f7816357625bcbaaa69e482c5f6d55cd90f5
+== 6 PLC web + HMI web reachable from the VM ==
+  PLC web /login HTTP 200
+  HMI web / HTTP 302 (302 to login is normal)
+  Firewall UI /login HTTP 200
+== 7 firewall FORWARD chain ==
+-P FORWARD DROP
+-A FORWARD -m conntrack --ctstate RELATED,ESTABLISHED -j ACCEPT
+-A FORWARD -m conntrack --ctstate INVALID -j DROP
+-A FORWARD -s 192.168.90.107/32 -d 192.168.95.2/32 -p tcp -m tcp --dport 502 -j ACCEPT
+-A FORWARD -s 192.168.95.5/32 -d 192.168.90.107/32 -p tcp -m tcp --dport 8080 -j ACCEPT
+-A FORWARD -s 192.168.95.0/24 -j LOGDROP
+-A FORWARD -s 192.168.95.0/24 -j ACCEPT
+-A FORWARD -j LOGDROP
+== 8 segmentation test (connect attempts, 3 s timeout) ==
+  HMI -> PLC:502   (must be OPEN):    OPEN
+  HMI -> PLC:8080  (must be BLOCKED): BLOCKED
+  HMI -> EWS:5900  (must be BLOCKED): BLOCKED
+  HMI -> field I/O 192.168.95.10:502 (must be BLOCKED): BLOCKED
+== 9 IDS ==
+Suricata-Main   /usr/bin/suricata -i eth1 -c /etc/suricata/suricata.yaml
+  custom rule lines: 7
+{"timestamp":"2026-11-18T15:14:10.574373+0000","flow_id":34815083291654,"in_iface":"eth1","event_type":"alert","src_ip":"192.168.90.107","src_port":59658,"dest_ip":"192.168.95.5","dest_port":5900,"proto":"TCP","pkt_src":"wire/pcap
+{"timestamp":"2026-11-18T15:14:11.646836+0000","flow_id":1089289941221449,"in_iface":"eth1","event_type":"alert","src_ip":"192.168.90.107","src_port":54770,"dest_ip":"192.168.95.10","dest_port":502,"proto":"TCP","pkt_src":"wire/pc
+{"timestamp":"2026-11-18T15:14:12.673208+0000","flow_id":1089289941221449,"in_iface":"eth1","event_type":"alert","src_ip":"192.168.90.107","src_port":54770,"dest_ip":"192.168.95.10","dest_port":502,"proto":"TCP","pkt_src":"wire/pc
+{"timestamp":"2026-11-18T15:14:13.696811+0000","flow_id":1089289941221449,"in_iface":"eth1","event_type":"alert","src_ip":"192.168.90.107","src_port":54770,"dest_ip":"192.168.95.10","dest_port":502,"proto":"TCP","pkt_src":"wire/pc
+== 10 SOC watcher ==
+PLANT HMI<-PLC responses/5s=9 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2696.4kPa l=43.9% IN BAND
+== 11 clean-up state ==
+  runner unit: not-found
+  gdm: 10:#  AutomaticLoginEnable = true
+  gdm: 11:#  AutomaticLogin = user1
+  tcpdump on router: 0
+== 12 EWS VNC auth ==
+  RFB security types [2] (2 = password required)
+END 18:14:25

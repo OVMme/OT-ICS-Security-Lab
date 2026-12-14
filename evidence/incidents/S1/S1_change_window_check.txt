@@ -1,0 +1,5 @@
+CL-10 change default passwords PLC, HMI, firewall UI, EWS user engineer, VM user stude | Planned - team action
+CL-11 PLC hardening - confirm via settings page Modbus kept, DNP3/EtherNet-IP/S7/persi | Planned
+CL-17 S4: temporary DMZ device 'vendor-laptop' 192.168.90.66 tries PLC/EWS, then removed | Planned
+CL-19 S3: unapproved PLC program change (comment-only edit S3_chemical_unapproved_edit.st | Planned
+-> no open change covers a Modbus write to HR10/coil 0 at this time (the exercise record CL-18 is hidden from the SOC during the exercise)

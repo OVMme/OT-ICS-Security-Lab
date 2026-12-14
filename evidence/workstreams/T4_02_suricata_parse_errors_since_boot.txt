@@ -1,0 +1,169 @@
+== START 2026-11-18T00:48:00+03:00 401_t4_rulecheck ==
+10:[30 - Suricata-Main] 2026-11-17 20:22:08 Error: detect: error parsing signature "alert http2 any any -> any any (msg:"SURICATA HTTP2 invalid frame header"; flow:establ
+12:[30 - Suricata-Main] 2026-11-17 20:22:08 Error: detect: error parsing signature "alert http2 any any -> any any (msg:"SURICATA HTTP2 invalid client magic"; flow:establ
+14:[30 - Suricata-Main] 2026-11-17 20:22:08 Error: detect: error parsing signature "alert http2 any any -> any any (msg:"SURICATA HTTP2 invalid frame data"; flow:establis
+16:[30 - Suricata-Main] 2026-11-17 20:22:08 Error: detect: error parsing signature "alert http2 any any -> any any (msg:"SURICATA HTTP2 invalid header"; flow:established;
+18:[30 - Suricata-Main] 2026-11-17 20:22:08 Error: detect: error parsing signature "alert http2 any any -> any any (msg:"SURICATA HTTP2 invalid frame length"; flow:establ
+20:[30 - Suricata-Main] 2026-11-17 20:22:08 Error: detect: error parsing signature "alert http2 any any -> any any (msg:"SURICATA HTTP2 header frame with extra data"; flo
+22:[30 - Suricata-Main] 2026-11-17 20:22:08 Error: detect: error parsing signature "alert http2 any any -> any any (msg:"SURICATA HTTP2 too long frame data"; flow:establi
+24:[30 - Suricata-Main] 2026-11-17 20:22:08 Error: detect: error parsing signature "alert http2 any any -> any any (msg:"SURICATA HTTP2 stream identifier reuse"; flow:est
+26:[30 - Suricata-Main] 2026-11-17 20:22:08 Error: detect: error parsing signature "alert http2 any any -> any any (msg:"SURICATA HTTP2 invalid HTTP1 settings during upgr
+28:[30 - Suricata-Main] 2026-11-17 20:22:08 Error: detect: error parsing signature "alert http2 any any -> any any (msg:"SURICATA HTTP2 failed decompression"; flow:establ
+30:[30 - Suricata-Main] 2026-11-17 20:22:08 Error: detect: error parsing signature "alert http2 any any -> any any (msg:"SURICATA HTTP2 invalid range header"; flow:establ
+32:[30 - Suricata-Main] 2026-11-17 20:22:08 Error: detect: error parsing signature "alert http2 any any -> any any (msg:"SURICATA HTTP2 variable-length integer overflow";
+34:[30 - Suricata-Main] 2026-11-17 20:22:08 Error: detect: error parsing signature "alert http2 any any -> any any (msg:"SURICATA HTTP2 too many streams"; flow:establishe
+36:[30 - Suricata-Main] 2026-11-17 20:22:08 Error: detect: error parsing signature "alert http2 any any -> any any (msg:"SURICATA HTTP2 authority host mismatch"; flow:est
+38:[30 - Suricata-Main] 2026-11-17 20:22:08 Error: detect: error parsing signature "alert http2 any any -> any any (msg:"SURICATA HTTP2 user info in uri"; flow:establishe
+40:[30 - Suricata-Main] 2026-11-17 20:22:08 Error: detect: error parsing signature "alert http2 any any -> any any (msg:"SURICATA HTTP2 reassembly limit reached"; flow:es
+41:[30 - Suricata-Main] 2026-11-17 20:22:08 Error: rule-vars: Variable "BACNET_CLIENT" is not defined in configuration file
+42:[30 - Suricata-Main] 2026-11-17 20:22:08 Error: detect: error parsing signature "alert udp !$BACNET_CLIENT any -> any 47808 (content: "|05|"; offset:1; depth:1; msg:"B
+44:[30 - Suricata-Main] 2026-11-17 20:22:08 Error: detect: error parsing signature "alert udp any 47808 -> any any (content: "|00 30|"; offset: 4; depth: 2; msg: "BACnet 
+46:[30 - Suricata-Main] 2026-11-17 20:22:08 Error: detect: error parsing signature "alert udp any any -> any 47808 (content: "|0c|"; offset: 10; depth: 1; msg: "BACnet Re
+47:[30 - Suricata-Main] 2026-11-17 20:22:08 Error: rule-vars: Variable "BACNET_CLIENT" is not defined in configuration file
+48:[30 - Suricata-Main] 2026-11-17 20:22:08 Error: detect: error parsing signature "alert udp !$BACNET_CLIENT any -> any 47808 (content: "|0c|"; offset: 10; depth: 1; msg
+50:[30 - Suricata-Main] 2026-11-17 20:22:08 Error: detect: error parsing signature "alert tcp any any <> $DNP3_SERVER $DNP3_PORTS (flow:established; pcre:"/(?!\x05\x64)/i
+52:[30 - Suricata-Main] 2026-11-17 20:22:08 Error: detect: error parsing signature "alert tcp any any <> $DNP3_SERVER $DNP3_PORTS (flow:established; pcre:"/(?!\x05\x64)/i
+54:[30 - Suricata-Main] 2026-11-17 20:22:08 Error: detect: error parsing signature "alert tcp !$DNP3_CLIENT any -> $DNP3_SERVER $DNP3_PORTS (flow:from_client,established;
+56:[30 - Suricata-Main] 2026-11-17 20:22:08 Error: detect: error parsing signature "alert tcp !$DNP3_CLIENT any -> $DNP3_SERVER $DNP3_PORTS (flow:from_client,established;
+58:[30 - Suricata-Main] 2026-11-17 20:22:08 Error: detect: error parsing signature "alert tcp $DNP3_CLIENT any -> $DNP3_SERVER $DNP3_PORTS (flow:from_client,established; 
+60:[30 - Suricata-Main] 2026-11-17 20:22:08 Error: detect: error parsing signature "alert tcp !$DNP3_CLIENT any -> $DNP3_SERVER $DNP3_PORTS (flow:from_client,established;
+62:[30 - Suricata-Main] 2026-11-17 20:22:08 Error: detect: error parsing signature "alert tcp $DNP3_SERVER $DNP3_PORTS -> any any (flow:established; content:"|81|"; offse
+64:[30 - Suricata-Main] 2026-11-17 20:22:08 Error: detect: error parsing signature "alert tcp $DNP3_SERVER $DNP3_PORTS -> any any (flow:established; content:"|81|"; offse
+66:[30 - Suricata-Main] 2026-11-17 20:22:08 Error: detect: error parsing signature "alert tcp $MODBUS_CLIENT any <> $MODBUS_SERVER 502 (flow:established; pcre:"/[\S\s]{2}
+67:[30 - Suricata-Main] 2026-11-17 20:22:08 Error: rule-vars: Variable "MODICON_CLIENT" is not defined in configuration file
+68:[30 - Suricata-Main] 2026-11-17 20:22:08 Error: detect: error parsing signature "alert udp !$MODICON_CLIENT any -> any 502 (flow: established,to_server; content: "|00 
+69:[30 - Suricata-Main] 2026-11-17 20:22:08 Error: rule-vars: Variable "FINS_CLIENT" is not defined in configuration file
+70:[30 - Suricata-Main] 2026-11-17 20:22:08 Error: detect: error parsing signature "alert tcp !$FINS_CLIENT any -> $FINS_SERVER 9600 (content: "|46 49 4e 53|"; offset: 0;
+71:[30 - Suricata-Main] 2026-11-17 20:22:08 Error: rule-vars: Variable "FINS_CLIENT" is not defined in configuration file
+72:[30 - Suricata-Main] 2026-11-17 20:22:08 Error: detect: error parsing signature "alert udp !$FINS_CLIENT any -> $FINS_SERVER 9600 (content: "|80|"; offset: 0; depth: 1
+73:[30 - Suricata-Main] 2026-11-17 20:22:08 Error: rule-vars: Variable "S7_CLIENT" is not defined in configuration file
+74:[30 - Suricata-Main] 2026-11-17 20:22:08 Error: detect: error parsing signature "alert tcp !$S7_CLIENT any -> $S7_SERVER 102 (content: "|32 07 00 00 00 00 00 08 00 08|
+77:[30 - Suricata-Main] 2026-11-17 20:22:08 Info: detect: 408 signatures processed. 0 are IP-only rules, 39 are inspecting packet payload, 186 inspect application layer, 
+99:[29 - Suricata-Main] 2026-11-17 20:41:48 Error: detect: error parsing signature "alert http2 any any -> any any (msg:"SURICATA HTTP2 invalid frame header"; flow:establ
+101:[29 - Suricata-Main] 2026-11-17 20:41:48 Error: detect: error parsing signature "alert http2 any any -> any any (msg:"SURICATA HTTP2 invalid client magic"; flow:estab
+103:[29 - Suricata-Main] 2026-11-17 20:41:48 Error: detect: error parsing signature "alert http2 any any -> any any (msg:"SURICATA HTTP2 invalid frame data"; flow:establi
+105:[29 - Suricata-Main] 2026-11-17 20:41:48 Error: detect: error parsing signature "alert http2 any any -> any any (msg:"SURICATA HTTP2 invalid header"; flow:established
+107:[29 - Suricata-Main] 2026-11-17 20:41:48 Error: detect: error parsing signature "alert http2 any any -> any any (msg:"SURICATA HTTP2 invalid frame length"; flow:estab
+109:[29 - Suricata-Main] 2026-11-17 20:41:48 Error: detect: error parsing signature "alert http2 any any -> any any (msg:"SURICATA HTTP2 header frame with extra data"; fl
+111:[29 - Suricata-Main] 2026-11-17 20:41:48 Error: detect: error parsing signature "alert http2 any any -> any any (msg:"SURICATA HTTP2 too long frame data"; flow:establ
+113:[29 - Suricata-Main] 2026-11-17 20:41:48 Error: detect: error parsing signature "alert http2 any any -> any any (msg:"SURICATA HTTP2 stream identifier reuse"; flow:es
+115:[29 - Suricata-Main] 2026-11-17 20:41:48 Error: detect: error parsing signature "alert http2 any any -> any any (msg:"SURICATA HTTP2 invalid HTTP1 settings during upg
+117:[29 - Suricata-Main] 2026-11-17 20:41:48 Error: detect: error parsing signature "alert http2 any any -> any any (msg:"SURICATA HTTP2 failed decompression"; flow:estab
+119:[29 - Suricata-Main] 2026-11-17 20:41:48 Error: detect: error parsing signature "alert http2 any any -> any any (msg:"SURICATA HTTP2 invalid range header"; flow:estab
+121:[29 - Suricata-Main] 2026-11-17 20:41:48 Error: detect: error parsing signature "alert http2 any any -> any any (msg:"SURICATA HTTP2 variable-length integer overflow"
+123:[29 - Suricata-Main] 2026-11-17 20:41:48 Error: detect: error parsing signature "alert http2 any any -> any any (msg:"SURICATA HTTP2 too many streams"; flow:establish
+125:[29 - Suricata-Main] 2026-11-17 20:41:48 Error: detect: error parsing signature "alert http2 any any -> any any (msg:"SURICATA HTTP2 authority host mismatch"; flow:es
+127:[29 - Suricata-Main] 2026-11-17 20:41:48 Error: detect: error parsing signature "alert http2 any any -> any any (msg:"SURICATA HTTP2 user info in uri"; flow:establish
+129:[29 - Suricata-Main] 2026-11-17 20:41:48 Error: detect: error parsing signature "alert http2 any any -> any any (msg:"SURICATA HTTP2 reassembly limit reached"; flow:e
+130:[29 - Suricata-Main] 2026-11-17 20:41:48 Error: rule-vars: Variable "BACNET_CLIENT" is not defined in configuration file
+131:[29 - Suricata-Main] 2026-11-17 20:41:48 Error: detect: error parsing signature "alert udp !$BACNET_CLIENT any -> any 47808 (content: "|05|"; offset:1; depth:1; msg:"
+133:[29 - Suricata-Main] 2026-11-17 20:41:48 Error: detect: error parsing signature "alert udp any 47808 -> any any (content: "|00 30|"; offset: 4; depth: 2; msg: "BACnet
+135:[29 - Suricata-Main] 2026-11-17 20:41:48 Error: detect: error parsing signature "alert udp any any -> any 47808 (content: "|0c|"; offset: 10; depth: 1; msg: "BACnet R
+136:[29 - Suricata-Main] 2026-11-17 20:41:48 Error: rule-vars: Variable "BACNET_CLIENT" is not defined in configuration file
+137:[29 - Suricata-Main] 2026-11-17 20:41:48 Error: detect: error parsing signature "alert udp !$BACNET_CLIENT any -> any 47808 (content: "|0c|"; offset: 10; depth: 1; ms
+139:[29 - Suricata-Main] 2026-11-17 20:41:48 Error: detect: error parsing signature "alert tcp any any <> $DNP3_SERVER $DNP3_PORTS (flow:established; pcre:"/(?!\x05\x64)/
+141:[29 - Suricata-Main] 2026-11-17 20:41:48 Error: detect: error parsing signature "alert tcp any any <> $DNP3_SERVER $DNP3_PORTS (flow:established; pcre:"/(?!\x05\x64)/
+143:[29 - Suricata-Main] 2026-11-17 20:41:48 Error: detect: error parsing signature "alert tcp !$DNP3_CLIENT any -> $DNP3_SERVER $DNP3_PORTS (flow:from_client,established
+145:[29 - Suricata-Main] 2026-11-17 20:41:48 Error: detect: error parsing signature "alert tcp !$DNP3_CLIENT any -> $DNP3_SERVER $DNP3_PORTS (flow:from_client,established
+147:[29 - Suricata-Main] 2026-11-17 20:41:48 Error: detect: error parsing signature "alert tcp $DNP3_CLIENT any -> $DNP3_SERVER $DNP3_PORTS (flow:from_client,established;
+149:[29 - Suricata-Main] 2026-11-17 20:41:48 Error: detect: error parsing signature "alert tcp !$DNP3_CLIENT any -> $DNP3_SERVER $DNP3_PORTS (flow:from_client,established
+151:[29 - Suricata-Main] 2026-11-17 20:41:48 Error: detect: error parsing signature "alert tcp $DNP3_SERVER $DNP3_PORTS -> any any (flow:established; content:"|81|"; offs
+153:[29 - Suricata-Main] 2026-11-17 20:41:48 Error: detect: error parsing signature "alert tcp $DNP3_SERVER $DNP3_PORTS -> any any (flow:established; content:"|81|"; offs
+155:[29 - Suricata-Main] 2026-11-17 20:41:48 Error: detect: error parsing signature "alert tcp $MODBUS_CLIENT any <> $MODBUS_SERVER 502 (flow:established; pcre:"/[\S\s]{2
+156:[29 - Suricata-Main] 2026-11-17 20:41:48 Error: rule-vars: Variable "MODICON_CLIENT" is not defined in configuration file
+157:[29 - Suricata-Main] 2026-11-17 20:41:48 Error: detect: error parsing signature "alert udp !$MODICON_CLIENT any -> any 502 (flow: established,to_server; content: "|00
+158:[29 - Suricata-Main] 2026-11-17 20:41:48 Error: rule-vars: Variable "FINS_CLIENT" is not defined in configuration file
+159:[29 - Suricata-Main] 2026-11-17 20:41:48 Error: detect: error parsing signature "alert tcp !$FINS_CLIENT any -> $FINS_SERVER 9600 (content: "|46 49 4e 53|"; offset: 0
+160:[29 - Suricata-Main] 2026-11-17 20:41:48 Error: rule-vars: Variable "FINS_CLIENT" is not defined in configuration file
+161:[29 - Suricata-Main] 2026-11-17 20:41:48 Error: detect: error parsing signature "alert udp !$FINS_CLIENT any -> $FINS_SERVER 9600 (content: "|80|"; offset: 0; depth: 
+162:[29 - Suricata-Main] 2026-11-17 20:41:48 Error: rule-vars: Variable "S7_CLIENT" is not defined in configuration file
+163:[29 - Suricata-Main] 2026-11-17 20:41:48 Error: detect: error parsing signature "alert tcp !$S7_CLIENT any -> $S7_SERVER 102 (content: "|32 07 00 00 00 00 00 08 00 08
+166:[29 - Suricata-Main] 2026-11-17 20:41:48 Info: detect: 408 signatures processed. 0 are IP-only rules, 39 are inspecting packet payload, 186 inspect application layer,
+184:[4156 - Suricata-Main] 2026-11-17 21:23:00 Info: detect: 4 signatures processed. 0 are IP-only rules, 0 are inspecting packet payload, 3 inspect application layer, 0 
+197:[4410 - Suricata-Main] 2026-11-17 21:24:55 Info: detect: 4 signatures processed. 0 are IP-only rules, 2 are inspecting packet payload, 1 inspect application layer, 0 
+209:[6850 - Suricata-Main] 2026-11-17 21:47:11 Error: detect: error parsing signature "alert http2 any any -> any any (msg:"SURICATA HTTP2 invalid frame header"; flow:est
+211:[6850 - Suricata-Main] 2026-11-17 21:47:11 Error: detect: error parsing signature "alert http2 any any -> any any (msg:"SURICATA HTTP2 invalid client magic"; flow:est
+213:[6850 - Suricata-Main] 2026-11-17 21:47:11 Error: detect: error parsing signature "alert http2 any any -> any any (msg:"SURICATA HTTP2 invalid frame data"; flow:estab
+215:[6850 - Suricata-Main] 2026-11-17 21:47:11 Error: detect: error parsing signature "alert http2 any any -> any any (msg:"SURICATA HTTP2 invalid header"; flow:establish
+217:[6850 - Suricata-Main] 2026-11-17 21:47:11 Error: detect: error parsing signature "alert http2 any any -> any any (msg:"SURICATA HTTP2 invalid frame length"; flow:est
+219:[6850 - Suricata-Main] 2026-11-17 21:47:11 Error: detect: error parsing signature "alert http2 any any -> any any (msg:"SURICATA HTTP2 header frame with extra data"; 
+221:[6850 - Suricata-Main] 2026-11-17 21:47:11 Error: detect: error parsing signature "alert http2 any any -> any any (msg:"SURICATA HTTP2 too long frame data"; flow:esta
+223:[6850 - Suricata-Main] 2026-11-17 21:47:11 Error: detect: error parsing signature "alert http2 any any -> any any (msg:"SURICATA HTTP2 stream identifier reuse"; flow:
+225:[6850 - Suricata-Main] 2026-11-17 21:47:11 Error: detect: error parsing signature "alert http2 any any -> any any (msg:"SURICATA HTTP2 invalid HTTP1 settings during u
+227:[6850 - Suricata-Main] 2026-11-17 21:47:11 Error: detect: error parsing signature "alert http2 any any -> any any (msg:"SURICATA HTTP2 failed decompression"; flow:est
+229:[6850 - Suricata-Main] 2026-11-17 21:47:11 Error: detect: error parsing signature "alert http2 any any -> any any (msg:"SURICATA HTTP2 invalid range header"; flow:est
+231:[6850 - Suricata-Main] 2026-11-17 21:47:11 Error: detect: error parsing signature "alert http2 any any -> any any (msg:"SURICATA HTTP2 variable-length integer overflo
+233:[6850 - Suricata-Main] 2026-11-17 21:47:11 Error: detect: error parsing signature "alert http2 any any -> any any (msg:"SURICATA HTTP2 too many streams"; flow:establi
+235:[6850 - Suricata-Main] 2026-11-17 21:47:11 Error: detect: error parsing signature "alert http2 any any -> any any (msg:"SURICATA HTTP2 authority host mismatch"; flow:
+237:[6850 - Suricata-Main] 2026-11-17 21:47:11 Error: detect: error parsing signature "alert http2 any any -> any any (msg:"SURICATA HTTP2 user info in uri"; flow:establi
+239:[6850 - Suricata-Main] 2026-11-17 21:47:11 Error: detect: error parsing signature "alert http2 any any -> any any (msg:"SURICATA HTTP2 reassembly limit reached"; flow
+240:[6850 - Suricata-Main] 2026-11-17 21:47:11 Error: rule-vars: Variable "BACNET_CLIENT" is not defined in configuration file
+241:[6850 - Suricata-Main] 2026-11-17 21:47:11 Error: detect: error parsing signature "alert udp !$BACNET_CLIENT any -> any 47808 (content: "|05|"; offset:1; depth:1; msg
+243:[6850 - Suricata-Main] 2026-11-17 21:47:11 Error: detect: error parsing signature "alert udp any 47808 -> any any (content: "|00 30|"; offset: 4; depth: 2; msg: "BACn
+245:[6850 - Suricata-Main] 2026-11-17 21:47:11 Error: detect: error parsing signature "alert udp any any -> any 47808 (content: "|0c|"; offset: 10; depth: 1; msg: "BACnet
+246:[6850 - Suricata-Main] 2026-11-17 21:47:11 Error: rule-vars: Variable "BACNET_CLIENT" is not defined in configuration file
+247:[6850 - Suricata-Main] 2026-11-17 21:47:11 Error: detect: error parsing signature "alert udp !$BACNET_CLIENT any -> any 47808 (content: "|0c|"; offset: 10; depth: 1; 
+249:[6850 - Suricata-Main] 2026-11-17 21:47:11 Error: detect: error parsing signature "alert tcp any any <> $DNP3_SERVER $DNP3_PORTS (flow:established; pcre:"/(?!\x05\x64
+251:[6850 - Suricata-Main] 2026-11-17 21:47:11 Error: detect: error parsing signature "alert tcp any any <> $DNP3_SERVER $DNP3_PORTS (flow:established; pcre:"/(?!\x05\x64
+253:[6850 - Suricata-Main] 2026-11-17 21:47:11 Error: detect: error parsing signature "alert tcp !$DNP3_CLIENT any -> $DNP3_SERVER $DNP3_PORTS (flow:from_client,establish
+255:[6850 - Suricata-Main] 2026-11-17 21:47:11 Error: detect: error parsing signature "alert tcp !$DNP3_CLIENT any -> $DNP3_SERVER $DNP3_PORTS (flow:from_client,establish
+257:[6850 - Suricata-Main] 2026-11-17 21:47:11 Error: detect: error parsing signature "alert tcp $DNP3_CLIENT any -> $DNP3_SERVER $DNP3_PORTS (flow:from_client,establishe
+259:[6850 - Suricata-Main] 2026-11-17 21:47:11 Error: detect: error parsing signature "alert tcp !$DNP3_CLIENT any -> $DNP3_SERVER $DNP3_PORTS (flow:from_client,establish
+261:[6850 - Suricata-Main] 2026-11-17 21:47:11 Error: detect: error parsing signature "alert tcp $DNP3_SERVER $DNP3_PORTS -> any any (flow:established; content:"|81|"; of
+263:[6850 - Suricata-Main] 2026-11-17 21:47:11 Error: detect: error parsing signature "alert tcp $DNP3_SERVER $DNP3_PORTS -> any any (flow:established; content:"|81|"; of
+265:[6850 - Suricata-Main] 2026-11-17 21:47:11 Error: detect: error parsing signature "alert tcp $MODBUS_CLIENT any <> $MODBUS_SERVER 502 (flow:established; pcre:"/[\S\s]
+266:[6850 - Suricata-Main] 2026-11-17 21:47:11 Error: rule-vars: Variable "MODICON_CLIENT" is not defined in configuration file
+267:[6850 - Suricata-Main] 2026-11-17 21:47:11 Error: detect: error parsing signature "alert udp !$MODICON_CLIENT any -> any 502 (flow: established,to_server; content: "|
+268:[6850 - Suricata-Main] 2026-11-17 21:47:11 Error: rule-vars: Variable "FINS_CLIENT" is not defined in configuration file
+269:[6850 - Suricata-Main] 2026-11-17 21:47:11 Error: detect: error parsing signature "alert tcp !$FINS_CLIENT any -> $FINS_SERVER 9600 (content: "|46 49 4e 53|"; offset:
+270:[6850 - Suricata-Main] 2026-11-17 21:47:11 Error: rule-vars: Variable "FINS_CLIENT" is not defined in configuration file
+271:[6850 - Suricata-Main] 2026-11-17 21:47:11 Error: detect: error parsing signature "alert udp !$FINS_CLIENT any -> $FINS_SERVER 9600 (content: "|80|"; offset: 0; depth
+272:[6850 - Suricata-Main] 2026-11-17 21:47:11 Error: rule-vars: Variable "S7_CLIENT" is not defined in configuration file
+273:[6850 - Suricata-Main] 2026-11-17 21:47:11 Error: detect: error parsing signature "alert tcp !$S7_CLIENT any -> $S7_SERVER 102 (content: "|32 07 00 00 00 00 00 08 00 
+278:[29 - Suricata-Main] 2026-11-17 21:47:12 Error: detect: error parsing signature "alert http2 any any -> any any (msg:"SURICATA HTTP2 invalid frame header"; flow:estab
+280:[29 - Suricata-Main] 2026-11-17 21:47:12 Error: detect: error parsing signature "alert http2 any any -> any any (msg:"SURICATA HTTP2 invalid client magic"; flow:estab
+282:[29 - Suricata-Main] 2026-11-17 21:47:12 Error: detect: error parsing signature "alert http2 any any -> any any (msg:"SURICATA HTTP2 invalid frame data"; flow:establi
+284:[29 - Suricata-Main] 2026-11-17 21:47:12 Error: detect: error parsing signature "alert http2 any any -> any any (msg:"SURICATA HTTP2 invalid header"; flow:established
+286:[29 - Suricata-Main] 2026-11-17 21:47:12 Error: detect: error parsing signature "alert http2 any any -> any any (msg:"SURICATA HTTP2 invalid frame length"; flow:estab
+288:[29 - Suricata-Main] 2026-11-17 21:47:12 Error: detect: error parsing signature "alert http2 any any -> any any (msg:"SURICATA HTTP2 header frame with extra data"; fl
+290:[29 - Suricata-Main] 2026-11-17 21:47:12 Error: detect: error parsing signature "alert http2 any any -> any any (msg:"SURICATA HTTP2 too long frame data"; flow:establ
+292:[29 - Suricata-Main] 2026-11-17 21:47:12 Error: detect: error parsing signature "alert http2 any any -> any any (msg:"SURICATA HTTP2 stream identifier reuse"; flow:es
+294:[29 - Suricata-Main] 2026-11-17 21:47:12 Error: detect: error parsing signature "alert http2 any any -> any any (msg:"SURICATA HTTP2 invalid HTTP1 settings during upg
+296:[29 - Suricata-Main] 2026-11-17 21:47:12 Error: detect: error parsing signature "alert http2 any any -> any any (msg:"SURICATA HTTP2 failed decompression"; flow:estab
+298:[29 - Suricata-Main] 2026-11-17 21:47:12 Error: detect: error parsing signature "alert http2 any any -> any any (msg:"SURICATA HTTP2 invalid range header"; flow:estab
+300:[29 - Suricata-Main] 2026-11-17 21:47:12 Error: detect: error parsing signature "alert http2 any any -> any any (msg:"SURICATA HTTP2 variable-length integer overflow"
+302:[29 - Suricata-Main] 2026-11-17 21:47:12 Error: detect: error parsing signature "alert http2 any any -> any any (msg:"SURICATA HTTP2 too many streams"; flow:establish
+304:[29 - Suricata-Main] 2026-11-17 21:47:12 Error: detect: error parsing signature "alert http2 any any -> any any (msg:"SURICATA HTTP2 authority host mismatch"; flow:es
+306:[29 - Suricata-Main] 2026-11-17 21:47:12 Error: detect: error parsing signature "alert http2 any any -> any any (msg:"SURICATA HTTP2 user info in uri"; flow:establish
+308:[29 - Suricata-Main] 2026-11-17 21:47:12 Error: detect: error parsing signature "alert http2 any any -> any any (msg:"SURICATA HTTP2 reassembly limit reached"; flow:e
+309:[29 - Suricata-Main] 2026-11-17 21:47:12 Error: rule-vars: Variable "BACNET_CLIENT" is not defined in configuration file
+310:[29 - Suricata-Main] 2026-11-17 21:47:12 Error: detect: error parsing signature "alert udp !$BACNET_CLIENT any -> any 47808 (content: "|05|"; offset:1; depth:1; msg:"
+312:[29 - Suricata-Main] 2026-11-17 21:47:12 Error: detect: error parsing signature "alert udp any 47808 -> any any (content: "|00 30|"; offset: 4; depth: 2; msg: "BACnet
+314:[29 - Suricata-Main] 2026-11-17 21:47:12 Error: detect: error parsing signature "alert udp any any -> any 47808 (content: "|0c|"; offset: 10; depth: 1; msg: "BACnet R
+315:[29 - Suricata-Main] 2026-11-17 21:47:12 Error: rule-vars: Variable "BACNET_CLIENT" is not defined in configuration file
+316:[29 - Suricata-Main] 2026-11-17 21:47:12 Error: detect: error parsing signature "alert udp !$BACNET_CLIENT any -> any 47808 (content: "|0c|"; offset: 10; depth: 1; ms
+318:[29 - Suricata-Main] 2026-11-17 21:47:12 Error: detect: error parsing signature "alert tcp any any <> $DNP3_SERVER $DNP3_PORTS (flow:established; pcre:"/(?!\x05\x64)/
+320:[29 - Suricata-Main] 2026-11-17 21:47:12 Error: detect: error parsing signature "alert tcp any any <> $DNP3_SERVER $DNP3_PORTS (flow:established; pcre:"/(?!\x05\x64)/
+322:[29 - Suricata-Main] 2026-11-17 21:47:12 Error: detect: error parsing signature "alert tcp !$DNP3_CLIENT any -> $DNP3_SERVER $DNP3_PORTS (flow:from_client,established
+324:[29 - Suricata-Main] 2026-11-17 21:47:12 Error: detect: error parsing signature "alert tcp !$DNP3_CLIENT any -> $DNP3_SERVER $DNP3_PORTS (flow:from_client,established
+326:[29 - Suricata-Main] 2026-11-17 21:47:12 Error: detect: error parsing signature "alert tcp $DNP3_CLIENT any -> $DNP3_SERVER $DNP3_PORTS (flow:from_client,established;
+328:[29 - Suricata-Main] 2026-11-17 21:47:12 Error: detect: error parsing signature "alert tcp !$DNP3_CLIENT any -> $DNP3_SERVER $DNP3_PORTS (flow:from_client,established
+330:[29 - Suricata-Main] 2026-11-17 21:47:12 Error: detect: error parsing signature "alert tcp $DNP3_SERVER $DNP3_PORTS -> any any (flow:established; content:"|81|"; offs
+332:[29 - Suricata-Main] 2026-11-17 21:47:12 Error: detect: error parsing signature "alert tcp $DNP3_SERVER $DNP3_PORTS -> any any (flow:established; content:"|81|"; offs
+334:[29 - Suricata-Main] 2026-11-17 21:47:12 Error: detect: error parsing signature "alert tcp $MODBUS_CLIENT any <> $MODBUS_SERVER 502 (flow:established; pcre:"/[\S\s]{2
+335:[29 - Suricata-Main] 2026-11-17 21:47:12 Error: rule-vars: Variable "MODICON_CLIENT" is not defined in configuration file
+336:[29 - Suricata-Main] 2026-11-17 21:47:12 Error: detect: error parsing signature "alert udp !$MODICON_CLIENT any -> any 502 (flow: established,to_server; content: "|00
+337:[29 - Suricata-Main] 2026-11-17 21:47:12 Error: rule-vars: Variable "FINS_CLIENT" is not defined in configuration file
+338:[29 - Suricata-Main] 2026-11-17 21:47:12 Error: detect: error parsing signature "alert tcp !$FINS_CLIENT any -> $FINS_SERVER 9600 (content: "|46 49 4e 53|"; offset: 0
+339:[29 - Suricata-Main] 2026-11-17 21:47:12 Error: rule-vars: Variable "FINS_CLIENT" is not defined in configuration file
+340:[29 - Suricata-Main] 2026-11-17 21:47:12 Error: detect: error parsing signature "alert udp !$FINS_CLIENT any -> $FINS_SERVER 9600 (content: "|80|"; offset: 0; depth: 
+341:[29 - Suricata-Main] 2026-11-17 21:47:12 Error: rule-vars: Variable "S7_CLIENT" is not defined in configuration file
+342:[29 - Suricata-Main] 2026-11-17 21:47:12 Error: detect: error parsing signature "alert tcp !$S7_CLIENT any -> $S7_SERVER 102 (content: "|32 07 00 00 00 00 00 08 00 08
+345:[29 - Suricata-Main] 2026-11-17 21:47:12 Info: detect: 412 signatures processed. 0 are IP-only rules, 41 are inspecting packet payload, 187 inspect application layer,
+346:[29 - Suricata-Main] 2026-11-17 21:47:12 Notice: detect: rule reload complete
+-- sids present in loaded rule files --
+      1 sid:9100001
+      1 sid:9100002
+      1 sid:9100003
+      1 sid:9100004
+== EXIT=0 END 2026-11-18T00:48:00+03:00 ==

@@ -1,0 +1,44 @@
+# Nmap 7.80 scan initiated Tue Nov 17 20:56:50 2026 as: nmap -sT -Pn -p T:21,22,23,25,53,80,102,135,139,443,445,502,1883,2222,2404,3306,3389,4840,5000,5432,5601,5900,5901,6080,6081,8000,8080,8443,8888,9000,20000,44818,47808,55555 --max-rate 10 --max-parallelism 1 -sV --version-intensity 2 -oN /tmp/t2/ports_192.168.90.107.txt 192.168.90.107
+Nmap scan report for 192.168.90.107
+Host is up (0.00019s latency).
+Not shown: 33 closed ports
+PORT     STATE SERVICE     VERSION
+8080/tcp open  http-proxy?
+1 service unrecognized despite returning data. If you know the service/version, please submit the following fingerprint at https://nmap.org/cgi-bin/submit.cgi?new-service :
+SF-Port8080-TCP:V=7.80%I=2%D=11/17%Time=6AFCBF9C%P=x86_64-pc-linux-gnu%r(G
+SF:etRequest,110,"HTTP/1\.1\x20302\x20\r\nSet-Cookie:\x20JSESSIONID=2BFB49
+SF:29A6299A1A3C831DB91772DB2A;\x20Path=/;\x20HttpOnly\r\nX-XSS-Protection:
+SF:\x201;\x20mode=block\r\nX-Frame-Options:\x20SAMEORIGIN\r\nLocation:\x20
+SF:http://localhost:8080/login\.htm\r\nContent-Length:\x200\r\nDate:\x20Tu
+SF:e,\x2017\x20Nov\x202026\x2020:57:00\x20GMT\r\nConnection:\x20close\r\n\
+SF:r\n")%r(HTTPOptions,110,"HTTP/1\.1\x20302\x20\r\nSet-Cookie:\x20JSESSIO
+SF:NID=D65362A349CA4959D3887ED94523231B;\x20Path=/;\x20HttpOnly\r\nX-XSS-P
+SF:rotection:\x201;\x20mode=block\r\nX-Frame-Options:\x20SAMEORIGIN\r\nLoc
+SF:ation:\x20http://localhost:8080/login\.htm\r\nContent-Length:\x200\r\nD
+SF:ate:\x20Tue,\x2017\x20Nov\x202026\x2020:57:00\x20GMT\r\nConnection:\x20
+SF:close\r\n\r\n")%r(RTSPRequest,821,"HTTP/1\.1\x20400\x20\r\nContent-Type
+SF::\x20text/html;charset=utf-8\r\nContent-Language:\x20en\r\nContent-Leng
+SF:th:\x201925\r\nDate:\x20Tue,\x2017\x20Nov\x202026\x2020:57:00\x20GMT\r\
+SF:nConnection:\x20close\r\n\r\n<!doctype\x20html><html\x20lang=\"en\"><he
+SF:ad><title>HTTP\x20Status\x20400\x20\xe2\x80\x93\x20Bad\x20Request</titl
+SF:e><style\x20type=\"text/css\">body\x20{font-family:Tahoma,Arial,sans-se
+SF:rif;}\x20h1,\x20h2,\x20h3,\x20b\x20{color:white;background-color:#525D7
+SF:6;}\x20h1\x20{font-size:22px;}\x20h2\x20{font-size:16px;}\x20h3\x20{fon
+SF:t-size:14px;}\x20p\x20{font-size:12px;}\x20a\x20{color:black;}\x20\.lin
+SF:e\x20{height:1px;background-color:#525D76;border:none;}</style></head><
+SF:body><h1>HTTP\x20Status\x20400\x20\xe2\x80\x93\x20Bad\x20Request</h1><h
+SF:r\x20class=\"line\"\x20/><p><b>Type</b>\x20Exception\x20Report</p><p><b
+SF:>Message</b>\x20Invalid\x20character\x20found\x20in\x20the\x20HTTP\x20p
+SF:rotocol\x20\[RTSP&#47;1\.00x0d0x0a0x0d0x0a\.\.\.\]</p><p><b>Description
+SF:</b>\x20The\x20server\x20cannot\x20or\x20will\x20not\x20process\x20the\
+SF:x20request\x20due\x20to\x20something\x20that\x20is\x20perceived\x20to\x
+SF:20be\x20a\x20client\x20error\x20\(e\.g\.,\x20malformed\x20request\x20sy
+SF:ntax,\x20invalid\x20")%r(FourOhFourRequest,110,"HTTP/1\.1\x20302\x20\r\
+SF:nSet-Cookie:\x20JSESSIONID=75BD95EE6CFCC707BF3CABB9AC86F5A9;\x20Path=/;
+SF:\x20HttpOnly\r\nX-XSS-Protection:\x201;\x20mode=block\r\nX-Frame-Option
+SF:s:\x20SAMEORIGIN\r\nLocation:\x20http://localhost:8080/login\.htm\r\nCo
+SF:ntent-Length:\x200\r\nDate:\x20Tue,\x2017\x20Nov\x202026\x2020:57:00\x2
+SF:0GMT\r\nConnection:\x20close\r\n\r\n");
+
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+# Nmap done at Tue Nov 17 20:57:05 2026 -- 1 IP address (1 host up) scanned in 14.65 seconds

@@ -1,0 +1,8 @@
+SCENARIO S4 (blind re-test)  actor=REHEARSAL (automated tool run), not a team test  start=2026-11-18 02:18:39.948 +0300
+S4 start 2026-11-18T02:18:40+03:00
+f122ed828f33cb956fcf3bfb39a8b3155d64eb116a56d4209a98fb60c4a3e128
+PLC:502 no connection
+PLC:8080 no connection
+EWS:5900 no connection
+S4 activity done 2026-11-18T02:18:56+03:00 - leave the device in place until the SOC contains it
+actor end=2026-11-18 02:18:56.936 +0300

@@ -1,0 +1,40 @@
+== START 2026-11-18T00:37:26+03:00 340_t3_post_stability ==
+FW DROP totals since start (src,dst,dport):
+  ('192.168.90.107', '192.168.95.2', 8080) 8
+  ('192.168.90.107', '192.168.95.5', 5900) 8
+  ('192.168.90.107', '192.168.95.10', 502) 8
+  ('192.168.95.5', '192.168.90.107', 8081) 4
+tcpdump: listening on eth1, link-type EN10MB (Ethernet), snapshot length 262144 bytes
+1340 packets captured
+1349 packets received by filter
+0 packets dropped by kernel
+# Modbus baseline - T3_modbus_after_firewall.pcap
+
+- Capture window: 296.1 s; Modbus PDUs: 894 (447 requests, 447 responses)
+- Clients (source of requests): ['192.168.90.107']
+- Servers (answer on TCP/502): ['192.168.95.2']
+- Unit IDs used: ['1']
+- TCP client source ports seen: ['43138']
+- Exceptions returned: 0
+
+## Requests by function code
+
+| FC | Name | Count | Rate (req/s) |
+|---|---|---|---|
+| 1 | Read Coils | 149 | 0.50 |
+| 3 | Read Holding Registers | 149 | 0.50 |
+| 4 | Read Input Registers | 149 | 0.50 |
+
+## Distinct request signatures (client -> server, FC, start address, quantity) and polling interval
+
+| Client | Server | FC | Start ref | Qty | Count | Mean interval (s) | Min | Max |
+|---|---|---|---|---|---|---|---|---|
+| 192.168.90.107 | 192.168.95.2 | 1 | 0 | 41 | 149 | 2.000 | 1.768 | 2.231 |
+T2_modbus_dmz_side: n=150 pressure(raw) min=55125 max=55386 mean=55255 | level(raw) min=28756 max=28924 mean=28843
+T3_modbus_after_firewall: n=149 pressure(raw) min=55125 max=55342 mean=55258 | level(raw) min=28757 max=28920 mean=28838
+EWS Up About an hour (healthy)
+HMI Up About an hour (healthy)
+plc Up About an hour (healthy)
+router Up About an hour (healthy)
+simulation Up About an hour (healthy)
+== EXIT=0 END 2026-11-18T00:42:27+03:00 ==

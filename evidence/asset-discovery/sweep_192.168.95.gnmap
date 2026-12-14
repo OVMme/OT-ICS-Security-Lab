@@ -1,0 +1,13 @@
+# Nmap 7.80 scan initiated Tue Nov 17 20:54:03 2026 as: nmap -sn --max-rate 20 -oN /tmp/t2/sweep_192.168.95.txt -oG /tmp/t2/sweep_192.168.95.gnmap 192.168.95.0/24
+Host: 192.168.95.1 ()	Status: Up
+Host: 192.168.95.2 (plc.grfics_b-ics-net)	Status: Up
+Host: 192.168.95.10 ()	Status: Up
+Host: 192.168.95.11 ()	Status: Up
+Host: 192.168.95.12 ()	Status: Up
+Host: 192.168.95.13 ()	Status: Up
+Host: 192.168.95.14 ()	Status: Up
+Host: 192.168.95.15 ()	Status: Up
+Host: 192.168.95.45 (simulation.grfics_b-ics-net)	Status: Up
+Host: 192.168.95.200 (router.grfics_b-ics-net)	Status: Up
+Host: 192.168.95.5 (EWS)	Status: Up
+# Nmap done at Tue Nov 17 20:54:29 2026 -- 256 IP addresses (11 hosts up) scanned in 25.89 seconds

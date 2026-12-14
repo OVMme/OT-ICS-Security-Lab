@@ -1,0 +1,6 @@
+===== SOC check 2026-11-18 01:17:31+0300 (4 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup
+IDS  2026-11-17T22:17:14.003 sid=9000001 p3 GRFICS: Modbus Write Command Detected | 192.168.90.107 -> 192.168.95.2:502
+IDS  2026-11-17T22:17:19.064 sid=9100003 p1 OTLAB C3 Write to PLC coil 0 manual_mode or coil 40 run_bit (manual  | 192.168.90.107 -> 192.168.95.2:502
+IDS  2026-11-17T22:17:19.152 sid=9000001 p3 GRFICS: Modbus Write Command Detected | 192.168.90.107 -> 192.168.95.2:502
+IDS  2026-11-17T22:17:19.154 sid=9100003 p1 OTLAB C3 Write to PLC coil 0 manual_mode or coil 40 run_bit (manual  | 192.168.90.107 -> 192.168.95.2:502

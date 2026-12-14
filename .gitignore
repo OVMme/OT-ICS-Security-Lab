@@ -1,0 +1,14 @@
+# run logs written by the demo scripts
+demo/logs/*
+!demo/logs/.gitkeep
+# packet captures and PLC programs are kept out of the repository
+*.pcap
+*.pcap[0-9]*
+*.pcapng
+*.st
+# local backups, caches, OS files
+*.bak*
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db

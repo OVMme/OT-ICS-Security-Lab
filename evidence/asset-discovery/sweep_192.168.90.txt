@@ -1,0 +1,8 @@
+# Nmap 7.80 scan initiated Tue Nov 17 20:54:29 2026 as: nmap -sn --max-rate 20 -oN /tmp/t2/sweep_192.168.90.txt -oG /tmp/t2/sweep_192.168.90.gnmap 192.168.90.0/24
+Nmap scan report for 192.168.90.1
+Host is up (0.00s latency).
+Nmap scan report for 192.168.90.107
+Host is up (0.0036s latency).
+Nmap scan report for 192.168.90.200
+Host is up (0.0000040s latency).
+# Nmap done at Tue Nov 17 20:56:15 2026 -- 256 IP addresses (3 hosts up) scanned in 105.48 seconds

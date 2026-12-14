@@ -1,0 +1,45 @@
+LOGIN DETAIL 2026-11-18 19:16:49 +0300
+== container clocks ==
+Wed Nov 18 04:16:49 PM UTC 2026
+Wed Nov 18 16:16:49 UTC 2026
+== EWS x11vnc.log, entries 16:00-16:59 container time ==
+18/11/2026 16:12:07 rfbProcessClientSecurityType: executing handler for type 2
+18/11/2026 16:12:10 authProcessClientMessage: authentication failed from 127.0.0.1
+18/11/2026 16:12:10 rfbAuthProcessClientMessage: password check failed
+18/11/2026 16:12:10 rfbClientSendString("password check failed!")
+18/11/2026 16:12:10 client_count: 1
+18/11/2026 16:12:10 Client 127.0.0.1 gone
+18/11/2026 16:12:10 Statistics             events    Transmit/ RawEquiv ( saved)
+18/11/2026 16:12:10  TOTALS              :      0 |         0/        0 (  0.0%)
+18/11/2026 16:12:10 Statistics             events    Received/ RawEquiv ( saved)
+18/11/2026 16:12:10  TOTALS              :      0 |         0/        0 (  0.0%)
+18/11/2026 16:12:12 Got connection from client 127.0.0.1
+18/11/2026 16:12:12   1 other clients
+18/11/2026 16:12:12 Normal socket connection
+18/11/2026 16:12:12 incr accepted_client=5 for 127.0.0.1:60906  sock=11
+18/11/2026 16:12:13 Client Protocol Version 3.8
+18/11/2026 16:12:13 Protocol version sent 3.8, using 3.8
+18/11/2026 16:12:13 rfbProcessClientSecurityType: executing handler for type 2
+18/11/2026 16:12:17 Pixel format for client 127.0.0.1:
+18/11/2026 16:12:17   32 bpp, depth 24, little endian
+18/11/2026 16:12:17   true colour: max r 255 g 255 b 255, shift r 0 g 8 b 16
+18/11/2026 16:12:17 rfbProcessClientNormalMessage: ignoring unsupported encoding type Enc(0x00000032)
+18/11/2026 16:12:17 rfbProcessClientNormalMessage: ignoring unsupported encoding type tightPng
+18/11/2026 16:12:17 rfbProcessClientNormalMessage: ignoring unsupported encoding type Enc(0x00000015)
+18/11/2026 16:12:17 Using image quality level 6 for client 127.0.0.1
+18/11/2026 16:12:17 Using JPEG subsampling 0, Q79 for client 127.0.0.1
+18/11/2026 16:12:17 Using compression level 2 for client 127.0.0.1
+18/11/2026 16:12:17 Enabling NewFBSize protocol extension for client 127.0.0.1
+18/11/2026 16:12:17 Enabling LastRect protocol extension for client 127.0.0.1
+18/11/2026 16:12:17 rfbProcessClientNormalMessage: ignoring unsupported encoding type Enc(0xFFFFFEFE)
+18/11/2026 16:12:17 rfbProcessClientNormalMessage: ignoring unsupported encoding type Enc(0xFFFFFEFB)
+18/11/2026 16:12:17 Enabling ExtDesktopSize protocol extension for client 127.0.0.1
+18/11/2026 16:12:17 rfbProcessClientNormalMessage: ignoring unsupported encoding type Enc(0xFFFFFEC8)
+18/11/2026 16:12:17 rfbProcessClientNormalMessage: ignoring unsupported encoding type Enc(0xFFFFFEC7)
+18/11/2026 16:12:17 rfbProcessClientNormalMessage: ignoring unsupported encoding type Enc(0xFFFFFECD)
+18/11/2026 16:12:17 rfbProcessClientNormalMessage: ignoring unsupported encoding type Enc(0xC0A1E5CE)
+18/11/2026 16:12:17 rfbProcessClientNormalMessage: ignoring unsupported encoding type Enc(0xFFFFFEC4)
+18/11/2026 16:12:17 rfbProcessClientNormalMessage: ignoring unsupported encoding type Enc(0x574D5664)
+18/11/2026 16:12:17 Enabling full-color cursor updates for client 127.0.0.1
+18/11/2026 16:12:17 Using tight encoding for client 127.0.0.1
+18/11/2026 16:12:17 Sending rfbEncodingExtDesktopSize for size (1280x720) 

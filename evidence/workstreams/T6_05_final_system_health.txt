@@ -1,0 +1,47 @@
+FINAL SYSTEM HEALTH 2026-11-18 16:22:24 +0300
+== containers ==
+EWS Up 17 hours (healthy)
+HMI Up 17 hours (healthy)
+plc Up 15 hours (healthy)
+router Up 17 hours (healthy)
+simulation Up 17 hours (healthy)
+== leftover test devices / captures ==
+no vendor-laptop container
+tcpdump processes on router: 0
+== process (read-only FC4 from HMI, 5 readings) ==
+  p=2700.1 kPa  l=44.0 %  (raw 55297 28856)
+  p=2697.4 kPa  l=44.0 %  (raw 55242 28839)
+  p=2700.2 kPa  l=44.0 %  (raw 55299 28824)
+  p=2697.9 kPa  l=44.0 %  (raw 55253 28807)
+  p=2698.5 kPa  l=43.9 %  (raw 55265 28793)
+== PLC program ==
+active=326339.st
+6f740158220d900cdc6168274822f7816357625bcbaaa69e482c5f6d55cd90f5  /workdir/webserver/st_files/326339.st
+  backup sha256 (baseline backup): 6f740158220d900cdc6168274822f7816357625bcbaaa69e482c5f6d55cd90f5
+== firewall FORWARD (policy + rules) ==
+-P FORWARD DROP
+-A FORWARD -m conntrack --ctstate RELATED,ESTABLISHED -j ACCEPT
+-A FORWARD -m conntrack --ctstate INVALID -j DROP
+-A FORWARD -s 192.168.90.107/32 -d 192.168.95.2/32 -p tcp -m tcp --dport 502 -j ACCEPT
+-A FORWARD -s 192.168.95.5/32 -d 192.168.90.107/32 -p tcp -m tcp --dport 8080 -j ACCEPT
+-A FORWARD -s 192.168.95.0/24 -j LOGDROP
+-A FORWARD -s 192.168.95.0/24 -j ACCEPT
+-A FORWARD -j LOGDROP
+== IDS ==
+Suricata-Main   /usr/bin/suricata -i eth1 -c /etc/suricata/suricata.yaml
+custom rule lines in local.rules: 7
+[29 - Suricata-Main] 2026-11-17 23:40:14 Notice: detect: rule reload complete
+== credentials (fingerprints only, no secrets) ==
+CL-10 check 2026-11-18 16:22:37 +0300
+  plc_openplc   CHANGED
+  fwui_admin    CHANGED
+  hmi_admin     CHANGED
+  ews_engineer  CHANGED
+  vm_student    CHANGED
+  ews_vnc       PASSWORD SET (-rfbauth)
+== SOC watcher ==
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup | PROCESS p=2696.5kPa l=43.9% IN BAND
+== runner / auto-login state ==
+active
+10:AutomaticLoginEnable=true
+11:AutomaticLogin=student

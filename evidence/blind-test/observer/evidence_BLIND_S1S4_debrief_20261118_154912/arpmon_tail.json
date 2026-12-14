@@ -1,0 +1,16 @@
+{"timestamp": "2026-11-17T20:22:07Z", "event": "new_station", "ip": "192.168.95.5", "mac": "96:fe:14:ae:7a:72", "iface": "eth1"}
+{"timestamp": "2026-11-17T20:22:07Z", "event": "new_station", "ip": "192.168.90.107", "mac": "be:24:1b:90:e5:2f", "iface": "eth2"}
+{"timestamp": "2026-11-17T20:22:17Z", "event": "new_station", "ip": "172.18.0.1", "mac": "ea:b4:e3:be:10:fd", "iface": "eth0"}
+{"timestamp": "2026-11-17T20:22:57Z", "event": "new_station", "ip": "192.168.95.2", "mac": "c6:d2:ff:4f:f0:4e", "iface": "eth1"}
+{"timestamp": "2026-11-17T20:41:47Z", "event": "changed_mac", "ip": "192.168.95.5", "mac": "0a:c1:da:e2:e6:e4", "old_mac": "96:fe:14:ae:7a:72", "iface": "eth0"}
+{"timestamp": "2026-11-17T20:41:57Z", "event": "changed_mac", "ip": "192.168.90.107", "mac": "52:2d:c9:e4:f4:cf", "old_mac": "be:24:1b:90:e5:2f", "iface": "eth1"}
+{"timestamp": "2026-11-17T20:41:57Z", "event": "changed_mac", "ip": "172.18.0.1", "mac": "ae:08:37:c1:dd:7f", "old_mac": "ea:b4:e3:be:10:fd", "iface": "eth2"}
+{"timestamp": "2026-11-17T20:42:28Z", "event": "changed_mac", "ip": "192.168.95.2", "mac": "1e:f3:3c:77:89:fc", "old_mac": "c6:d2:ff:4f:f0:4e", "iface": "eth0"}
+{"timestamp": "2026-11-17T21:32:00Z", "event": "new_station", "ip": "192.168.95.10", "mac": "56:de:2a:e4:a9:e4", "iface": "eth0"}
+{"timestamp": "2026-11-17T21:32:10Z", "event": "new_station", "ip": "192.168.95.45", "mac": "56:de:2a:e4:a9:e4", "iface": "eth0", "mac_also_claimed_by": "192.168.95.10"}
+{"timestamp": "2026-11-17T22:03:51Z", "event": "changed_mac", "ip": "192.168.95.2", "mac": "4a:16:05:34:6f:ae", "old_mac": "1e:f3:3c:77:89:fc", "iface": "eth0"}
+{"timestamp": "2026-11-17T22:14:31Z", "event": "new_station", "ip": "192.168.90.66", "mac": "9e:48:6d:6f:35:10", "iface": "eth1"}
+{"timestamp": "2026-11-17T22:20:02Z", "event": "changed_mac", "ip": "192.168.95.2", "mac": "ae:ef:de:21:c6:5e", "old_mac": "4a:16:05:34:6f:ae", "iface": "eth0"}
+{"timestamp": "2026-11-17T22:21:22Z", "event": "changed_mac", "ip": "192.168.95.2", "mac": "5e:b2:d0:34:18:7f", "old_mac": "ae:ef:de:21:c6:5e", "iface": "eth0"}
+{"timestamp": "2026-11-17T23:18:44Z", "event": "changed_mac", "ip": "192.168.90.66", "mac": "3e:f3:46:c9:62:fa", "old_mac": "9e:48:6d:6f:35:10", "iface": "eth1"}
+{"timestamp": "2026-11-18T12:41:37Z", "event": "changed_mac", "ip": "192.168.90.66", "mac": "3e:35:66:17:30:94", "old_mac": "3e:f3:46:c9:62:fa", "iface": "eth1"}

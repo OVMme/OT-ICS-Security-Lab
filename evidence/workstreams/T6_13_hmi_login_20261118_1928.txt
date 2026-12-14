@@ -1,0 +1,25 @@
+HMI REQUESTS 2026-11-18 19:28:15 +0300
+172.18.0.1 - - [18/Nov/2026:16:26:03 +0000] "GET /logout.htm HTTP/1.1" 302 -
+172.18.0.1 - - [18/Nov/2026:16:26:03 +0000] "GET /login.htm HTTP/1.1" 200 9025
+172.18.0.1 - - [18/Nov/2026:16:26:03 +0000] "GET /login.htm HTTP/1.1" 200 9025
+172.18.0.1 - - [18/Nov/2026:16:26:05 +0000] "GET /login.htm HTTP/1.1" 200 9025
+172.18.0.1 - - [18/Nov/2026:16:26:05 +0000] "GET /login.htm HTTP/1.1" 200 9025
+172.18.0.1 - - [18/Nov/2026:16:26:05 +0000] "GET /login.htm HTTP/1.1" 200 9025
+172.18.0.1 - - [18/Nov/2026:16:26:06 +0000] "GET /login.htm HTTP/1.1" 200 9025
+172.18.0.1 - - [18/Nov/2026:16:26:07 +0000] "GET /login.htm HTTP/1.1" 200 9025
+172.18.0.1 - - [18/Nov/2026:16:26:07 +0000] "GET /login.htm HTTP/1.1" 200 9025
+172.18.0.1 - - [18/Nov/2026:16:26:07 +0000] "GET /login.htm HTTP/1.1" 200 9025
+172.18.0.1 - - [18/Nov/2026:16:26:07 +0000] "GET /login.htm HTTP/1.1" 200 9025
+172.18.0.1 - - [18/Nov/2026:16:26:08 +0000] "GET /login.htm HTTP/1.1" 200 9025
+172.18.0.1 - - [18/Nov/2026:16:26:10 +0000] "POST /login.htm HTTP/1.1" 302 -
+172.18.0.1 - - [18/Nov/2026:16:26:10 +0000] "GET /views.shtm HTTP/1.1" 200 48848
+172.18.0.1 - - [18/Nov/2026:16:26:10 +0000] "GET /api/config/replacealert HTTP/1.1" 200 4
+172.18.0.1 - - [18/Nov/2026:16:26:11 +0000] "GET /ws-scada/info?t=1795019171027 HTTP/1.1" 200 87
+172.18.0.1 - - [18/Nov/2026:16:26:11 +0000] "POST /dwr/call/plaincall/MiscDwr.initializeLongPoll.dwr HTTP/1.1" 200 12783
+172.18.0.1 - - [18/Nov/2026:16:26:11 +0000] "GET /ws-scada/969/bpylz002/websocket HTTP/1.1" 101 -
+
+Reading (19:29; HMI container clock is UTC, local = UTC+3):
+- 19:26:03: the old session was logged out (GET /logout.htm), and the login page was served (200).
+- 19:26:10: POST /login.htm returned 302 and the main view loaded (views.shtm 200). This is a successful login by an authorized team member at the lab console.
+- The HMI admin password was changed 14:11-14:14 (CL-10), so this login used the new password. VERIFIED.
+- The request lines carry no password.

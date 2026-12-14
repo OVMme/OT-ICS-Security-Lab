@@ -1,0 +1,138 @@
+== START 2026-11-17T23:54:02+03:00 140_t2_discovery ==
+EWS Up 12 minutes (healthy)
+HMI Up 12 minutes (healthy)
+plc Up 12 minutes (healthy)
+router Up 12 minutes (healthy)
+simulation Up 12 minutes (healthy)
+== 2026-11-17T20:54:03+00:00 on EWS 172.18.0.4 192.168.95.5  ==
+== 2.2 host discovery ==
+Starting Nmap 7.80 ( https://nmap.org ) at 2026-11-17 20:54 UTC
+Nmap scan report for 192.168.95.1
+Host is up (0.0010s latency).
+MAC Address: FA:3F:59:67:82:B0 (Unknown)
+Nmap scan report for plc.grfics_b-ics-net (192.168.95.2)
+Host is up (0.000052s latency).
+MAC Address: 1E:F3:3C:77:89:FC (Unknown)
+Nmap scan report for 192.168.95.10
+Host is up (0.0010s latency).
+MAC Address: 56:DE:2A:E4:A9:E4 (Unknown)
+Nmap scan report for 192.168.95.11
+Host is up (0.00s latency).
+MAC Address: 56:DE:2A:E4:A9:E4 (Unknown)
+Nmap scan report for 192.168.95.12
+Host is up (0.00027s latency).
+MAC Address: 56:DE:2A:E4:A9:E4 (Unknown)
+Nmap scan report for 192.168.95.13
+Host is up (0.00089s latency).
+MAC Address: 56:DE:2A:E4:A9:E4 (Unknown)
+Nmap scan report for 192.168.95.14
+Host is up (0.00s latency).
+MAC Address: 56:DE:2A:E4:A9:E4 (Unknown)
+Nmap scan report for 192.168.95.15
+Host is up (0.00s latency).
+MAC Address: 56:DE:2A:E4:A9:E4 (Unknown)
+Nmap scan report for simulation.grfics_b-ics-net (192.168.95.45)
+Host is up (0.0012s latency).
+MAC Address: 56:DE:2A:E4:A9:E4 (Unknown)
+Nmap scan report for router.grfics_b-ics-net (192.168.95.200)
+Host is up (0.00013s latency).
+MAC Address: FA:3F:59:67:82:B0 (Unknown)
+Nmap scan report for EWS (192.168.95.5)
+Host is up.
+Nmap done: 256 IP addresses (11 hosts up) scanned in 25.89 seconds
+Starting Nmap 7.80 ( https://nmap.org ) at 2026-11-17 20:54 UTC
+Nmap scan report for 192.168.90.1
+Host is up (0.00s latency).
+Nmap scan report for 192.168.90.107
+Host is up (0.0036s latency).
+Nmap scan report for 192.168.90.200
+Host is up (0.0000040s latency).
+Nmap done: 256 IP addresses (3 hosts up) scanned in 105.48 seconds
+192.168.90.1 ()
+192.168.90.107 ()
+192.168.90.200 ()
+192.168.95.1 ()
+192.168.95.2 (plc.grfics_b-ics-net)
+192.168.95.5 (EWS)
+192.168.95.10 ()
+192.168.95.11 ()
+192.168.95.12 ()
+192.168.95.13 ()
+192.168.95.14 ()
+192.168.95.15 ()
+192.168.95.45 (simulation.grfics_b-ics-net)
+192.168.95.200 (router.grfics_b-ics-net)
+== 2.3 port discovery (one host at a time) ==
+--- 192.168.90.1 (20:56:15) ---
+Nmap scan report for 192.168.90.1
+53/tcp   open  domain  dnsmasq 2.90
+5000/tcp open  upnp?
+--- 192.168.90.107 (20:56:50) ---
+Nmap scan report for 192.168.90.107
+8080/tcp open  http-proxy?
+--- 192.168.90.200 (20:57:10) ---
+Nmap scan report for 192.168.90.200
+53/tcp   open  domain  dnsmasq 2.90
+5000/tcp open  upnp?
+--- 192.168.95.1 (20:57:46) ---
+Nmap scan report for 192.168.95.1
+53/tcp   open  domain  dnsmasq 2.90
+5000/tcp open  upnp?
+--- 192.168.95.2 (20:58:21) ---
+Nmap scan report for plc.grfics_b-ics-net (192.168.95.2)
+502/tcp  open  mbap
+8080/tcp open  http-proxy
+skip self 192.168.95.5
+--- 192.168.95.10 (20:58:29) ---
+Nmap scan report for 192.168.95.10
+80/tcp    open  http    nginx 1.22.1
+502/tcp   open  mbap?
+55555/tcp open  unknown
+--- 192.168.95.11 (20:59:36) ---
+Nmap scan report for 192.168.95.11
+80/tcp    open  http    nginx 1.22.1
+502/tcp   open  mbap?
+55555/tcp open  unknown
+--- 192.168.95.12 (21:00:43) ---
+Nmap scan report for 192.168.95.12
+80/tcp    open  http    nginx 1.22.1
+502/tcp   open  mbap?
+55555/tcp open  unknown
+--- 192.168.95.13 (21:01:49) ---
+Nmap scan report for 192.168.95.13
+80/tcp    open  http    nginx 1.22.1
+502/tcp   open  mbap?
+55555/tcp open  unknown
+--- 192.168.95.14 (21:02:56) ---
+Nmap scan report for 192.168.95.14
+80/tcp    open  http    nginx 1.22.1
+502/tcp   open  mbap?
+55555/tcp open  unknown
+--- 192.168.95.15 (21:04:03) ---
+Nmap scan report for 192.168.95.15
+80/tcp    open  http    nginx 1.22.1
+502/tcp   open  mbap?
+55555/tcp open  unknown
+--- 192.168.95.45 (21:05:10) ---
+Nmap scan report for simulation.grfics_b-ics-net (192.168.95.45)
+80/tcp    open  http    nginx 1.22.1
+55555/tcp open  unknown
+--- 192.168.95.200 (21:05:50) ---
+Nmap scan report for router.grfics_b-ics-net (192.168.95.200)
+53/tcp   open  domain  dnsmasq 2.90
+5000/tcp open  upnp?
+== self (EWS) listening sockets ==
+Active Internet connections (only servers)
+Proto Recv-Q Send-Q Local Address           Foreign Address         State      
+tcp        0      0 127.0.0.11:45283        0.0.0.0:*               LISTEN     
+tcp        0      0 0.0.0.0:5900            0.0.0.0:*               LISTEN     
+tcp        0      0 0.0.0.0:6080            0.0.0.0:*               LISTEN     
+tcp6       0      0 :::5900                 :::*                    LISTEN     
+udp        0      0 127.0.0.11:57949        0.0.0.0:*                          
+== done 2026-11-17T21:06:26+00:00 ==
+EWS Up 24 minutes (healthy)
+HMI Up 24 minutes (healthy)
+plc Up 24 minutes (healthy)
+router Up 24 minutes (healthy)
+simulation Up 24 minutes (healthy)
+== EXIT=0 END 2026-11-18T00:06:26+03:00 ==

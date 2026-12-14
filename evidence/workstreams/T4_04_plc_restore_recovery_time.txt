@@ -1,0 +1,22 @@
+== START 2026-11-18T01:03:22+03:00 510_t45_restore ==
+normal band: pressure 54573..55939  level 28468..29213
+pre-check: 55287 28879
+[01:03:26] t=  0.0 RESTORE START (T4_5_restore_from_backup) file=326339.st
+6f740158220d900cdc6168274822f7816357625bcbaaa69e482c5f6d55cd90f5  /workdir/webserver/st_files/326339.st
+[01:03:26] t=   0.4 PLC runtime stopped
+varName: __QW13	varType: UINT
+Compiling main program...
+Compilation finished successfully!
+[01:03:30] t=   4.9 compile finished
+[01:03:41] t=  15.9 PLC container restarted
+/tmp/hmi_read_pl.sh: connect: Connection refused
+/tmp/hmi_read_pl.sh: line 2: /dev/tcp/192.168.95.2/502: Connection refused
+[01:03:44] t=  18.3 PLC answering Modbus again: 53850 28985
+[01:03:50] t=  24.8 p,l=54304 28995 in_band_streak=0
+[01:04:02] t=  36.0 p,l=55047 28922 in_band_streak=4
+[01:04:04] t=  38.3 PLANT NORMAL (5 consecutive in-band readings) -> RECOVERY TIME =   38.3 s
+326339.st
+6f740158220d900cdc6168274822f7816357625bcbaaa69e482c5f6d55cd90f5  /workdir/webserver/st_files/326339.st
+EWS Up About an hour (healthy);HMI Up About an hour (healthy);plc Up 23 seconds (healthy);router Up About an hour (healthy);simulation Up About an hour (healthy);
+pcap saved T4_5_restore_from_backup.pcap
+== EXIT=0 END 2026-11-18T01:04:26+03:00 ==

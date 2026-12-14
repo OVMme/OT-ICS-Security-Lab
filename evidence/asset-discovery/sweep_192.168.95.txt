@@ -1,0 +1,34 @@
+# Nmap 7.80 scan initiated Tue Nov 17 20:54:03 2026 as: nmap -sn --max-rate 20 -oN /tmp/t2/sweep_192.168.95.txt -oG /tmp/t2/sweep_192.168.95.gnmap 192.168.95.0/24
+Nmap scan report for 192.168.95.1
+Host is up (0.0010s latency).
+MAC Address: FA:3F:59:67:82:B0 (Unknown)
+Nmap scan report for plc.grfics_b-ics-net (192.168.95.2)
+Host is up (0.000052s latency).
+MAC Address: 1E:F3:3C:77:89:FC (Unknown)
+Nmap scan report for 192.168.95.10
+Host is up (0.0010s latency).
+MAC Address: 56:DE:2A:E4:A9:E4 (Unknown)
+Nmap scan report for 192.168.95.11
+Host is up (0.00s latency).
+MAC Address: 56:DE:2A:E4:A9:E4 (Unknown)
+Nmap scan report for 192.168.95.12
+Host is up (0.00027s latency).
+MAC Address: 56:DE:2A:E4:A9:E4 (Unknown)
+Nmap scan report for 192.168.95.13
+Host is up (0.00089s latency).
+MAC Address: 56:DE:2A:E4:A9:E4 (Unknown)
+Nmap scan report for 192.168.95.14
+Host is up (0.00s latency).
+MAC Address: 56:DE:2A:E4:A9:E4 (Unknown)
+Nmap scan report for 192.168.95.15
+Host is up (0.00s latency).
+MAC Address: 56:DE:2A:E4:A9:E4 (Unknown)
+Nmap scan report for simulation.grfics_b-ics-net (192.168.95.45)
+Host is up (0.0012s latency).
+MAC Address: 56:DE:2A:E4:A9:E4 (Unknown)
+Nmap scan report for router.grfics_b-ics-net (192.168.95.200)
+Host is up (0.00013s latency).
+MAC Address: FA:3F:59:67:82:B0 (Unknown)
+Nmap scan report for EWS (192.168.95.5)
+Host is up.
+# Nmap done at Tue Nov 17 20:54:29 2026 -- 256 IP addresses (11 hosts up) scanned in 25.89 seconds

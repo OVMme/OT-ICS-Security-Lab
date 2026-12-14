@@ -1,0 +1,23 @@
+normal band: pressure 54573..55939  level 28468..29213
+pre-check: 55199 28889
+[01:21:02] t=  0.0 RESTORE START (T5_S3_restore_from_backup) file=326339.st
+[01:21:02] t=   0.3 active_program set to 326339.st
+6f740158220d900cdc6168274822f7816357625bcbaaa69e482c5f6d55cd90f5  /workdir/webserver/st_files/326339.st
+[01:21:03] t=   0.5 PLC runtime stopped
+varName: __QW13	varType: UINT
+Compiling main program...
+Compilation finished successfully!
+[01:21:05] t=   3.1 compile finished
+[01:21:16] t=  14.1 PLC container restarted
+/tmp/hmi_read_pl.sh: connect: Connection refused
+/tmp/hmi_read_pl.sh: line 2: /dev/tcp/192.168.95.2/502: Connection refused
+[01:21:19] t=  16.4 PLC answering Modbus again: 52455 28963
+[01:21:25] t=  22.9 p,l=52912 28949 in_band_streak=0
+[01:21:36] t=  33.9 p,l=53646 28871 in_band_streak=0
+[01:21:47] t=  44.7 p,l=54376 28793 in_band_streak=0
+[01:21:58] t=  55.8 p,l=55115 28757 in_band_streak=4
+[01:22:00] t=  58.0 PLANT NORMAL (5 consecutive in-band readings) -> RECOVERY TIME =   58.1 s
+326339.st
+6f740158220d900cdc6168274822f7816357625bcbaaa69e482c5f6d55cd90f5  /workdir/webserver/st_files/326339.st
+EWS Up 2 hours (healthy);HMI Up 2 hours (healthy);plc Up 44 seconds (healthy);router Up 2 hours (healthy);simulation Up 2 hours (healthy);
+pcap saved T5_S3_restore_from_backup.pcap

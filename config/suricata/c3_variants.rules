@@ -1,0 +1,6 @@
+alert modbus any any -> 192.168.95.2 502 (msg:"V1 access write coils address 40"; flow:to_server,established; modbus: access write coils, address 40; sid:9199001; rev:1;)
+alert modbus any any -> 192.168.95.2 502 (msg:"V2 access write coils (no address)"; flow:to_server,established; modbus: access write coils; sid:9199002; rev:1;)
+alert modbus any any -> 192.168.95.2 502 (msg:"V3 function 5"; flow:to_server,established; modbus: function 5; sid:9199003; rev:1;)
+alert tcp any any -> 192.168.95.2 502 (msg:"V4 raw FC5 addr 40"; flow:to_server,established; content:"|05 00 28|"; offset:7; depth:3; sid:9199004; rev:1;)
+alert modbus any any -> 192.168.95.2 502 (msg:"V5 access write address 40"; flow:to_server,established; modbus: access write, address 40; sid:9199005; rev:1;)
+alert modbus any any -> 192.168.95.2 502 (msg:"V6 access write holding address 10"; flow:to_server,established; modbus: access write holding, address 10; sid:9199006; rev:1;)

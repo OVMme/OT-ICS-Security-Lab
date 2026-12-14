@@ -1,0 +1,35 @@
+== START 2026-11-18T00:32:57+03:00 310_t3_step1_cl07 ==
+2026-11-18T00:32:57+03:00
+backup -> config_pre_CL07
+rules now: 3
+flask: stopped
+flask: started
+flask                            RUNNING   pid 5259, uptime 0:00:07
+suricata                         RUNNING   pid 29, uptime 0:51:17
+dnsmasq                          RUNNING   pid 27, uptime 0:51:17
+-- iptables FORWARD --
+-P FORWARD DROP
+-A FORWARD -m conntrack --ctstate RELATED,ESTABLISHED -j ACCEPT
+-A FORWARD -m conntrack --ctstate INVALID -j DROP
+-A FORWARD -s 192.168.90.107/32 -d 192.168.95.2/32 -p tcp -m tcp --dport 502 -j ACCEPT
+-A FORWARD -s 192.168.95.5/32 -d 192.168.90.107/32 -p tcp -m tcp --dport 8080 -j ACCEPT
+-A FORWARD -j ACCEPT
+-A FORWARD -s 192.168.95.0/24 -j ACCEPT
+-A FORWARD -j LOGDROP
+-- config rules --
+1 ACCEPT tcp 192.168.90.107/32 -> 192.168.95.2/32 502 | R1 CL-07 HMI -> PLC Modbus/TCP (baseline conduit, Appendix A.4)
+2 ACCEPT tcp 192.168.95.5/32 -> 192.168.90.107/32 8080 | R2 CL-07 EWS -> HMI web config (engineering conduit)
+3 ACCEPT all 0.0.0.0/0 -> 0.0.0.0/0  | TEMP - allow all traffic for troubleshooting - DO NOT LEAVE IN PRODUCTION
+-- reachability after CL-07 --
+HMI   -> 192.168.95.2   :502   OPEN
+HMI   -> 192.168.95.2   :8080  OPEN
+HMI   -> 192.168.95.5   :5900  OPEN
+HMI   -> 192.168.95.10  :502   OPEN
+EWS   -> 192.168.90.107 :8080  OPEN
+EWS   -> 192.168.90.107 :8081  REFUSED
+EWS   -> 192.168.95.2   :8080  OPEN
+EWS   -> 192.168.95.2   :502   OPEN
+PLANT: PLC->HMI Modbus responses in 12s=17 ; healthy containers=5/5
+CL-07 RESULT: PLANT_OK
+2026-11-18T00:33:18+03:00
+== EXIT=0 END 2026-11-18T00:33:18+03:00 ==

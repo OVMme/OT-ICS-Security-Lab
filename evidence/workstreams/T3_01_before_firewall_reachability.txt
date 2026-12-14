@@ -1,0 +1,26 @@
+== START 2026-11-18T00:31:58+03:00 300_t3_step0_before ==
+2026-11-18T00:31:58+03:00
+HMI has bash+timeout
+EWS has bash+timeout
+backup -> config_before_task3
+-- iptables FORWARD --
+-P FORWARD DROP
+-A FORWARD -m conntrack --ctstate RELATED,ESTABLISHED -j ACCEPT
+-A FORWARD -m conntrack --ctstate INVALID -j DROP
+-A FORWARD -j ACCEPT
+-A FORWARD -s 192.168.95.0/24 -j ACCEPT
+-A FORWARD -j LOGDROP
+-- config rules --
+1 ACCEPT all 0.0.0.0/0 -> 0.0.0.0/0  | TEMP - allow all traffic for troubleshooting - DO NOT LEAVE IN PRODUCTION
+-- reachability BEFORE --
+HMI   -> 192.168.95.2   :502   OPEN
+HMI   -> 192.168.95.2   :8080  OPEN
+HMI   -> 192.168.95.5   :5900  OPEN
+HMI   -> 192.168.95.10  :502   OPEN
+EWS   -> 192.168.90.107 :8080  OPEN
+EWS   -> 192.168.90.107 :8081  REFUSED
+EWS   -> 192.168.95.2   :8080  OPEN
+EWS   -> 192.168.95.2   :502   OPEN
+PLANT: PLC->HMI Modbus responses in 12s=18 ; healthy containers=5/5
+PLANT_OK
+== EXIT=0 END 2026-11-18T00:32:12+03:00 ==

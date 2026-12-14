@@ -1,0 +1,9 @@
+11/18/2026-11:06:40.090000  [**] [1:9000001:1] GRFICS: Modbus Write Command Detected [**] [Classification: Misc activity] [Priority: 3] {TCP} 192.168.90.107:40001 -> 192.168.95.2:502
+11/18/2026-11:06:40.130000  [**] [1:9100002:1] OTLAB C2 New Modbus/TCP connection attempt to PLC from non-baseline client [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 192.168.90.50:40002 -> 192.168.95.2:502
+11/18/2026-11:06:40.180000  [**] [1:9100001:1] OTLAB C1 Modbus WRITE to PLC from non-HMI source [**] [Classification: Attempted Administrator Privilege Gain] [Priority: 1] {TCP} 192.168.90.50:40002 -> 192.168.95.2:502
+11/18/2026-11:06:40.180000  [**] [1:9000001:1] GRFICS: Modbus Write Command Detected [**] [Classification: Misc activity] [Priority: 3] {TCP} 192.168.90.50:40002 -> 192.168.95.2:502
+11/18/2026-11:06:40.220000  [**] [1:9100002:1] OTLAB C2 New Modbus/TCP connection attempt to PLC from non-baseline client [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 192.168.90.50:40003 -> 192.168.95.2:502
+11/18/2026-11:06:40.310000  [**] [1:9100002:1] OTLAB C2 New Modbus/TCP connection attempt to PLC from non-baseline client [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 192.168.95.5:40004 -> 192.168.95.2:502
+11/18/2026-11:06:40.360000  [**] [1:9100001:1] OTLAB C1 Modbus WRITE to PLC from non-HMI source [**] [Classification: Attempted Administrator Privilege Gain] [Priority: 1] {TCP} 192.168.95.5:40004 -> 192.168.95.2:502
+11/18/2026-11:06:40.360000  [**] [1:9100004:1] OTLAB C4 Modbus write to PLC internal set-points (%MW, holding >=1024) [**] [Classification: Attempted Administrator Privilege Gain] [Priority: 1] {TCP} 192.168.95.5:40004 -> 192.168.95.2:502
+11/18/2026-11:06:40.360000  [**] [1:9000001:1] GRFICS: Modbus Write Command Detected [**] [Classification: Misc activity] [Priority: 3] {TCP} 192.168.95.5:40004 -> 192.168.95.2:502

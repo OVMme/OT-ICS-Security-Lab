@@ -1,0 +1,49 @@
+===== SOC check 2026-11-18 02:17:07+0300 (initialised - history skipped) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup
+PLC  program=326339.st sha256=6f740158220d900c.. MATCHES backup; Programs table (count,last_upload)=(3, 1794953977)
+===== SOC check 2026-11-18 02:17:26+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup
+===== SOC check 2026-11-18 02:17:44+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=8 healthy=5/5 | PLC program integrity: MATCHES backup
+===== SOC check 2026-11-18 02:18:02+0300 (5 new events) =====
+PLANT HMI<-PLC responses/5s=9 healthy=5/5 | PLC program integrity: MATCHES backup
+IDS  2026-11-17T23:17:50.127 sid=9000001 p3 GRFICS: Modbus Write Command Detected | 192.168.90.107 -> 192.168.95.2:502
+IDS  2026-11-17T23:17:56.203 sid=9100003 p1 OTLAB C3 Write to PLC coil 0 manual_mode or coil 40 run_bit (manual  | 192.168.90.107 -> 192.168.95.2:502
+IDS  2026-11-17T23:17:56.309 sid=9000001 p3 GRFICS: Modbus Write Command Detected | 192.168.90.107 -> 192.168.95.2:502
+IDS  2026-11-17T23:17:56.319 sid=9100003 p1 OTLAB C3 Write to PLC coil 0 manual_mode or coil 40 run_bit (manual  | 192.168.90.107 -> 192.168.95.2:502
+IDS  2026-11-17T23:18:02.511 sid=9100004 p1 OTLAB C4 Write to PLC internal set-points (%MW, holding register >=1 | 192.168.90.107 -> 192.168.95.2:502
+===== SOC check 2026-11-18 02:18:21+0300 (2 new events) =====
+PLANT HMI<-PLC responses/5s=9 healthy=5/5 | PLC program integrity: MATCHES backup
+IDS  2026-11-17T23:18:02.580 sid=9000001 p3 GRFICS: Modbus Write Command Detected | 192.168.90.107 -> 192.168.95.2:502
+IDS  2026-11-17T23:18:02.585 sid=9100004 p1 OTLAB C4 Write to PLC internal set-points (%MW, holding register >=1 | 192.168.90.107 -> 192.168.95.2:502
+===== SOC check 2026-11-18 02:18:39+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup
+===== SOC check 2026-11-18 02:18:58+0300 (17 new events) =====
+PLANT HMI<-PLC responses/5s=9 healthy=5/5 | PLC program integrity: MATCHES backup
+IDS  2026-11-17T23:18:44.369 sid=9100002 p2 OTLAB C2 New Modbus/TCP connection attempt to PLC from non-baseline  | 192.168.90.66 -> 192.168.95.2:502
+IDS  2026-11-17T23:18:45.402 sid=9100002 p2 OTLAB C2 New Modbus/TCP connection attempt to PLC from non-baseline  | 192.168.90.66 -> 192.168.95.2:502
+IDS  2026-11-17T23:18:46.443 sid=9100002 p2 OTLAB C2 New Modbus/TCP connection attempt to PLC from non-baseline  | 192.168.90.66 -> 192.168.95.2:502
+IDS  2026-11-17T23:18:47.475 sid=9100002 p2 OTLAB C2 New Modbus/TCP connection attempt to PLC from non-baseline  | 192.168.90.66 -> 192.168.95.2:502
+FW   2026-11-17T23:18:44Z DROP 192.168.90.66 -> 192.168.95.2:502
+FW   2026-11-17T23:18:45Z DROP 192.168.90.66 -> 192.168.95.2:502
+FW   2026-11-17T23:18:46Z DROP 192.168.90.66 -> 192.168.95.2:502
+FW   2026-11-17T23:18:47Z DROP 192.168.90.66 -> 192.168.95.2:502
+FW   2026-11-17T23:18:48Z DROP 192.168.90.66 -> 192.168.95.2:8080
+FW   2026-11-17T23:18:49Z DROP 192.168.90.66 -> 192.168.95.2:8080
+FW   2026-11-17T23:18:50Z DROP 192.168.90.66 -> 192.168.95.2:8080
+FW   2026-11-17T23:18:51Z DROP 192.168.90.66 -> 192.168.95.2:8080
+FW   2026-11-17T23:18:52Z DROP 192.168.90.66 -> 192.168.95.5:5900
+FW   2026-11-17T23:18:53Z DROP 192.168.90.66 -> 192.168.95.5:5900
+FW   2026-11-17T23:18:54Z DROP 192.168.90.66 -> 192.168.95.5:5900
+FW   2026-11-17T23:18:55Z DROP 192.168.90.66 -> 192.168.95.5:5900
+ARP  2026-11-17T23:18:44Z changed_mac 192.168.90.66 mac=3e:f3:46:c9:62:fa old=9e:48:6d:6f:35:10 iface=eth1
+===== SOC check 2026-11-18 02:19:18+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup
+===== SOC check 2026-11-18 02:19:36+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=8 healthy=5/5 | PLC program integrity: MATCHES backup
+===== SOC check 2026-11-18 02:19:55+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=9 healthy=5/5 | PLC program integrity: MATCHES backup
+===== SOC check 2026-11-18 02:20:13+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup
+===== SOC check 2026-11-18 02:20:32+0300 (0 new events) =====
+PLANT HMI<-PLC responses/5s=6 healthy=5/5 | PLC program integrity: MATCHES backup

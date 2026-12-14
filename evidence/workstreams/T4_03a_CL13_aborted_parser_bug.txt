@@ -1,0 +1,19 @@
+== START 2026-11-18T00:48:39+03:00 410_t4_cl13_live_test ==
+2026-11-18T00:48:41+03:00
+== HR10 (f1_manual_sp) ==
+read: 00 11 00 00 00 05 01 03 02 00 00
+ABORT W1 (value=1)
+== coil 40 (run_bit) ==
+read: 00 12 00 00 00 04 01 01 01 01
+ABORT W2 (fc=01)
+== HR1026 (pressure_sp %MW2) ==
+read: 00 13 00 00 00 05 01 03 02 d7 ff
+ABORT W3 (fc=03 value=1)
+== read-back ==
+00 21 00 00 00 05 01 03 02 00 00
+00 22 00 00 00 04 01 01 01 01
+00 23 00 00 00 05 01 03 02 d7 ff
+== new IDS alerts ==
+PLANT: PLC->HMI Modbus responses in 12s=18 ; healthy containers=5/5
+PLANT_OK
+== EXIT=0 END 2026-11-18T00:49:45+03:00 ==

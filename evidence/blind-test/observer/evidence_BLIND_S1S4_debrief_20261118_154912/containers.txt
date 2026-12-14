@@ -1,0 +1,6 @@
+vendor-laptop Up 7 minutes grfics_c-dmz-net
+router Up 16 hours (healthy) grfics_a-grfics-admin,grfics_b-ics-net,grfics_c-dmz-net
+EWS Up 16 hours (healthy) grfics_a-grfics-admin,grfics_b-ics-net
+HMI Up 16 hours (healthy) grfics_c-dmz-net,grfics_a-grfics-admin
+simulation Up 16 hours (healthy) grfics_a-grfics-admin,grfics_b-ics-net
+plc Up 14 hours (healthy) grfics_a-grfics-admin,grfics_b-ics-net

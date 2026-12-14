@@ -1,0 +1,4 @@
+===== SOC check 2026-11-18 01:20:10+0300 (2 new events) =====
+PLANT HMI<-PLC responses/5s=7 healthy=5/5 | PLC program integrity: DIFFERS FROM BACKUP
+ARP  2026-11-17T22:20:02Z changed_mac 192.168.95.2 mac=ae:ef:de:21:c6:5e old=4a:16:05:34:6f:ae iface=eth0
+PLC  program=731763.st sha256=1152e4bd4f4cc88b.. DIFFERS FROM BACKUP; Programs table (count,last_upload)=(3, 1794953977)

@@ -1,0 +1,22 @@
+PLC PROGRAM INTEGRITY + PROGRAMS TABLE (evidence substitute for 'PLC program download' - this OpenPLC build has no download route)  2026-11-18 02:16:26 +0300
+Running program (active_program): 326339.st
+-- SHA-256 of program files on the PLC --
+6f740158220d900cdc6168274822f7816357625bcbaaa69e482c5f6d55cd90f5  326339.st
+c4716d251b0a5c12f2e7cbfecef3c9480d91c137a8bfc6496a7cc4b0ca105f1b  655326.st
+330bb657fe60c384023d733cb6972fa1568518d3c0a034bdaaa4247eed28b4f4  690525.st
+1152e4bd4f4cc88b51e08d9ff2c832fc3b4b3a23ef24defe7a8977de51ca23ca  731763.st
+02dda05c3b9180519ae6dc8070bbdaf0b503bdfe6295597001a55a2ad3be1971  blank_program.st
+-- SHA-256 of the baseline backup (project folder) --
+6f740158220d900cdc6168274822f7816357625bcbaaa69e482c5f6d55cd90f5  evidence/plc-backup/326339.st
+-- Backup SHA256SUMS.txt check --
+326339.st: OK
+active_program.txt: OK
+compare_with_EWS.txt: OK
+mbconfig.cfg: OK
+programs_table.txt: OK
+-- Programs table (id, name, file, upload time UTC) --
+36 | Chemical Plant | 690525.st | 2025-09-26T17:27:52
+38 | Chemical Reactor | 326339.st | 2026-01-15T16:14:41
+39 | Chemical Reactor | 731763.st | 2026-11-17T22:19:37
+-- Result --
+RUNNING PROGRAM == BACKUP (identical SHA-256)

@@ -1,0 +1,29 @@
+== START 2026-11-18T00:50:01+03:00 411_t4_cl13_live_test_retry ==
+2026-11-18T00:50:03+03:00
+== HR10 (f1_manual_sp) ==
+read: 00 11 00 00 00 05 01 03 02 00 00
+W1 21:50:03.649 FC6 HR10=0
+00 02 00 00 00 06 01 06 00 0a 00 00
+== coil 40 (run_bit) ==
+read: 00 12 00 00 00 04 01 01 01 01
+W2 21:50:07.788 FC5 coil40=ON
+00 03 00 00 00 06 01 05 00 28 ff 00
+== HR1026 (pressure_sp %MW2) ==
+read: 00 13 00 00 00 05 01 03 02 d7 ff
+W3 21:50:11.899 FC6 HR1026=55295
+00 04 00 00 00 06 01 06 04 02 d7 ff
+== read-back ==
+00 21 00 00 00 05 01 03 02 00 00
+00 22 00 00 00 04 01 01 01 01
+00 23 00 00 00 05 01 03 02 d7 ff
+== new IDS alerts ==
+21:50:03.734 9000001 GRFICS: Modbus Write Command Detected 192.168.90.107 -> 192.168.95.2
+21:50:07.790 9100003 OTLAB C3 Write to PLC coil 0 manual_mode or coil 40 run_bit (manual takeo 192.168.90.107 -> 192.168.95.2
+21:50:07.871 9000001 GRFICS: Modbus Write Command Detected 192.168.90.107 -> 192.168.95.2
+21:50:07.878 9100003 OTLAB C3 Write to PLC coil 0 manual_mode or coil 40 run_bit (manual takeo 192.168.90.107 -> 192.168.95.2
+21:50:11.900 9100004 OTLAB C4 Write to PLC internal set-points (%MW, holding register >=1024) 192.168.90.107 -> 192.168.95.2
+21:50:12.911 9000001 GRFICS: Modbus Write Command Detected 192.168.90.107 -> 192.168.95.2
+21:50:12.925 9100004 OTLAB C4 Write to PLC internal set-points (%MW, holding register >=1024) 192.168.90.107 -> 192.168.95.2
+PLANT: PLC->HMI Modbus responses in 12s=18 ; healthy containers=5/5
+PLANT_OK
+== EXIT=0 END 2026-11-18T00:51:08+03:00 ==

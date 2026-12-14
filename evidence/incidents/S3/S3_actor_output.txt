@@ -1,0 +1,10 @@
+S3 start 2026-11-18T01:19:37+03:00 new program file=731763.st
+1152e4bd4f4cc88b51e08d9ff2c832fc3b4b3a23ef24defe7a8977de51ca23ca  /media/sf_otlab/scenarios/kits/S3_chemical_unapproved_edit.st
+Programs row added
+Compiling main program...
+Compilation finished successfully!
+PLC restarted with 731763.st 2026-11-18T01:19:52+03:00
+/tmp/hmi_read_pl.sh: connect: Connection refused
+/tmp/hmi_read_pl.sh: line 2: /dev/tcp/192.168.95.2/502: Connection refused
+PLC answering again 2026-11-18T01:19:55+03:00: 55520 28924
+S3 actor done 2026-11-18T01:19:55+03:00

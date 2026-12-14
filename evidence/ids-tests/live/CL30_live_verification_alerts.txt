@@ -1,0 +1,6 @@
+23:40:23.383 sid 9100006 p2 OTLAB C6 Operator set-point write HR10-13 - check change log / opera | 192.168.90.107 -> 192.168.95.2
+23:40:23.459 sid 9000001 p3 GRFICS: Modbus Write Command Detected | 192.168.90.107 -> 192.168.95.2
+23:40:29.600 sid 9100003 p1 OTLAB C3 Write to PLC coil 0 manual_mode or coil 40 run_bit (manual  | 192.168.90.107 -> 192.168.95.2
+23:40:29.679 sid 9000001 p3 GRFICS: Modbus Write Command Detected | 192.168.90.107 -> 192.168.95.2
+23:40:35.807 sid 9100004 p1 OTLAB C4 Write to PLC internal set-points (%MW, holding register >=1 | 192.168.90.107 -> 192.168.95.2
+23:40:35.868 sid 9000001 p3 GRFICS: Modbus Write Command Detected | 192.168.90.107 -> 192.168.95.2

@@ -1,0 +1,12 @@
+active_program=731763.st
+1152e4bd4f4cc88b51e08d9ff2c832fc3b4b3a23ef24defe7a8977de51ca23ca  /media/sf_otlab/evidence/incidents/S3/forensic_copy_731763.st
+6f740158220d900cdc6168274822f7816357625bcbaaa69e482c5f6d55cd90f5  /media/sf_otlab/evidence/plc-backup/326339.st
+(36, 'Chemical Plant', '', '690525.st', 1758907672)
+(38, 'Chemical Reactor', '', '326339.st', 1768493681)
+(39, 'Chemical Reactor', '', '731763.st', 1794953977)
+-rw-r--r-- 1 root root 6889 2026-11-11 22:55:51.000000000 +0000 690525.st
+-rw-r--r-- 1 root root 7169 2026-11-11 22:55:51.000000000 +0000 690525.st.dbg
+-rwxrwx--- 1 root 1000 7670 2026-11-17 21:56:48.000000000 +0000 731763.st
+-rw-r--r-- 1 root root  270 2026-11-11 22:55:51.000000000 +0000 blank_program.st
+-rw-r--r-- 1 root root 1711 2026-11-11 22:55:51.000000000 +0000 blank_program.st.dbg
+-rw-r--r-- 1 root root    0 2026-11-11 22:55:51.000000000 +0000 st_files

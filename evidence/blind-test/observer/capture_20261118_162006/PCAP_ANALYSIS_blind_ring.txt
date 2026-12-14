@@ -1,0 +1,14 @@
+PCAP analysis of blind_ring.pcap0 (rolling capture on the router DMZ interface eth1, filter 'not port 43138'), done 2026-11-18 18:16:27 +0300 with scapy on an offline copy (read-only)
+sha256 c822038500bad1e4f237d7f76bd9e9dd5dedbaee4a098d7b79372d9abc50557d
+packets 32410 from 14:41:58.350 to 16:20:05.377
+S4 SYNs from 192.168.90.66: 12 {('192.168.95.2', 502): 4, ('192.168.95.2', 8080): 4, ('192.168.95.5', 5900): 4}
+SYN-ACK replies to the device: 0
+   15:41:34.771 192.168.95.2 502
+   15:41:35.808 192.168.95.2 502
+   15:41:46.306 192.168.95.5 5900
+Modbus write requests HMI->PLC (FC5/FC6): 3
+   15:18:56.464 FC6 addr 10 value 
+   15:19:02.617 FC5 addr 0 value 0000
+   15:19:08.744 FC6 addr 1026 value d7ff
+
+Notes: HR10 value field not shown because the captured payload of that packet ends before the value bytes; the actor log records value 0x0000. Times are local (UTC+3). Only the three S1 writes appear as Modbus write requests from the HMI to the PLC in the whole capture window (14:41:58-16:20:05).

@@ -1,0 +1,17 @@
+== START 2026-11-18T15:07:23+03:00 712_cl24_apply ==
+== password [REDACTED] present? (contents not read) ==
+-rw------- 8 /root/.vnc/passwd
+== apply ==
+20:command=/bin/bash -lc "x11vnc -display :1 -forever -shared -rfbauth /root/.vnc/passwd -rfbport 5900 -repeat -noxdamage -o /var/log/x11vnc.log"
+x11vnc: changed
+x11vnc: stopped
+x11vnc: updated process group
+x11vnc                           RUNNING   pid 12197, uptime 0:00:04
+novnc                            RUNNING   pid 19, uptime 15:25:36
+x11vnc -display :1 -forever -shared -rfbauth /root/.vnc/passwd -rfbport 5900 -repeat -noxdamage -o /var/log/x11vnc.log
+== RFB handshake on EWS:5900 (security types offered; 2 = VNC password, 1 = none) ==
+server RFB 003.008 security types [2] -> VNC authentication required (type 2 only)
+CL-10 check 2026-11-18 15:07:30 +0300
+  ews_vnc       PASSWORD [REDACTED] (-rfbauth)
+AUTH PLC-web login FAILED: 172.18.0.1 - - [18/Nov/2026 11:44:24] "POST /login HTTP/1.1" 200 -
+== EXIT=0 END 2026-11-18T15:07:39+03:00 ==

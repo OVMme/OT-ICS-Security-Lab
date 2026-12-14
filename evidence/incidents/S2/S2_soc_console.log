@@ -1,0 +1,3 @@
+===== SOC check 2026-11-18 14:46:22+0300 (initialised - history skipped) =====
+PLANT HMI<-PLC responses/5s=9 healthy=5/5 | PLC program integrity: MATCHES backup
+PLC  program=326339.st sha256=6f740158220d900c.. MATCHES backup; Programs table (count,last_upload)=(3, 1794953977)
